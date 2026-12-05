@@ -1,0 +1,16 @@
+especie	linaje	taxid
+Saccharomyces cerevisiae	Saccharomycotina	4932
+Candida albicans	Saccharomycotina	5476
+Kluyveromyces lactis	Saccharomycotina	28985
+Yarrowia lipolytica	Saccharomycotina	4952
+Komagataella phaffii	Saccharomycotina	460519
+Schizosaccharomyces pombe	Taphrinomycotina	4896
+Aspergillus nidulans	Pezizomycotina	162425
+Neurospora crassa	Pezizomycotina	5141
+Magnaporthe oryzae	Pezizomycotina	318829
+Fusarium graminearum	Pezizomycotina	5518
+Botrytis cinerea	Pezizomycotina	40559
+Cryptococcus neoformans	Basidiomycota	5207
+Ustilago maydis	Basidiomycota	5270
+Pleurotus ostreatus	Basidiomycota	5322
+Homo sapiens	outgroup	9606

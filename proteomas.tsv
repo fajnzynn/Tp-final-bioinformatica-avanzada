@@ -1,0 +1,16 @@
+Proteome Id	Organism	Organism Id	Protein count	BUSCO	especie	linaje	filtro
+UP000002311	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	559292	6067	C:99.6%[S:97.4%,D:2.2%],F:0.1%,M:0.3%,n:2137	Saccharomyces cerevisiae	Saccharomycotina
+UP000000559	Candida albicans (strain SC5314 / ATCC MYA-2876) (Yeast)	237561	6028	C:96.4%[S:95.4%,D:1.0%],F:0.8%,M:2.9%,n:1706	Candida albicans	Saccharomycotina
+UP000000598	Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37) (Yeast) (Candida sphaerica)	284590	4978	C:99.5%[S:99.4%,D:0.1%],F:0.2%,M:0.2%,n:2137	Kluyveromyces lactis	Saccharomycotina
+UP000001300	Yarrowia lipolytica (strain CLIB 122 / E 150) (Yeast) (Candida lipolytica)	284591	6454	C:93.2%[S:92.6%,D:0.6%],F:0.9%,M:5.9%,n:1706	Yarrowia lipolytica	Saccharomycotina
+UP000000314	Komagataella phaffii (strain GS115 / ATCC 20864) (Yeast) (Pichia pastoris)	644223	5075	C:93.5%[S:93.1%,D:0.4%],F:0.6%,M:5.9%,n:1706	Komagataella phaffii	Saccharomycotina
+UP000002485	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	284812	5130	C:81.8%[S:76.3%,D:5.5%],F:1.5%,M:16.8%,n:1706	Schizosaccharomyces pombe	Taphrinomycotina
+UP000000560	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	227321	10557	C:94.2%[S:94.0%,D:0.2%],F:2.0%,M:3.8%,n:4191	Aspergillus nidulans	Pezizomycotina
+UP000001805	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	367110	10255	C:99.2%[S:87.5%,D:11.7%],F:0.2%,M:0.5%,n:3817	Neurospora crassa	Pezizomycotina
+UP000009058	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) (Rice blast fungus) (Magnaporthe oryzae)	242507	12811	C:98.6%[S:97.1%,D:1.5%],F:0.3%,M:1.0%,n:3817	Magnaporthe oryzae	Pezizomycotina
+UP000070720	Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	229533	14147	C:99.6%[S:99.5%,D:0.1%],F:0.2%,M:0.2%,n:4494	Fusarium graminearum	Pezizomycotina
+UP000001798	Botrytis cinerea (strain B05.10) (Noble rot fungus) (Botryotinia fuckeliana)	332648	13036	C:99.8%[S:89.7%,D:10.1%],F:0.1%,M:0.1%,n:5177	Botrytis cinerea	Pezizomycotina
+UP000010091	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	235443	7404	C:99.6%[S:92.1%,D:7.6%],F:0.3%,M:0.1%,n:4284	Cryptococcus neoformans	Basidiomycota
+UP000000561	Mycosarcoma maydis (Corn smut fungus) (Ustilago maydis)	5270	6805	C:99.4%[S:99.3%,D:0.1%],F:0.2%,M:0.3%,n:1764	Ustilago maydis	Basidiomycota
+UP000623687	Pleurotus ostreatus (Oyster mushroom) (Agaricus ostreatus)	5322	11624	C:96.4%[S:95.2%,D:1.3%],F:0.6%,M:3.0%,n:3870	Pleurotus ostreatus	Basidiomycota
+UP000005640	Homo sapiens (Human)	9606	263886	C:99.5%[S:37.0%,D:62.5%],F:0.0%,M:0.4%,n:13780	Homo sapiens	outgroup	+AND+reviewed:true
