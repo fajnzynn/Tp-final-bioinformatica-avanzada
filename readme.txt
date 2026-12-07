@@ -223,3 +223,36 @@ hongos, 7 en *H. sapiens* (MAP2K1-7) y tres casos particulares:
   trata de una pérdida real o de un gen no anotado.
 
 Set final: **49 MAPKK** (`resultados/mapkk.fasta`).
+
+## Árbol y asignación de subfamilias
+
+**Alineamiento.** Las 49 MAPKK se alinearon contra el perfil con
+`hmmalign --trim`, que descarta los extremos fuera del modelo. Luego se
+conservaron solo las columnas del modelo y se descartaron las inserciones
+(`05_columnas_modelo.py`): 417 posiciones, el mismo número de posiciones del
+perfil (`mlen` de `hmmbuild`).
+
+**Árbol.** IQ-TREE [versión], con selección de modelo por ModelFinder (BIC)
+y 1000 réplicas de ultrafast bootstrap (UFBoot). Modelo elegido: Q.yeast+R6.
+Se consideran bien soportados los clados con UFBoot ≥ 95. El árbol no se
+enraizó: las MAPKK humanas no forman un grupo monofilético (MEK1/2, MEK5 y
+MKK3/4/6/7 caen en posiciones distintas), lo que indica que las subfamilias de
+MAPKK son anteriores a la separación entre hongos y animales y que las humanas
+no sirven como grupo externo.
+
+**Asignación.** Automática (`06_analisis_arbol.py`), a partir de 10 anclas
+caracterizadas experimentalmente (`anclas.tsv`). Para cada subfamilia se tomó
+el clado más grande que contiene a sus anclas sin incluir anclas de otras
+subfamilias ni secuencias humanas.
+
+| Subfamilia | n | Soporte del clado (UFBoot) |
+|---|---|---|
+| Pbs2 | 14 (una por especie) | 100 |
+| Mkk1/2 | 15 (*S. cerevisiae*: MKK1 y MKK2) | 100 |
+| Ste7 | 13 | 98 |
+| sin asignar (humanas) | 7 | — |
+
+**Resultado sobre *Y. lipolytica*:** sus dos MAPKK son Pbs2 (Q6CEG1) y
+Mkk1/2 (Q6CET2). No se identificó un ortólogo de Ste7 en su proteoma de
+referencia. No se evaluó si el gen está presente sin anotar en el genoma.
+
