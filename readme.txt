@@ -126,7 +126,100 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
    Descarga las secuencias de `semilla_accesiones.txt` en `semilla.fasta`.
    Criterio de selección en la sección *Semilla del perfil HMM de MAPKK*.
 
+5. `./03_hmm.sh`
+   Alinea la semilla, construye el perfil HMM y busca en todos los proteomas.
+   Genera `resultados/hmmsearch_mapkk.tbl`.
+
+6. `python 04_filtrar_hits.py`
+   Aplica el corte de score, quita las accesiones de `excluir.txt`, escribe
+   `resultados/mapkk.fasta` y genera el gráfico `resultados/scores_hmmsearch.png`.
+
 Para verificar las descargas:
 
     for f in data/proteomas/*.fasta.gz; do echo "$f $(zcat "$f" | grep -c '>')"; done
     grep -c ">" semilla.fasta    # debe dar 23
+    grep -c ">" resultados/mapkk.fasta    # debe dar 49
+
+## Identificación de MAPKK
+
+**Perfil HMM.** La semilla (23 secuencias) se alineó con MAFFT L-INS-i
+(`--localpair --maxiterate 1000`), una estrategia adecuada para secuencias que
+comparten un dominio homólogo flanqueado por regiones no alineables. Con
+`hmmbuild` (HMMER 3.4) se construyó el perfil `mapkk.hmm`: de 1116 columnas del
+alineamiento, 417 quedaron como posiciones del modelo. Las columnas con mayoría
+de gaps (N-terminales propios de cada proteína) se tratan como inserciones, por
+lo que el perfil queda centrado en el dominio kinasa y sus regiones adyacentes.
+
+**Búsqueda.** Se buscó con `hmmsearch` en los 15 proteomas juntos
+(140.785 proteínas), sin umbral de E-value, para observar también las kinasas
+que no son MAPKK. Se obtuvieron 1949 hits.
+
+**Corte.** La distribución de scores muestra un salto marcado
+(`resultados/scores_hmmsearch.png`): el último hit de la zona alta tiene
+381,6 bits y el siguiente 275,9 bits (STK3 humana). Se fijó el corte en
+300 bits. Cualquier valor entre ~280 y ~380 bits selecciona exactamente el
+mismo conjunto, por lo que el resultado no depende de la posición exacta del
+corte. Los primeros hits debajo del corte son kinasas del grupo STE20
+(STK3/4, STK24-26, MAP4K, KIC1, STE20), que pertenecen al mismo grupo STE que
+las MAPKK y son las kinasas más parecidas fuera de ellas.
+
+**Control positivo.** Las 18 secuencias de la semilla que pertenecen a especies
+del análisis aparecen todas por encima del corte.
+
+**Resultado.** 50 hits superan el corte. Por especie: 3 en la mayoría de los
+hongos, 7 en *H. sapiens* (MAP2K1-7) y tres casos particulares:
+- *S. cerevisiae* (4): MKK1 y MKK2 son parálogos de la duplicación genómica
+  completa del linaje. *K. lactis*, que divergió antes de esa duplicación,
+  tiene 3.
+- *N. crassa* (4): dos entradas (V5ILY0 y V5INR7, ambas `mek-2`) son isoformas
+  del mismo gen. Son idénticas en los primeros ~400 aminoácidos y difieren
+  solo en el extremo C-terminal (último exón alternativo). Se conservó la más
+  larga (V5ILY0) y se excluyó V5INR7 (`excluir.txt`).
+- *Y. lipolytica* (2): el hit siguiente tiene 252,2 bits, dentro del rango de
+  las STE20, así que no hay una tercera MAPKK cerca del corte.
+  **Pendiente:** identificar con el árbol qué subfamilia falta y evaluar si se
+  trata de una pérdida real o de un gen no anotado.
+
+Set final: **49 MAPKK** (`resultados/mapkk.fasta`).
+
+## Identificación de MAPKK
+
+**Perfil HMM.** La semilla (23 secuencias) se alineó con MAFFT L-INS-i
+(`--localpair --maxiterate 1000`), una estrategia adecuada para secuencias que
+comparten un dominio homólogo flanqueado por regiones no alineables. Con
+`hmmbuild` (HMMER 3.4) se construyó el perfil `mapkk.hmm`: de 1116 columnas del
+alineamiento, 417 quedaron como posiciones del modelo. Las columnas con mayoría
+de gaps (N-terminales propios de cada proteína) se tratan como inserciones, por
+lo que el perfil queda centrado en el dominio kinasa y sus regiones adyacentes.
+
+**Búsqueda.** Se buscó con `hmmsearch` en los 15 proteomas juntos
+(140.785 proteínas), sin umbral de E-value, para observar también las kinasas
+que no son MAPKK. Se obtuvieron 1949 hits.
+
+**Corte.** La distribución de scores muestra un salto marcado
+(`resultados/scores_hmmsearch.png`): el último hit de la zona alta tiene
+381,6 bits y el siguiente 275,9 bits (STK3 humana). Se fijó el corte en
+300 bits. Cualquier valor entre ~280 y ~380 bits selecciona exactamente el
+mismo conjunto, por lo que el resultado no depende de la posición exacta del
+corte. Los primeros hits debajo del corte son kinasas del grupo STE20
+(STK3/4, STK24-26, MAP4K, KIC1, STE20), que pertenecen al mismo grupo STE que
+las MAPKK y son las kinasas más parecidas fuera de ellas.
+
+**Control positivo.** Las 18 secuencias de la semilla que pertenecen a especies
+del análisis aparecen todas por encima del corte.
+
+**Resultado.** 50 hits superan el corte. Por especie: 3 en la mayoría de los
+hongos, 7 en *H. sapiens* (MAP2K1-7) y tres casos particulares:
+- *S. cerevisiae* (4): MKK1 y MKK2 son parálogos de la duplicación genómica
+  completa del linaje. *K. lactis*, que divergió antes de esa duplicación,
+  tiene 3.
+- *N. crassa* (4): dos entradas (V5ILY0 y V5INR7, ambas `mek-2`) son isoformas
+  del mismo gen. Son idénticas en los primeros ~400 aminoácidos y difieren
+  solo en el extremo C-terminal (último exón alternativo). Se conservó la más
+  larga (V5ILY0) y se excluyó V5INR7 (`excluir.txt`).
+- *Y. lipolytica* (2): el hit siguiente tiene 252,2 bits, dentro del rango de
+  las STE20, así que no hay una tercera MAPKK cerca del corte.
+  **Pendiente:** identificar con el árbol qué subfamilia falta y evaluar si se
+  trata de una pérdida real o de un gen no anotado.
+
+Set final: **49 MAPKK** (`resultados/mapkk.fasta`).
