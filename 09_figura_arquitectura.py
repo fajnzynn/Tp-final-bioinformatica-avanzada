@@ -1,5 +1,8 @@
 import pandas as pd
 import matplotlib.pyplot as plt
+from matplotlib.patches import Patch
+
+plt.rcParams["hatch.linewidth"] = 1.5
 
 tabla = pd.read_csv("resultados/regiones_pbs2.tsv", sep="\t")
 
@@ -12,13 +15,18 @@ ax.barh(y, tabla["n_term"], left=-tabla["n_term"], color=colores["n"], label="N-
 ax.barh(y, tabla["kinasa"], left=0, color=colores["k"], label="Dominio kinasa", **borde)
 ax.barh(y, tabla["c_term"], left=tabla["kinasa"], color=colores["c"], label="C-terminal", **borde)
 
+for i, fila in tabla.iterrows():
+    if pd.notna(fila["ins_largo"]):
+        ax.barh(i, fila["ins_largo"], left=fila["ins_desde"],
+                color="none", hatch="////", edgecolor="white", linewidth=0)
+
 # nombres de especie; asterisco = dominio partido por la inserción
-etiquetas = [e + (" *" if f == 2 else "") for e, f in zip(tabla["especie"], tabla["fragmentos"])]
+etiquetas = list(tabla["especie"])
 ax.set_yticks(list(y))
 ax.set_yticklabels(etiquetas, fontstyle="italic")
 ax.invert_yaxis()                      # primera especie arriba
 
-# líneas finas entre linajes
+# nombres de linaje
 
 for linaje in tabla["linaje"].unique():
     indices = tabla.index[tabla["linaje"] == linaje]
@@ -32,9 +40,14 @@ for i in range(1, len(tabla)):
 
 ax.axvline(0, color="#999999", linewidth=0.8)
 ax.set_xlabel("Posición relativa al inicio del dominio kinasa (aa)")
-ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, 1.08), frameon=False)
 ax.spines[["top", "right", "left"]].set_visible(False)
 ax.tick_params(axis="y", length=0)
+
+manejadores, nombres = ax.get_legend_handles_labels()
+manejadores.append(Patch(facecolor="#257de0", hatch="////", edgecolor="white"))
+nombres.append("Inserción (aprox.)")
+ax.legend(manejadores, nombres, ncol=4, loc="upper center",
+          bbox_to_anchor=(0.5, 1.08), frameon=False)
 
 fig.tight_layout()
 fig.savefig("resultados/arquitectura_pbs2.png", dpi=200, bbox_inches="tight")
