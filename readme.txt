@@ -148,6 +148,26 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
    Extrae las secuencias completas de los ortólogos de Pbs2 en
    `resultados/pbs2.fasta`.
 
+10. **Paso manual:** descargar el perfil Pkinase de Pfam (PF00069) desde InterPro
+    y guardarlo como `data/pfam/PF00069.hmm`.
+
+11. `python 08_regiones_pbs2.py`
+    Ubica el dominio kinasa en cada Pbs2 y genera `resultados/regiones_pbs2.tsv`.
+
+12. `python 09_figura_arquitectura.py`
+    Genera `resultados/arquitectura_pbs2.png`.
+
+13. `python 10_cortar_regiones.py`
+    Separa el N-terminal y la kinasa de cada Pbs2 y alinea cada región con MAFFT.
+
+14. `python 11_control_barajado.py`
+    Baraja los N-terminales (`random.seed(42)`) y los alinea con el mismo método.
+
+15. `python 12_identidad.py`
+    Calcula la identidad entre pares por región y genera `resultados/identidad_pbs2.tsv`.
+
+16. `python 13_figura_identidad.py`
+    Genera `resultados/identidad_pbs2.png`.
 
 Para verificar las descargas:
 
@@ -272,3 +292,59 @@ subfamilias ni secuencias humanas.
 Mkk1/2 (Q6CET2). No se identificó un ortólogo de Ste7 en su proteoma de
 referencia. No se evaluó si el gen está presente sin anotar en el genoma.
 
+## Regiones de Pbs2
+
+**Dominio kinasa.** Se ubicó con el perfil Pkinase de Pfam (PF00069, descargado
+de InterPro el [fecha]) mediante `hmmsearch --domtblout` sobre los 14 Pbs2. Se
+conservaron los hits con E-value de dominio < 0,01 (se descartó un hit espurio en
+*K. lactis*, E = 6,7). Cuando el dominio aparece en más de un fragmento, se tomó
+desde el inicio del primero hasta el final del último. Cada proteína se dividió en
+N-terminal, dominio kinasa y C-terminal (`regiones_pbs2.tsv`,
+`arquitectura_pbs2.png`).
+
+**Resultados:**
+- Kinasa: 257–264 aa en 8 de las 9 especies que no son Pezizomycotina;
+  275 en *C. neoformans*.
+- N-terminal: 170 (*P. ostreatus*) a 417 aa (*K. lactis*), con variación amplia
+  incluso dentro de Saccharomycotina.
+- C-terminal: 26–91 aa; las 5 Pezizomycotina tienen entre 82 y 91.
+
+**Inserción en Pezizomycotina.** En las 5 especies de Pezizomycotina, el dominio
+kinasa aparece partido en dos fragmentos: el primero cubre las posiciones ~2–23
+del perfil y el segundo retoma en ~13–22. El dominio es unos 35–45 aa más largo
+que en el resto. En ninguna otra especie ocurre. La inserción también está
+presente en el Pbs2 revisado de *Verticillium dahliae* (G2WX04), especie que no
+forma parte del análisis. La ubicación marcada en la figura es aproximada: los
+bordes de los fragmentos de HMMER no definen los límites exactos de la inserción.
+
+## Conservación de secuencia por región
+
+Las regiones N-terminal y kinasa se alinearon por separado con MAFFT L-INS-i
+(el mismo método para ambas). Para cada par de especies (91 pares por región) se
+calculó la identidad sobre las posiciones sin gap en ninguna de las dos
+secuencias.
+
+**Control.** Para estimar la identidad esperada por azar, las secuencias
+N-terminales se barajaron (manteniendo su composición; `random.seed(42)`), se
+alinearon con el mismo método y se calculó la identidad igual.
+
+| | Mismo linaje (n = 23) | Distinto linaje (n = 68) |
+|---|---|---|
+| Kinasa | 75 % | 64 % |
+| N-terminal | 37 % | 25 % |
+| N-terminal barajado | 18 % | 17 % |
+
+(medianas; `identidad_pbs2.tsv`, `identidad_pbs2.png`)
+
+El dominio kinasa conserva más del 60 % de identidad incluso entre linajes
+distintos. El N-terminal solo muestra conservación clara entre especies cercanas
+(hasta 60 % entre Sordariomycetes y 50 % entre *S. cerevisiae* y *K. lactis*);
+entre linajes distintos queda apenas por encima del azar. El control barajado no
+depende del parentesco (18 % y 17 %), como se espera tras eliminar el orden de
+las secuencias.
+
+**Limitaciones:**
+- El control se hizo con una sola réplica de barajado: es suficiente para
+  estimar la media, pero no para caracterizar los extremos de la distribución.
+- Los pares que incluyen a *P. ostreatus* comparan menos posiciones (~130) por
+  tener el N-terminal más corto, lo que hace su identidad más imprecisa.

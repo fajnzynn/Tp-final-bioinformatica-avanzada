@@ -1,4 +1,17 @@
 import pandas as pd
+import os
+import subprocess
+
+"""
+# El perfil de Pfam se descarga a mano (ver README). Si falta, avisar en vez de fallar raro.
+if not os.path.exists("data/pfam/PF00069.hmm"):
+    raise SystemExit("Falta data/pfam/PF00069.hmm: descargarlo de InterPro (ver README)")
+
+# Buscar el dominio kinasa en los 14 Pbs2
+subprocess.run("hmmsearch --domtblout resultados/pbs2_pkinase.domtbl "
+               "data/pfam/PF00069.hmm resultados/pbs2.fasta > /dev/null",
+               shell=True, check=True)
+""" ### corrido a mano
 
 dominios = {}  # accesión -> {"largo", "inicio", "fin", "fragmentos"}
 

@@ -1,0 +1,33 @@
+from Bio import SeqIO
+from itertools import combinations
+import pandas as pd
+
+proteomas = pd.read_csv("proteomas.tsv", sep="\t")
+linaje_de = {e.replace(" ", "_"): l for e, l in zip(proteomas["especie"], proteomas["linaje"])}
+
+def identidad(a, b):
+    """% de identidad entre dos secuencias alineadas, sobre las posiciones sin gap en ninguna."""
+    comparadas = 0
+    iguales = 0
+    for x, y in zip(a, b):
+        if x == "-" or y == "-":
+            continue
+        comparadas += 1
+        if x == y:
+            iguales += 1
+    return 100 * iguales / comparadas, comparadas
+
+filas = []
+for region in ["kinasa", "nterm", "nterm_barajado"]:
+    registros = list(SeqIO.parse(f"resultados/pbs2_{region}_aln.fasta", "fasta"))
+    for r1, r2 in combinations(registros, 2):
+        ident, comp = identidad(str(r1.seq), str(r2.seq))
+        filas.append({"region": region, "especie_1": r1.id, "especie_2": r2.id,
+                      "identidad": ident, "comparadas": comp,"relacion": "mismo linaje" if linaje_de[r1.id] == linaje_de[r2.id] else "distinto linaje"})
+
+tabla = pd.DataFrame(filas)
+tabla.to_csv("resultados/identidad_pbs2.tsv", sep="\t", index=False)
+print(len(tabla), "comparaciones")
+print(tabla.groupby("region")["identidad"].describe())
+nterm = tabla[tabla["region"] == "nterm"]
+print(tabla.groupby(["region", "relacion"])["identidad"].median())
