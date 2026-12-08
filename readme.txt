@@ -247,6 +247,9 @@ hongos, 7 en *H. sapiens* (MAP2K1-7) y tres casos particulares:
 
 Set final: **49 MAPKK** (`resultados/mapkk.fasta`).
 
+Con el perfil genérico Pkinase de Pfam, las 50 MAPKK quedan distribuidas entre los puestos ~100 y 1126, con 1076 kinasas de otros tipos intercaladas,
+sin ningún salto que permita separarlas (comparacion_perfiles.png)".
+
 ## Identificación de MAPKK
 
 **Perfil HMM.** La semilla (23 secuencias) se alineó con MAFFT L-INS-i

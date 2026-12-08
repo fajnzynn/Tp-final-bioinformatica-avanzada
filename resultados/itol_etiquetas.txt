@@ -1,0 +1,52 @@
+LABELS
+SEPARATOR TAB
+DATA
+K._phaffii_C4QW44	K. phaffii
+K._phaffii_C4QX68	K. phaffii
+C._albicans_Q5A6T5	C. albicans
+K._lactis_Q6CSZ8	K. lactis
+S._cerevisiae_P06784	S. cerevisiae
+A._nidulans_Q5B7Q8	A. nidulans
+B._cinerea_A0A384JG14	B. cinerea
+N._crassa_V5ILY0	N. crassa
+M._oryzae_G4NEB8	M. oryzae
+F._graminearum_A0A1C3YIZ8	F. graminearum
+U._maydis_Q99078	U. maydis
+C._neoformans_J9VU25	C. neoformans
+P._ostreatus_A0A8H7DMD6	P. ostreatus
+S._pombe_P10506	S. pombe
+K._phaffii_C4QXY2	K. phaffii
+K._lactis_Q6CRQ2	K. lactis
+S._cerevisiae_P32490	S. cerevisiae
+S._cerevisiae_P32491	S. cerevisiae
+C._albicans_A0A1D8PHG7	C. albicans
+Y._lipolytica_Q6CET2	Y. lipolytica
+A._nidulans_Q5B5J1	A. nidulans
+B._cinerea_A0A384JD52	B. cinerea
+N._crassa_Q7RYZ6	N. crassa
+M._oryzae_G4N6Z6	M. oryzae
+F._graminearum_A0A0E0SGT0	F. graminearum
+S._pombe_Q9Y884	S. pombe
+U._maydis_A0A0D1DW86	U. maydis
+C._neoformans_J9VLX8	C. neoformans
+P._ostreatus_A0A8H6ZU70	P. ostreatus
+H._sapiens_P36507	MAP2K2
+H._sapiens_Q02750	MAP2K1
+H._sapiens_Q13163	MAP2K5
+H._sapiens_O14733	MAP2K7
+H._sapiens_P45985	MAP2K4
+H._sapiens_P46734	MAP2K3
+H._sapiens_P52564	MAP2K6
+U._maydis_A0A0D1CA86	U. maydis
+P._ostreatus_A0A8H6ZY47	P. ostreatus
+C._neoformans_J9VML0	C. neoformans
+S._pombe_P33886	S. pombe
+A._nidulans_Q5BEU9	A. nidulans
+N._crassa_V5IQK3	N. crassa
+F._graminearum_I1RWL6	F. graminearum
+M._oryzae_Q2KEK2	M. oryzae
+B._cinerea_A0A384JU74	B. cinerea
+Y._lipolytica_Q6CEG1	Y. lipolytica
+C._albicans_A0A1D8PKE2	C. albicans
+K._lactis_Q6CN49	K. lactis
+S._cerevisiae_P08018	S. cerevisiae
