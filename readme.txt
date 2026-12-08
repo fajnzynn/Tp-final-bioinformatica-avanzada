@@ -197,6 +197,18 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
 18. `python 15_figura_plddt.py`
     Genera `resultados/plddt_pbs2.png`.
 
+19. `python 16_comparar_perfiles.py`
+    Compara el perfil propio con el perfil Pkinase de Pfam.
+    Genera `resultados/comparacion_perfiles.png`.
+
+20. `python 17_itol.py`
+    Genera `resultados/itol_arbol.nwk`, `itol_colores.txt` e `itol_etiquetas.txt`.
+    **Paso manual:** subir el árbol a iTOL (itol.embl.de), arrastrar los dos
+    archivos de anotación, elegir el modo "Unrooted" y exportar la imagen.
+
+21. `pymol -cq 18_imagen_estructura.py`
+    Imágenes de los modelos de Pbs2 de *F. graminearum* y *S. cerevisiae*
+    superpuestos por la kinasa: `resultados/estructura_*.png`.
 
 Para verificar las descargas:
 
@@ -422,3 +434,7 @@ idéntica a la usada en el análisis.
   información evolutiva para la predicción.
 - Los modelos corresponden a la proteína aislada; regiones desordenadas pueden
   plegarse al unirse a sus socios (Sho1, Ste11), lo que este análisis no evalúa.
+
+
+"La superposición estructural del dominio kinasa de F. graminearum y S. cerevisiae (PyMOL, super) da un RMSD de 0,55 Å sobre 189 carbonos alfa,
+entre modelos predichos".
