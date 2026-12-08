@@ -1,3 +1,12 @@
+"""
+13_figura_identidad.py
+Figura de identidad entre pares por región y por relación (mismo o distinto
+linaje), con el rango del control barajado como referencia.
+
+Entrada: resultados/identidad_pbs2.tsv
+Salida:  resultados/identidad_pbs2.png
+"""
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt

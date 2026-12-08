@@ -1,3 +1,14 @@
+"""
+11_control_barajado.py
+Control de identidad esperada por azar: baraja cada N-terminal (misma composición,
+sin orden) y lo alinea con el mismo método que las secuencias reales.
+
+Entrada: resultados/pbs2_nterm.fasta
+Salida:  resultados/pbs2_nterm_barajado.fasta, resultados/pbs2_nterm_barajado_aln.fasta
+
+Semilla fija (random.seed(42)) para que el resultado sea reproducible.
+"""
+
 import random
 import subprocess
 from Bio import SeqIO

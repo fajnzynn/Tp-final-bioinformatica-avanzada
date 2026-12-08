@@ -1,3 +1,13 @@
+"""
+10_cortar_regiones.py
+Separa el N-terminal y el dominio kinasa de cada Pbs2 y alinea cada región con
+MAFFT L-INS-i (el mismo método para ambas).
+
+Entrada: resultados/pbs2.fasta, resultados/regiones_pbs2.tsv
+Salida:  resultados/pbs2_nterm.fasta, resultados/pbs2_kinasa.fasta
+         resultados/pbs2_nterm_aln.fasta, resultados/pbs2_kinasa_aln.fasta
+"""
+
 from Bio import SeqIO
 import pandas as pd
 import subprocess

@@ -1,3 +1,12 @@
+"""
+09_figura_arquitectura.py
+Figura de arquitectura de los 14 Pbs2: N-terminal, kinasa y C-terminal,
+alineados por el inicio del dominio kinasa, con la inserción marcada.
+
+Entrada: resultados/regiones_pbs2.tsv
+Salida:  resultados/arquitectura_pbs2.png
+"""
+
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch

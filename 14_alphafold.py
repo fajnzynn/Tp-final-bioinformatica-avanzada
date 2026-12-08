@@ -1,3 +1,15 @@
+"""
+14_alphafold.py
+Descarga los modelos de AlphaFold DB de los 14 Pbs2 y resume el pLDDT por región.
+
+Entrada: resultados/regiones_pbs2.tsv, resultados/pbs2.fasta
+Salida:  data/alphafold/{accesion}.cif (modelos)
+         resultados/plddt_regiones.tsv (pLDDT medio y fracción < 50 por región)
+         resultados/plddt_por_residuo.tsv (pLDDT de cada residuo)
+
+Solo se usa un modelo si su secuencia es idéntica a la nuestra. El pLDDT se lee
+del carbono alfa de cada residuo (columna B-factor del archivo).
+"""
 import os
 import requests
 import pandas as pd

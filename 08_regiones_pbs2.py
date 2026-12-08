@@ -1,3 +1,19 @@
+"""
+08_regiones_pbs2.py
+Divide cada Pbs2 en N-terminal, dominio kinasa y C-terminal.
+
+Entrada: resultados/pbs2.fasta, data/pfam/PF00069.hmm (descarga manual, ver README),
+         resultados/subfamilias.tsv, proteomas.tsv
+Salida:  resultados/pbs2_pkinase.domtbl (hmmsearch --domtblout)
+         resultados/regiones_pbs2.tsv (largo de cada región y posición de la inserción)
+
+Se conservan los hits de dominio con E-value < 0,01. Si el dominio aparece en más
+de un fragmento, se toma desde el inicio del primero hasta el final del último, y
+el hueco entre fragmentos se registra como inserción (ins_desde: relativo al inicio
+de la kinasa; ins_largo). Los bordes de la inserción son aproximados.
+"""
+
+
 import pandas as pd
 import os
 import subprocess

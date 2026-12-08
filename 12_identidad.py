@@ -1,3 +1,16 @@
+"""
+12_identidad.py
+Identidad entre todos los pares de especies (91 pares) para la kinasa, el
+N-terminal y el N-terminal barajado.
+
+Entrada: resultados/pbs2_{kinasa,nterm,nterm_barajado}_aln.fasta, proteomas.tsv
+Salida:  resultados/identidad_pbs2.tsv (identidad, posiciones comparadas y si el
+         par es del mismo linaje)
+
+Identidad = % de posiciones iguales entre las posiciones sin gap en ninguna de
+las dos secuencias.
+"""
+
 from Bio import SeqIO
 from itertools import combinations
 import pandas as pd

@@ -16,6 +16,28 @@ Flujo general:
 3. Comparar los Pbs2 identificados a nivel de secuencia (alineamiento múltiple,
    conservación de dominios y motivos) y de estructura (modelos de AlphaFold DB).
 
+## Resultados principales
+
+- Se identificó un ortólogo de Pbs2 en cada una de las 14 especies de hongos,
+  mediante un perfil HMM propio y un árbol de MAPKK con asignación automática
+  de subfamilias. *Y. lipolytica* carece de ortólogo de Ste7 en su proteoma.
+- El dominio kinasa de Pbs2 es conservado en largo (~260 aa), secuencia (>60 %
+  de identidad entre linajes) y estructura (pLDDT ~85).
+- El N-terminal varía en largo (170-417 aa), conserva secuencia solo entre
+  especies cercanas (entre linajes queda cerca del azar) y está predicho como
+  mayoritariamente desordenado.
+- Las Pezizomycotina presentan dos novedades propias del linaje: un loop
+  desordenado de ~35-45 aa insertado en el lóbulo N de la kinasa y un tramo
+  plegado adicional en el C-terminal.
+
+## Perspectivas
+
+- Evaluar la conservación del motivo de unión a Sho1 en el N-terminal.
+- Delimitar con precisión la inserción de Pezizomycotina mediante alineamiento.
+- Buscar el gen de Ste7 en el genoma de *Y. lipolytica* (tblastn).
+- Repetir el control barajado con varias réplicas.
+
+
 ## Dependencias
 
 Probado en Linux (Debian/Ubuntu).
@@ -168,6 +190,13 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
 
 16. `python 13_figura_identidad.py`
     Genera `resultados/identidad_pbs2.png`.
+
+17. `python 14_alphafold.py`
+    Descarga los modelos de AlphaFold DB y calcula el pLDDT por región.
+
+18. `python 15_figura_plddt.py`
+    Genera `resultados/plddt_pbs2.png`.
+
 
 Para verificar las descargas:
 
@@ -348,3 +377,45 @@ las secuencias.
   estimar la media, pero no para caracterizar los extremos de la distribución.
 - Los pares que incluyen a *P. ostreatus* comparan menos posiciones (~130) por
   tener el N-terminal más corto, lo que hace su identidad más imprecisa.
+
+## Estructura predicha (AlphaFold)
+
+**Modelos.** Se descargaron de AlphaFold DB (modelos v6) mediante su API, el
+[fecha]. Los 14 Pbs2 tienen modelo, y en los 14 la secuencia del modelo es
+idéntica a la usada en el análisis.
+
+**pLDDT.** Para cada residuo se tomó el pLDDT (confianza de la predicción,
+0-100) del carbono alfa. Se usó pLDDT < 50 como indicador de probable desorden.
+
+| Región | pLDDT (mediana) | Residuos con pLDDT < 50 |
+|---|---|---|
+| Kinasa | 85 | 7 % |
+| C-terminal | 62 | 44 % |
+| N-terminal | 42 | 79 % |
+| Inserción (Pezizomycotina) | 39 | 82 % |
+
+(`plddt_regiones.tsv`, `plddt_pbs2.png`)
+
+**Observaciones:**
+- El N-terminal está predicho como mayoritariamente desordenado en las 14
+  especies, con pocos tramos cortos de confianza baja a media. La excepción es
+  *K. lactis*, con un tramo de pLDDT > 90 entre las posiciones −330 y −280
+  respecto del inicio de la kinasa.
+- La región plegada comienza ~40 residuos antes del inicio del dominio
+  definido por Pfam, en prácticamente todas las especies.
+- Dentro de la kinasa hay una región de menor confianza común a todas las
+  especies (alrededor de +150 a +175), compatible con el loop de activación.
+- La inserción de Pezizomycotina está predicha como desordenada, y la zona de
+  baja confianza se extiende más allá de los bordes estimados por HMMER
+  (hasta ~+55-60), coherente con una inserción de ~35-45 aa.
+- Las 5 Pezizomycotina tienen un tramo plegado adicional en el C-terminal
+  (alrededor de +330 a +360), ausente en las demás especies.
+- *C. neoformans* muestra una región de baja confianza cerca de +90 a +105, no
+  presente en las demás especies, que podría corresponder a una inserción corta
+  (su dominio kinasa es ~12 residuos más largo). No confirmado.
+
+**Limitaciones:**
+- Un pLDDT bajo indica desorden probable, pero también puede reflejar falta de
+  información evolutiva para la predicción.
+- Los modelos corresponden a la proteína aislada; regiones desordenadas pueden
+  plegarse al unirse a sus socios (Sho1, Ste11), lo que este análisis no evalúa.

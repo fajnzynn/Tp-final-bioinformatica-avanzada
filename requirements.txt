@@ -2,4 +2,4 @@ python
 pandas
 biopython
 matplotlib
-
+numpy
