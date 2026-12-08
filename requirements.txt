@@ -1,8 +1,5 @@
 python
-requests
-os
 pandas
 biopython
-hmmer
-MAFFT
-iqtree2
+matplotlib
+

@@ -134,11 +134,27 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
    Aplica el corte de score, quita las accesiones de `excluir.txt`, escribe
    `resultados/mapkk.fasta` y genera el gráfico `resultados/scores_hmmsearch.png`.
 
+7. `./05_arbol.sh`
+   Alinea las MAPKK contra el perfil (`hmmalign --trim`), conserva solo las
+   columnas del modelo (`05_columnas_modelo.py`) y construye el árbol con
+   IQ-TREE. Genera `resultados/arbol_mapkk.treefile` y el reporte
+   `resultados/arbol_mapkk.iqtree`.
+
+8. `python 06_analisis_arbol.py`
+   Asigna cada MAPKK a una subfamilia a partir del árbol y de `anclas.tsv`.
+   Genera `resultados/subfamilias.tsv`.
+
+9. `python 07_extraer_pbs2.py`
+   Extrae las secuencias completas de los ortólogos de Pbs2 en
+   `resultados/pbs2.fasta`.
+
+
 Para verificar las descargas:
 
-    for f in data/proteomas/*.fasta.gz; do echo "$f $(zcat "$f" | grep -c '>')"; done
-    grep -c ">" semilla.fasta    # debe dar 23
-    grep -c ">" resultados/mapkk.fasta    # debe dar 49
+	for f in data/proteomas/*.fasta.gz; do echo "$f $(zcat "$f" | grep -c '>')"; done
+	grep -c ">" semilla.fasta    # debe dar 23
+	grep -c ">" resultados/mapkk.fasta    # debe dar 49
+	grep -c ">" resultados/pbs2.fasta # debe dar 14
 
 ## Identificación de MAPKK
 
