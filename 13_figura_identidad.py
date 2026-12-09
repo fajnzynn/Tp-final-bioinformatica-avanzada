@@ -10,8 +10,12 @@ Salida:  resultados/identidad_pbs2.png
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
+import sys
 
-tabla = pd.read_csv("resultados/identidad_pbs2.tsv", sep="\t")
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
+
+tabla = pd.read_csv(f"resultados/identidad_{TAG}.tsv", sep="\t")
 rng = np.random.default_rng(42)        # azar reproducible para el desplazamiento de los puntos
 
 colores = {"kinasa": "#257de0", "nterm": "#f47230"}
@@ -44,6 +48,7 @@ ax.set_ylabel("Identidad entre pares (%)")
 ax.set_ylim(0, 100)
 ax.set_xlim(-0.6, 4.8)
 ax.spines[["top", "right"]].set_visible(False)
+ax.set_title(SUBFAMILIA, loc="left", pad=30, fontweight="bold")
 
 fig.tight_layout()
-fig.savefig("resultados/identidad_pbs2.png", dpi=200, bbox_inches="tight")
+fig.savefig(f"resultados/identidad_{TAG}.png", dpi=200, bbox_inches="tight")

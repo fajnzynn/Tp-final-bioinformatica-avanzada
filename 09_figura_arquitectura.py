@@ -10,10 +10,14 @@ Salida:  resultados/arquitectura_pbs2.png
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
+import sys
+
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
 
 plt.rcParams["hatch.linewidth"] = 1.5
 
-tabla = pd.read_csv("resultados/regiones_pbs2.tsv", sep="\t")
+tabla = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
 
 colores = {"n": "#f47230", "k": "#257de0", "c": "#00b894"}  #naranja, azul y aqua(?)
 y = range(len(tabla))
@@ -51,12 +55,22 @@ ax.axvline(0, color="#999999", linewidth=0.8)
 ax.set_xlabel("Posición relativa al inicio del dominio kinasa (aa)")
 ax.spines[["top", "right", "left"]].set_visible(False)
 ax.tick_params(axis="y", length=0)
+ax.set_title(SUBFAMILIA, loc="left", pad=30, fontweight="bold")
 
-manejadores, nombres = ax.get_legend_handles_labels()
-manejadores.append(Patch(facecolor="#257de0", hatch="////", edgecolor="white"))
-nombres.append("Inserción (aprox.)")
+
+## chequear si hay una inserción
+
+if tabla["ins_largo"].notna().any():
+    manejadores.append(Patch(facecolor="#257de0", hatch="////", edgecolor="white"))
+    nombres.append("Inserción (aprox.)")
+
 ax.legend(manejadores, nombres, ncol=4, loc="upper center",
           bbox_to_anchor=(0.5, 1.08), frameon=False)
 
+
+## escala del eje x
+
+ax.set_xlim(-430, 520)
+
 fig.tight_layout()
-fig.savefig("resultados/arquitectura_pbs2.png", dpi=200, bbox_inches="tight")
+fig.savefig(f"resultados/arquitectura_{TAG}.png", dpi=200, bbox_inches="tight")

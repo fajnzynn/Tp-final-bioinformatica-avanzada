@@ -12,9 +12,13 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import Rectangle
 from matplotlib.colors import ListedColormap, BoundaryNorm
+import sys
 
-regiones = pd.read_csv("resultados/regiones_pbs2.tsv", sep="\t")
-residuos = pd.read_csv("resultados/plddt_por_residuo.tsv", sep="\t")
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
+
+regiones = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
+residuos = pd.read_csv(f"resultados/plddt_por_residuo_{TAG}.tsv", sep="\t")
 bandas = ListedColormap(["#cce3fd", "#84b9f3", "#2370cd", "#0e3d7e"])   # de claro a oscuro
 bandas.set_bad("white")
 norma = BoundaryNorm([0, 50, 70, 90, 100], bandas.N)
@@ -53,12 +57,16 @@ ax.set_yticks(range(len(regiones)))
 ax.set_yticklabels(regiones["especie"], fontstyle="italic")
 ax.set_xlabel("Posición relativa al inicio del dominio kinasa (aa)")
 ax.tick_params(axis="y", length=0)
+ax.set_title(SUBFAMILIA, loc="left", pad=30, fontweight="bold")
+
 for lado in ["top", "right", "left"]:
     ax.spines[lado].set_visible(False)
 
 barra = fig.colorbar(im, ax=ax, fraction=0.03, pad=0.02)
 barra.set_label("pLDDT")
 barra.set_ticks([0, 50, 70, 90, 100])
+ax.set_xlim(-430, 520)
+
 
 fig.tight_layout()
-fig.savefig("resultados/plddt_pbs2.png", dpi=200, bbox_inches="tight")
+fig.savefig(f"resultados/plddt_{TAG}.png", dpi=200, bbox_inches="tight")

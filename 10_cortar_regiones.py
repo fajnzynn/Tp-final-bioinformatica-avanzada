@@ -11,17 +11,20 @@ Salida:  resultados/pbs2_nterm.fasta, resultados/pbs2_kinasa.fasta
 from Bio import SeqIO
 import pandas as pd
 import subprocess
+import sys
 
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
 
-tabla = pd.read_csv("resultados/regiones_pbs2.tsv", sep="\t")
+tabla = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
 
 # diccionario accesión -> secuencia completa
 secuencias = {}
-for registro in SeqIO.parse("resultados/pbs2.fasta", "fasta"):
+for registro in SeqIO.parse(f"resultados/{TAG}.fasta", "fasta"):
     acc = registro.id.split("|")[1]
     secuencias[acc] = str(registro.seq)
 
-with open("resultados/pbs2_nterm.fasta", "w") as f_n, open("resultados/pbs2_kinasa.fasta", "w") as f_k:
+with open(f"resultados/{TAG}_nterm.fasta", "w") as f_n, open(f"resultados/{TAG}_kinasa.fasta", "w") as f_k:
     for i, fila in tabla.iterrows():
         seq = secuencias[fila["accesion"]]
         nombre = fila["especie"].replace(" ", "_")
@@ -37,5 +40,5 @@ with open("resultados/pbs2_nterm.fasta", "w") as f_n, open("resultados/pbs2_kina
 
 for region in ["nterm", "kinasa"]:
     subprocess.run(f"mafft --quiet --localpair --maxiterate 1000 "
-                   f"resultados/pbs2_{region}.fasta > resultados/pbs2_{region}_aln.fasta",
+                   f"resultados/{TAG}_{region}.fasta > resultados/{TAG}_{region}_aln.fasta",
                    shell=True, check=True)

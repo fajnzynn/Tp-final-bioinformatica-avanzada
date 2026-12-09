@@ -1,0 +1,14 @@
+especie	linaje	accesion	largo	n_term	kinasa	c_term	fragmentos	ins_desde	ins_largo
+Saccharomyces cerevisiae	Saccharomycotina	P06784	515	190	276	49	1		
+Candida albicans	Saccharomycotina	Q5A6T5	589	248	315	26	1		
+Kluyveromyces lactis	Saccharomycotina	Q6CSZ8	504	165	277	62	1		
+Komagataella phaffii	Saccharomycotina	C4QX68	426	132	257	37	1		
+Schizosaccharomyces pombe	Taphrinomycotina	P10506	340	65	255	20	1		
+Aspergillus nidulans	Pezizomycotina	Q5B7Q8	539	66	267	206	1		
+Neurospora crassa	Pezizomycotina	V5ILY0	511	60	265	186	1		
+Magnaporthe oryzae	Pezizomycotina	G4NEB8	415	60	265	90	1		
+Fusarium graminearum	Pezizomycotina	A0A1C3YIZ8	518	64	265	189	1		
+Botrytis cinerea	Pezizomycotina	A0A384JG14	520	67	265	188	1		
+Cryptococcus neoformans	Basidiomycota	J9VU25	461	138	300	23	1		
+Ustilago maydis	Basidiomycota	Q99078	435	108	309	18	1		
+Pleurotus ostreatus	Basidiomycota	A0A8H7DMD6	430	115	315	0	1		

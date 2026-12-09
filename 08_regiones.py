@@ -17,21 +17,24 @@ de la kinasa; ins_largo). Los bordes de la inserción son aproximados.
 import pandas as pd
 import os
 import subprocess
+import sys
 
-"""
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
+
+
 # El perfil de Pfam se descarga a mano (ver README). Si falta, avisar en vez de fallar raro.
 if not os.path.exists("data/pfam/PF00069.hmm"):
     raise SystemExit("Falta data/pfam/PF00069.hmm: descargarlo de InterPro (ver README)")
 
 # Buscar el dominio kinasa en los 14 Pbs2
-subprocess.run("hmmsearch --domtblout resultados/pbs2_pkinase.domtbl "
-               "data/pfam/PF00069.hmm resultados/pbs2.fasta > /dev/null",
+subprocess.run(f"hmmsearch --domtblout resultados/{TAG}_pkinase.domtbl "
+               f"data/pfam/PF00069.hmm resultados/{TAG}.fasta > /dev/null",
                shell=True, check=True)
-""" ### corrido a mano
 
 dominios = {}  # accesión -> {"largo", "inicio", "fin", "fragmentos"}
 
-for linea in open("resultados/pbs2_pkinase.domtbl"):
+for linea in open(f"resultados/{TAG}_pkinase.domtbl"):
 	if linea.startswith("#"):
 		continue
 	c = linea.split()
@@ -56,15 +59,15 @@ for linea in open("resultados/pbs2_pkinase.domtbl"):
 subfamilias = pd.read_csv("resultados/subfamilias.tsv", sep="\t")
 proteomas = pd.read_csv("proteomas.tsv", sep="\t")
 
-solo_pbs2 = subfamilias[subfamilias["subfamilia"] == "Pbs2"]
-pbs2_de = dict(zip(solo_pbs2["especie"], solo_pbs2["accesion"]))   # especie -> accesión
+solo_fs = subfamilias[subfamilias["subfamilia"] == SUBFAMILIA]
+acc_de = dict(zip(solo_fs["especie"], solo_fs["accesion"]))   # especie -> accesión
 linaje_de = dict(zip(proteomas["especie"], proteomas["linaje"]))   # especie -> linaje
 
 filas = []
 for especie in proteomas["especie"]:
-    if especie not in pbs2_de:
+    if especie not in acc_de:
         continue
-    acc = pbs2_de[especie]
+    acc = acc_de[especie]
     d = dominios[acc]
 
     n_term = d["inicio"] - 1
@@ -85,5 +88,5 @@ for especie in proteomas["especie"]:
                   "ins_desde": ins_desde, "ins_largo": ins_largo})
 
 tabla = pd.DataFrame(filas)
-tabla.to_csv("resultados/regiones_pbs2.tsv", sep="\t", index=False)
+tabla.to_csv(f"resultados/regiones_{TAG}.tsv", sep="\t", index=False)
 print(tabla)

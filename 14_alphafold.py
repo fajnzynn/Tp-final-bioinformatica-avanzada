@@ -15,9 +15,13 @@ import requests
 import pandas as pd
 from Bio import SeqIO
 from Bio.PDB import MMCIFParser
+import sys
 
-regiones = pd.read_csv("resultados/regiones_pbs2.tsv", sep="\t")
-secuencias = {r.id.split("|")[1]: str(r.seq) for r in SeqIO.parse("resultados/pbs2.fasta", "fasta")}
+SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
+TAG = SUBFAMILIA.lower().replace("/", "")
+
+regiones = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
+secuencias = {r.id.split("|")[1]: str(r.seq) for r in SeqIO.parse(f"resultados/{TAG}.fasta", "fasta")}
 os.makedirs("data/alphafold", exist_ok=True)
 
 for i, fila in regiones.iterrows():
@@ -60,6 +64,8 @@ for i, fila in regiones.iterrows():
         tramos["insercion"] = plddt[a:a + int(fila["ins_largo"])]
 
     for region, valores in tramos.items():
+        if len(valores) == 0:       # región vacía (ej. sin C-terminal): no hay nada que promediar
+            continue
         resumen.append({"especie": fila["especie"], "region": region,
                         "plddt_medio": sum(valores) / len(valores),
                         "frac_desorden": sum(v < 50 for v in valores) / len(valores)})
@@ -68,6 +74,6 @@ for i, fila in regiones.iterrows():
         por_residuo.append({"especie": fila["especie"], "posicion": pos,
                             "relativa": pos - (n + 1), "plddt": v})
 
-pd.DataFrame(resumen).to_csv("resultados/plddt_regiones.tsv", sep="\t", index=False)
-pd.DataFrame(por_residuo).to_csv("resultados/plddt_por_residuo.tsv", sep="\t", index=False)
+pd.DataFrame(resumen).to_csv(f"resultados/plddt_regiones_{TAG}.tsv", sep="\t", index=False)
+pd.DataFrame(por_residuo).to_csv(f"resultados/plddt_por_residuo_{TAG}.tsv", sep="\t", index=False)
 print(pd.DataFrame(resumen).groupby("region")[["plddt_medio", "frac_desorden"]].median())

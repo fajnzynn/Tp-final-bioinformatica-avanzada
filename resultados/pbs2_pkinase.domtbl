@@ -29,5 +29,5 @@ tr|Q2KEK2|Q2KEK2_PYRO7         -            685 Pkinase              PF00069.32 
 # Target file:     resultados/pbs2.fasta
 # Option settings: hmmsearch --domtblout resultados/pbs2_pkinase.domtbl data/pfam/PF00069.hmm resultados/pbs2.fasta 
 # Current dir:     /home/user/Desktop/final_bioinfoav
-# Date:            Mon Dec  7 21:26:08 2026
+# Date:            Wed Dec  9 17:22:07 2026
 # [ok]
