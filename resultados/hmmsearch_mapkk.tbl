@@ -1958,5 +1958,5 @@ sp|Q4P7Q1|VPS27_MYCMD          -          semilla_aln          -                
 # Target file:     data/todos_proteomas.fasta
 # Option settings: hmmsearch --tblout resultados/hmmsearch_mapkk.tbl resultados/mapkk.hmm data/todos_proteomas.fasta 
 # Current dir:     /home/user/Desktop/final_bioinfoav
-# Date:            Mon Dec  7 13:09:22 2026
+# Date:            Wed Dec  9 19:12:41 2026
 # [ok]
