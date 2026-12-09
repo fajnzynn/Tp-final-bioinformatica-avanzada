@@ -27,18 +27,18 @@ for registro in SeqIO.parse(f"resultados/{TAG}.fasta", "fasta"):
 with open(f"resultados/{TAG}_nterm.fasta", "w") as f_n, open(f"resultados/{TAG}_kinasa.fasta", "w") as f_k:
     for i, fila in tabla.iterrows():
         seq = secuencias[fila["accesion"]]
-        nombre = fila["especie"].replace(" ", "_")
         n = fila["n_term"]
         k = fila["kinasa"]
-
         seq_n = seq[:n]
         seq_k = seq[n : n + k]
-        assert len(seq_n) == n and len(seq_k) == k, f"cortes mal en {nombre}"
-
-        f_n.write(f">{nombre}\n{seq_n}\n")
-        f_k.write(f">{nombre}\n{seq_k}\n")
+        assert len(seq_n) == n and len(seq_k) == k, f"cortes mal en {fila['accesion']}"
+        f_n.write(f">{fila['accesion']}\n{seq_n}\n")
+        f_k.write(f">{fila['accesion']}\n{seq_k}\n")
 
 for region in ["nterm", "kinasa"]:
     subprocess.run(f"mafft --quiet --localpair --maxiterate 1000 "
                    f"resultados/{TAG}_{region}.fasta > resultados/{TAG}_{region}_aln.fasta",
                    shell=True, check=True)
+
+n_escritas = sum(1 for _ in SeqIO.parse(f"resultados/{TAG}_kinasa.fasta", "fasta"))
+assert n_escritas == len(tabla), f"se escribieron {n_escritas} secuencias en vez de {len(tabla)}"

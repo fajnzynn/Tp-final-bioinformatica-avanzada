@@ -1,0 +1,28 @@
+#                                                                                      --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name                  accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#          ------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+sp|P32490|MKK1_YEAST           -            508 Pkinase              PF00069.32   262   9.6e-79  254.4   0.0   1   1   1.3e-78   1.3e-78  254.0   0.0     3   262   223   488   221   488 0.93 MAP kinase kinase MKK1/SSP32 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=MKK1 PE=1 SV=1
+sp|P32491|MKK2_YEAST           -            506 Pkinase              PF00069.32   262   3.2e-78  252.6   0.0   1   1   4.4e-78   4.4e-78  252.2   0.0     3   262   216   481   214   481 0.90 MAP kinase kinase MKK2/SSP33 OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) OX=559292 GN=MKK2 PE=1 SV=2
+tr|C4QXY2|C4QXY2_KOMPG         -            435 Pkinase              PF00069.32   262   1.8e-73  237.1   0.0   1   1   2.2e-73   2.2e-73  236.8   0.0     4   262   152   415   149   415 0.93 mitogen-activated protein kinase kinase OS=Komagataella phaffii (strain GS115 / ATCC 20864) OX=644223 GN=PAS_chr1-4_0271 PE=3 SV=1
+tr|Q6CRQ2|Q6CRQ2_KLULA         -            465 Pkinase              PF00069.32   262   6.2e-73  235.3   0.0   1   1   8.5e-73   8.5e-73  234.9   0.0     4   262   182   445   179   445 0.89 KLLA0D07304p OS=Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37) OX=284590 GN=KLLA0_D07304g PE=3 SV=1
+tr|Q6CET2|Q6CET2_YARLI         -            522 Pkinase              PF00069.32   262   2.1e-71  230.3   0.0   1   1     3e-71     3e-71  229.8   0.0     3   262   235   503   233   503 0.90 YALI0B13178p OS=Yarrowia lipolytica (strain CLIB 122 / E 150) OX=284591 GN=YALI0_B13178g PE=3 SV=1
+tr|A0A0D1DW86|A0A0D1DW86_MYCMD -            676 Pkinase              PF00069.32   262   1.4e-68  221.1   0.0   1   1   1.7e-68   1.7e-68  220.8   0.0     1   262   218   484   218   484 0.95 Protein kinase domain-containing protein OS=Mycosarcoma maydis OX=5270 GN=UMAG_10855 PE=3 SV=1
+tr|Q7RYZ6|Q7RYZ6_NEUCR         -            518 Pkinase              PF00069.32   262   2.1e-67  217.2   0.0   1   1   2.5e-67   2.5e-67  217.0   0.0     3   262   223   491   221   491 0.90 mitogen-activated protein kinase OS=Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) OX=367110 GN=mek-1 PE=3 SV=3
+tr|A0A0E0SGT0|A0A0E0SGT0_GIBZE -            524 Pkinase              PF00069.32   262   3.3e-67  216.5   0.0   1   1     4e-67     4e-67  216.3   0.0     4   262   230   497   227   497 0.89 mitogen-activated protein kinase OS=Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) OX=229533 GN=FGRAMPH1_01T24451 PE=3 SV=1
+sp|Q9Y884|SKH1_SCHPO           -            363 Pkinase              PF00069.32   262   6.5e-67  215.6   0.0   1   1   9.2e-67   9.2e-67  215.1   0.0     5   262    83   343    80   343 0.91 MAP kinase kinase skh1/pek1 OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812 GN=skh1 PE=3 SV=1
+tr|A0A384JD52|A0A384JD52_BOTFB -            519 Pkinase              PF00069.32   262   8.8e-67  215.1   0.0   1   1   1.1e-66   1.1e-66  214.9   0.0     3   262   231   499   229   499 0.89 mitogen-activated protein kinase OS=Botrytis cinerea (strain B05.10) OX=332648 GN=Bcmkk1 PE=3 SV=1
+tr|A0A8H6ZU70|A0A8H6ZU70_PLEOS -            505 Pkinase              PF00069.32   262     2e-66  214.0   0.0   1   1   2.5e-66   2.5e-66  213.7   0.0     3   262   193   449   191   449 0.90 mitogen-activated protein kinase kinase OS=Pleurotus ostreatus OX=5322 GN=MKK1 PE=3 SV=1
+sp|G4N6Z6|MKK2_PYRO7           -            527 Pkinase              PF00069.32   262   3.6e-66  213.2   0.0   1   1   4.3e-66   4.3e-66  212.9   0.0     5   262   231   497   227   497 0.89 Mitogen-activated protein kinase kinae MKK2 OS=Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) OX=242507 GN=MKK2 PE=1 SV=1
+tr|Q5B5J1|Q5B5J1_ASPN4         -            502 Pkinase              PF00069.32   262   7.6e-66  212.1   0.0   1   1   9.2e-66   9.2e-66  211.8   0.0     4   262   210   479   207   479 0.90 Mitogen-activated protein kinase kinae mkk2 OS=Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) OX=227321 GN=ANIA_04189 PE=3 SV=1
+tr|A0A1D8PHG7|A0A1D8PHG7_CANAL -            446 Pkinase              PF00069.32   262   3.2e-65  210.0   0.0   1   1   4.5e-65   4.5e-65  209.6   0.0     4   260   161   421   158   423 0.88 mitogen-activated protein kinase kinase OS=Candida albicans (strain SC5314 / ATCC MYA-2876) OX=237561 GN=MKK2 PE=3 SV=1
+tr|J9VLX8|J9VLX8_CRYN9         -            621 Pkinase              PF00069.32   262   3.4e-65  210.0   0.0   1   1   4.1e-65   4.1e-65  209.7   0.0     4   262   334   598   331   598 0.89 STE/STE7/MKK protein kinase OS=Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) OX=235443 GN=CNAG_02357 PE=3 SV=2
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/pfam/PF00069.hmm
+# Target file:     resultados/mkk12.fasta
+# Option settings: hmmsearch --domtblout resultados/mkk12_pkinase.domtbl data/pfam/PF00069.hmm resultados/mkk12.fasta 
+# Current dir:     /home/user/Desktop/final_bioinfoav
+# Date:            Wed Dec  9 19:04:21 2026
+# [ok]

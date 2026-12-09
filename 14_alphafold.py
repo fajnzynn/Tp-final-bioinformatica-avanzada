@@ -66,12 +66,12 @@ for i, fila in regiones.iterrows():
     for region, valores in tramos.items():
         if len(valores) == 0:       # región vacía (ej. sin C-terminal): no hay nada que promediar
             continue
-        resumen.append({"especie": fila["especie"], "region": region,
-                        "plddt_medio": sum(valores) / len(valores),
+        resumen.append({"especie": fila["especie"], "etiqueta": fila["etiqueta"], "accesion": acc,
+                        "region": region,"plddt_medio": sum(valores) / len(valores),
                         "frac_desorden": sum(v < 50 for v in valores) / len(valores)})
 
     for pos, v in enumerate(plddt, start=1):
-        por_residuo.append({"especie": fila["especie"], "posicion": pos,
+        por_residuo.append({"especie": fila["especie"], "accesion": acc, "posicion": pos,
                             "relativa": pos - (n + 1), "plddt": v})
 
 pd.DataFrame(resumen).to_csv(f"resultados/plddt_regiones_{TAG}.tsv", sep="\t", index=False)

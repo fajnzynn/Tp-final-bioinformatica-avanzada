@@ -28,12 +28,12 @@ arbol = Phylo.read("resultados/arbol_mapkk.treefile", "newick")
 hoja_de = {}
 
 for hoja in arbol.get_terminals():
-	acc = hoja.name.split("|")[1]
-	hoja_de[acc] = hoja
+    acc = hoja.name.split("|")[1]
+    hoja_de[acc] = hoja
 
 def accs_de(clado):
-	"""Conjunto de acesiones de las hojas de un clado."""
-	return {h.name.split("|")[1] for h in clado.get_terminals()}
+    """Conjunto de acesiones de las hojas de un clado."""
+    return {h.name.split("|")[1] for h in clado.get_terminals()}
 
 
 anclas = pd.read_csv("anclas.tsv", sep="\t")
@@ -46,25 +46,25 @@ ajenas = {"P06784", "P10506", "Q99078", "G4NEB8",
 asignacion = {}
 
 for sf in anclas["subfamilia"].unique():
-	propias = list(anclas[anclas["subfamilia"] == sf]["accesion"])
-	otras = todas_anclas - set(propias)
-	ajenas = otras | humanas
+    propias = list(anclas[anclas["subfamilia"] == sf]["accesion"])
+    otras = todas_anclas - set(propias)
+    ajenas = otras | humanas
 
-	arbol.root_with_outgroup(hoja_de[sorted(otras)[0]])   # enraizar en un ancla de otra subfamilia
-	clado = arbol.common_ancestor([hoja_de[a] for a in propias])
+    arbol.root_with_outgroup(hoja_de[sorted(otras)[0]])   # enraizar en un ancla de otra subfamilia
+    clado = arbol.common_ancestor([hoja_de[a] for a in propias])
 
-	while True:
-		camino = arbol.get_path(clado)
-		padre = camino[-2] if len(camino) > 1 else arbol.root
-		if accs_de(padre) & ajenas:
-			break
-		clado = padre
-	print(sf, len(accs_de(clado)))
+    while True:
+        camino = arbol.get_path(clado)
+        padre = camino[-2] if len(camino) > 1 else arbol.root
+        if accs_de(padre) & ajenas:
+            break
+        clado = padre
+    print(sf, len(accs_de(clado)))
 
-	for acc in accs_de(clado):
-		if acc in asignacion:
-			print(f"ATENCIÓN: {acc} cae en {asignacion[acc]} y en {sf}")
-		asignacion[acc] = sf
+    for acc in accs_de(clado):
+        if acc in asignacion:
+            print(f"ATENCIÓN: {acc} cae en {asignacion[acc]} y en {sf}")
+        asignacion[acc] = sf
 
 # --- tabla final con la especie ---
 

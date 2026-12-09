@@ -1,4 +1,4 @@
->Saccharomyces_cerevisiae
+>P08018
 AK-IRTSGVSKQSTAPNG-GIVHPTLTPGKDTNRLSNLNSPLSLNQTGTMNTRLIVRHEG
 PFT------VSSSIESAQVAS---TNFKIHAIGNSKLGEI--GLSVSTLSSHNLVNLVDA
 SRNSQLKLSSNPKQFSAASP------TDKPLSNSLSR-----------------------
@@ -11,7 +11,7 @@ QSDQP----------------------------------------------PPPKVAAS-
 -----------------------------GETSSKSAKSLSNSFRNVVNKQK--------
 ------------------------------------------------------------
 ---------------------------------------------------------
->Candida_albicans
+>A0A1D8PKE2
 --------------------------------------------------------INVS
 QTN------LSSRKPSDSLTQ---------------------------------------
 QFQTNIHARPATHLISSSSP------GTKSSAANASA--SGTPAD---SGR---------
@@ -24,7 +24,7 @@ PLMPID------------------------------------------------------
 ----------------------------------SSGDFSPAPSDGTI------------
 ------------------------------------------------------------
 ---------------------------------------------------------
->Kluyveromyces_lactis
+>Q6CN49
 ---------------------------------------------------------QVG
 PTGTQA--------PLEGHAQ------QSDASNQPPNQGTFDPPQASSQQGK-------G
 RKSSEIHGHPPVNELSM---------EKKSQASSGGSICSFSNLAYKLSSSSTAYRQGGD
@@ -37,7 +37,7 @@ GQRLPAG---DAGTTLHTAGAQKLASQIVQFHLQKS------------------------
 ----------------------------LQPNAAIENDQVTDHSTLQLLLAQM-------
 --G-----LPVNQGDQL--PQLI----------------PSQGNGRDQ------------
 ---------RRSIKINHSPQQAGGS--------------------------------
->Yarrowia_lipolytica
+>Q6CEG1
 -------------------------IDPSVPNFSLSQIPRPT---------------LFH
 PT------------PHEGIGMDL-GKVPVKSSTGSDSR---LGETQADAALI--------
 -----LEGLPLP--INGASPF-----TPDPTPGSES------------------------
@@ -50,7 +50,7 @@ SAPTPKQR------------------------------------------SPVSDSNS--
 SSAIADGLFNGLSTLDDSSPGGRSDGRVIERAHTTTSETISDILIGTLKKFHISASKPTS
 LSGSQRYFVSASTKALVGQPGLVSTHKGTADQQHNATESPSCSHVRSRPLDKSNSQETSN
 SP----FEARKSVMRSSTQPEARSSPNDGRVMSDYPSLRENSDLSSCGRLRFGPT--
->Komagataella_phaffii
+>C4QW44
 --------PPAHQESRL---VAEPEVEEPVNLVDIAISKP------------------FN
 PFTDQFPLFVNGKQPNDDLQR-----------------------QITDKQV--------L
 GQKRQQNSRRLVSLLDTSSL------LQDSVDA----LLSFDPLTI--------------
@@ -63,7 +63,7 @@ SSKENYNN-RENL---RSEQWAAKSGQNTRSSKTLKTQ-------QGT--QKSEASNS--
 -------------------------------------DPLCKPQDVPQAPKSLQTSQKRG
 NE----------------------------------------------------------
 -------KLRFSFPRSRLRPKTREK--------------------------------
->Schizosaccharomyces_pombe
+>P33886
 ---------------------------------------------------------YPP
 PFN------KSRKGPSNALAS-----------SLNPNGGF--------------------
 -----SSSLPSPPGNIGAPP------QTPPAMFKGSS--SVDPDNISLNGNTN-------
@@ -76,7 +76,7 @@ GESSPSS---KSDSKLNGMSGLSDSSHLISG--------------------PPPGFLAG-
 -----------------------------SRSSTPPQPDSSLTVIAVIANLTLVTITVST
 GS------TSSMSGN---------------------------------------------
 ---------------------------------------------------------
->Aspergillus_nidulans
+>Q5BEU9
 -------------------------------LQVLSKYSG-------------------H
 P-------------PSENVGS---------------------GQPSSD------------
 ------------------------------------------------------------
@@ -89,7 +89,7 @@ TSSAPGQISPGGGTGNQGAVGLRPLKGSGVNDSRSPADLPGAAPNNSKAFLAPPGSYGN-
 --------------------------------------IRSAEYTGVLRGSKMFSAGASG
 AS-------TTGSGFAIF-P--------TGPSMKSGQSSATPSHGKP-I--KGIENFK--
 ---------------------------------------------------------
->Neurospora_crassa
+>V5IQK3
 --------------AP-----AGPPQDSP------------------------------G
 PRH-----------PTPSIGPAIEIRMMLGGKNLPPMAVF-PGMEIEDR-----------
 ----------------MDDP------NAPPRGMRLEG--DGGPDSI--SLMTSFTS----
@@ -102,7 +102,7 @@ MQQSGLLNMAGAHTSVNAGHSDERQSLN--------------------------------
 ----------------------------------DSGD--NDPALGTVSGEKMMKPSRSA
 A-----------------------------------------------------------
 ---------------------------------------------------------
->Magnaporthe_oryzae
+>Q2KEK2
 K----------------------------------SQASA-------------------K
 P-------------PDERLGQ---------------------PPPLSD------------
 --------------------------SSKPLSTSGSG-------------------GGEN
@@ -115,7 +115,7 @@ VDMMPGS----HLTQMPGSISMTNFSSGGAL-----------------------------
 ----------------------------------------SDPSTGKLRDSDMLATAAAQ
 VS-------DLTAGAYVG-PGPRRTLRAMPPAQIFGGGSPGTKTRQPA---QLLEMRVAD
 CPEPIGWSARADTPRGGSTPQPG----------------------------------
->Fusarium_graminearum
+>I1RWL6
 --------------------------GRPRLFTSPHNTDRPT----------------IS
 PV------------PPPAVLQ------EVEGSAGPKSSSVEDGDPNTSM-----------
 EPNDVKGSIPFSSRFQATNQWKAAHVVSRPAGL---------------------------
@@ -128,7 +128,7 @@ GNSSPAG----------KPTAMEGAGMYGRD--------------------TNPVLFGR-
 ---------------------------------SDSTKALDSPFVDPL------------
 ------------------------------------------------------------
 ---------------------------------------------------------
->Botrytis_cinerea
+>A0A384JU74
 -----------------------------------TSAGR-------------------A
 PA------------PMGRIDIG--------------------SQPAGDP-----------
 -----NESMPLLAQISQMPPI----GTQLPLLL---------------------------
@@ -141,7 +141,7 @@ SPQTSLA-----------------GGKVAVAEMPAFSG------------FRVNSSGLTT
 ----------------------------------DSQDSMSNPMAGPRASRKGMLKKVPP
 AE-------DMSAGAVLLTP-----------------------HFRNEL--SITARFELK
 T---IGFNDL-----SQTAPRIQ--P-------------------------FLPAGS
->Cryptococcus_neoformans
+>J9VML0
 MMALTAAAQDAQAAAPADQEPAGPAGDPP--------------------------IILKD
 P-------------PGPNTGK---GRRMSMGVAPGLPSGT-DGMPPALK----------A
 GGDSQANGLPSSHKLALSHP-------QKSLAASAGGLLGGSPRDTDGSGRSGIFR----
@@ -154,7 +154,7 @@ SAAGAPKD--------------FPKGKPPQRGPSTDQG------------QNRASAMS--
 ------------------------------------------------------------
 -------------------P----------------------------------------
 -------------------------V------------------------------S
->Ustilago_maydis
+>A0A0D1CA86
 ---------------------------------------------------------QFS
 LAG---------------------------------------GLNAGSR-----------
 ----QVHGRDGSFGLAMSPH------PLNPMAA---------------------------
@@ -167,7 +167,7 @@ SASGSGPL-------------ASGRGRASRLSAPTIGG------------QGPSAANS--
 ------------------------------------------------------------
 ----------LVMGAHL----------------------SAKGHGRSAF-----------
 -----------------GLPKSSDS--------------------------------
->Pleurotus_ostreatus
+>A0A8H6ZY47
 ------GSLPKQNGSEIF-----PAKGPPQTNITLAQGPK-------------------H
 PSAP-----ASMGFPHFGIGLANVGRRPSPASNSNPFSGT--GTPRSDK----------G
 GADFIARGLSRPAMLNNNR-------LIRPVGA---------------------------

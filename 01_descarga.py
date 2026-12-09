@@ -27,18 +27,18 @@ os.makedirs(carpeta_destino, exist_ok=True)
 ## Una vuelta por especie
 
 for i, fila in df.iterrows():
-	upid = fila["Proteome Id"]
-	filtro = fila["filtro"]   ### Condición extra de la query
-	especie = fila["especie"]
+    upid = fila["Proteome Id"]
+    filtro = fila["filtro"]   ### Condición extra de la query
+    especie = fila["especie"]
 
 ## URL de descarga: todas las proteinas del proteoma, en FASTA comprimido
-	url = f"https://rest.uniprot.org/uniprotkb/stream?query=proteome:{upid}{filtro}&format=fasta&compressed=true"
-	ruta = f"{carpeta_destino}/{upid}.fasta.gz"
-	if os.path.exists(ruta):
-		print(f"La especie {especie} ya existía, así que se saltea")
-		continue
-	respuesta = requests.get(url)
-	with open(ruta, "wb") as f:
-		f.write(respuesta.content)
-	print(f"{especie} descargada")
+    url = f"https://rest.uniprot.org/uniprotkb/stream?query=proteome:{upid}{filtro}&format=fasta&compressed=true"
+    ruta = f"{carpeta_destino}/{upid}.fasta.gz"
+    if os.path.exists(ruta):
+        print(f"La especie {especie} ya existía, así que se saltea")
+        continue
+    respuesta = requests.get(url)
+    with open(ruta, "wb") as f:
+        f.write(respuesta.content)
+    print(f"{especie} descargada")
 

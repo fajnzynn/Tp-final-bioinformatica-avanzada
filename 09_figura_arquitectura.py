@@ -21,7 +21,7 @@ tabla = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
 
 colores = {"n": "#f47230", "k": "#257de0", "c": "#00b894"}  #naranja, azul y aqua(?)
 y = range(len(tabla))
-borde = dict(edgecolor="white", linewidth=1.5) 	#separación blanca entre segmentos
+borde = dict(edgecolor="white", linewidth=1.5)  #separación blanca entre segmentos
 
 fig, ax = plt.subplots(figsize=(8, 5))
 ax.barh(y, tabla["n_term"], left=-tabla["n_term"], color=colores["n"], label="N-terminal", **borde)
@@ -34,7 +34,7 @@ for i, fila in tabla.iterrows():
                 color="none", hatch="////", edgecolor="white", linewidth=0)
 
 # nombres de especie; asterisco = dominio partido por la inserción
-etiquetas = list(tabla["especie"])
+etiquetas = list(tabla["etiqueta"])
 ax.set_yticks(list(y))
 ax.set_yticklabels(etiquetas, fontstyle="italic")
 ax.invert_yaxis()                      # primera especie arriba
@@ -60,13 +60,12 @@ ax.set_title(SUBFAMILIA, loc="left", pad=30, fontweight="bold")
 
 ## chequear si hay una inserción
 
-if tabla["ins_largo"].notna().any():
+manejadores, nombres = ax.get_legend_handles_labels()     # 1. crear las listas
+if tabla["ins_largo"].notna().any():                       # 2. agregar la inserción si hay
     manejadores.append(Patch(facecolor="#257de0", hatch="////", edgecolor="white"))
     nombres.append("Inserción (aprox.)")
-
-ax.legend(manejadores, nombres, ncol=4, loc="upper center",
+ax.legend(manejadores, nombres, ncol=4, loc="upper center",  # 3. dibujar la leyenda
           bbox_to_anchor=(0.5, 1.08), frameon=False)
-
 
 ## escala del eje x
 

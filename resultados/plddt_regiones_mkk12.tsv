@@ -1,0 +1,46 @@
+especie	etiqueta	accesion	region	plddt_medio	frac_desorden
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK1)	P32490	nterm	40.419045454545454	0.85
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK1)	P32490	kinasa	87.1510447761194	0.022388059701492536
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK1)	P32490	cterm	91.1765	0.0
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK2)	P32491	nterm	38.665023474178405	0.8685446009389671
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK2)	P32491	kinasa	86.54537313432836	0.026119402985074626
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK2)	P32491	cterm	81.7864	0.16
+Candida albicans	Candida albicans	A0A1D8PHG7	nterm	40.788471337579615	0.8598726114649682
+Candida albicans	Candida albicans	A0A1D8PHG7	kinasa	87.29131578947369	0.022556390977443608
+Candida albicans	Candida albicans	A0A1D8PHG7	cterm	88.12130434782608	0.0
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CRQ2	nterm	37.95348314606742	0.8820224719101124
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CRQ2	kinasa	85.75823970037453	0.04868913857677903
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CRQ2	cterm	92.714	0.0
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CET2	nterm	37.18405172413794	0.8879310344827587
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CET2	kinasa	88.18479704797049	0.025830258302583026
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CET2	cterm	95.69473684210527	0.0
+Komagataella phaffii	Komagataella phaffii	C4QXY2	nterm	41.594662162162166	0.831081081081081
+Komagataella phaffii	Komagataella phaffii	C4QXY2	kinasa	88.55958801498127	0.02247191011235955
+Komagataella phaffii	Komagataella phaffii	C4QXY2	cterm	92.62100000000001	0.0
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	Q9Y884	nterm	48.25291139240506	0.6835443037974683
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	Q9Y884	kinasa	90.31545454545454	0.007575757575757576
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	Q9Y884	cterm	90.95750000000001	0.0
+Aspergillus nidulans	Aspergillus nidulans	Q5B5J1	nterm	42.978495145631065	0.8058252427184466
+Aspergillus nidulans	Aspergillus nidulans	Q5B5J1	kinasa	81.66952380952381	0.08424908424908426
+Aspergillus nidulans	Aspergillus nidulans	Q5B5J1	cterm	76.34217391304348	0.17391304347826086
+Neurospora crassa	Neurospora crassa	Q7RYZ6	nterm	41.08145454545455	0.8636363636363636
+Neurospora crassa	Neurospora crassa	Q7RYZ6	kinasa	84.26800738007381	0.07749077490774908
+Neurospora crassa	Neurospora crassa	Q7RYZ6	cterm	81.26555555555557	0.18518518518518517
+Magnaporthe oryzae	Magnaporthe oryzae	G4N6Z6	nterm	44.182920353982304	0.827433628318584
+Magnaporthe oryzae	Magnaporthe oryzae	G4N6Z6	kinasa	86.06819188191882	0.05904059040590406
+Magnaporthe oryzae	Magnaporthe oryzae	G4N6Z6	cterm	79.71366666666667	0.1
+Fusarium graminearum	Fusarium graminearum	A0A0E0SGT0	nterm	41.0820796460177	0.8584070796460177
+Fusarium graminearum	Fusarium graminearum	A0A0E0SGT0	kinasa	84.78911439114391	0.05904059040590406
+Fusarium graminearum	Fusarium graminearum	A0A0E0SGT0	cterm	82.40185185185184	0.14814814814814814
+Botrytis cinerea	Botrytis cinerea	A0A384JD52	nterm	39.55394736842105	0.8771929824561403
+Botrytis cinerea	Botrytis cinerea	A0A384JD52	kinasa	84.0960147601476	0.06642066420664207
+Botrytis cinerea	Botrytis cinerea	A0A384JD52	cterm	93.6225	0.0
+Cryptococcus neoformans	Cryptococcus neoformans	J9VLX8	nterm	35.47351515151515	0.9090909090909091
+Cryptococcus neoformans	Cryptococcus neoformans	J9VLX8	kinasa	87.11182835820895	0.055970149253731345
+Cryptococcus neoformans	Cryptococcus neoformans	J9VLX8	cterm	91.50739130434783	0.0
+Ustilago maydis	Ustilago maydis	A0A0D1DW86	nterm	33.98746543778802	0.9539170506912442
+Ustilago maydis	Ustilago maydis	A0A0D1DW86	kinasa	87.18805243445692	0.033707865168539325
+Ustilago maydis	Ustilago maydis	A0A0D1DW86	cterm	43.05927083333333	0.7864583333333334
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	nterm	37.318894736842104	0.8473684210526315
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	kinasa	87.20864864864865	0.05405405405405406
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	cterm	63.32714285714286	0.5

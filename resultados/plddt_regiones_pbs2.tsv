@@ -1,48 +1,48 @@
-especie	region	plddt_medio	frac_desorden
-Saccharomyces cerevisiae	nterm	43.23891364902507	0.8189415041782729
-Saccharomyces cerevisiae	kinasa	86.04511363636364	0.06439393939393939
-Saccharomyces cerevisiae	cterm	75.09488888888889	0.28888888888888886
-Candida albicans	nterm	45.63551724137931	0.729064039408867
-Candida albicans	kinasa	85.65743295019158	0.06896551724137931
-Candida albicans	cterm	60.70469135802469	0.43209876543209874
-Kluyveromyces lactis	nterm	42.424076738609116	0.7553956834532374
-Kluyveromyces lactis	kinasa	85.87851711026616	0.06463878326996197
-Kluyveromyces lactis	cterm	74.49568181818182	0.29545454545454547
-Yarrowia lipolytica	nterm	38.557075	0.86
-Yarrowia lipolytica	kinasa	85.4592607003891	0.058365758754863814
-Yarrowia lipolytica	cterm	52.48579710144927	0.6231884057971014
-Komagataella phaffii	nterm	39.960350318471335	0.821656050955414
-Komagataella phaffii	kinasa	86.31872586872586	0.05405405405405406
-Komagataella phaffii	cterm	64.34492307692308	0.4461538461538462
-Schizosaccharomyces pombe	nterm	45.67369905956113	0.7931034482758621
-Schizosaccharomyces pombe	kinasa	86.259	0.06153846153846154
-Schizosaccharomyces pombe	cterm	84.54153846153847	0.038461538461538464
-Aspergillus nidulans	nterm	42.42659090909091	0.7878787878787878
-Aspergillus nidulans	kinasa	78.92476351351351	0.15202702702702703
-Aspergillus nidulans	cterm	53.50835164835165	0.6153846153846154
-Aspergillus nidulans	insercion	50.67428571428571	0.42857142857142855
-Neurospora crassa	nterm	42.5231724137931	0.7827586206896552
-Neurospora crassa	kinasa	76.75381107491856	0.1791530944625407
-Neurospora crassa	cterm	56.622790697674425	0.5
-Neurospora crassa	insercion	38.470000000000006	0.8928571428571429
-Magnaporthe oryzae	nterm	41.14751677852349	0.7651006711409396
-Magnaporthe oryzae	kinasa	76.59132450331127	0.17218543046357615
-Magnaporthe oryzae	cterm	56.39058823529412	0.6
-Magnaporthe oryzae	insercion	38.50772727272727	0.8181818181818182
-Fusarium graminearum	nterm	40.134651162790696	0.7868217054263565
-Fusarium graminearum	kinasa	74.94097719869707	0.18892508143322476
-Fusarium graminearum	cterm	56.224512195121946	0.5609756097560976
-Fusarium graminearum	insercion	37.491	0.9333333333333333
-Botrytis cinerea	nterm	40.923046875	0.796875
-Botrytis cinerea	kinasa	78.9197972972973	0.14189189189189189
-Botrytis cinerea	cterm	56.56797752808989	0.5168539325842697
-Botrytis cinerea	insercion	56.495	0.3125
-Cryptococcus neoformans	nterm	38.89442176870748	0.7891156462585034
-Cryptococcus neoformans	kinasa	81.79316363636363	0.08
-Cryptococcus neoformans	cterm	71.98175	0.25
-Ustilago maydis	nterm	42.72604761904761	0.7619047619047619
-Ustilago maydis	kinasa	85.8544061302682	0.05747126436781609
-Ustilago maydis	cterm	77.86739130434783	0.2391304347826087
-Pleurotus ostreatus	nterm	44.942470588235295	0.6941176470588235
-Pleurotus ostreatus	kinasa	85.14436293436293	0.06563706563706563
-Pleurotus ostreatus	cterm	74.31673913043478	0.2826086956521739
+especie	etiqueta	accesion	region	plddt_medio	frac_desorden
+Saccharomyces cerevisiae	Saccharomyces cerevisiae	P08018	nterm	43.23891364902507	0.8189415041782729
+Saccharomyces cerevisiae	Saccharomyces cerevisiae	P08018	kinasa	86.04511363636364	0.06439393939393939
+Saccharomyces cerevisiae	Saccharomyces cerevisiae	P08018	cterm	75.09488888888889	0.28888888888888886
+Candida albicans	Candida albicans	A0A1D8PKE2	nterm	45.63551724137931	0.729064039408867
+Candida albicans	Candida albicans	A0A1D8PKE2	kinasa	85.65743295019158	0.06896551724137931
+Candida albicans	Candida albicans	A0A1D8PKE2	cterm	60.70469135802469	0.43209876543209874
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CN49	nterm	42.424076738609116	0.7553956834532374
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CN49	kinasa	85.87851711026616	0.06463878326996197
+Kluyveromyces lactis	Kluyveromyces lactis	Q6CN49	cterm	74.49568181818182	0.29545454545454547
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CEG1	nterm	38.557075	0.86
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CEG1	kinasa	85.4592607003891	0.058365758754863814
+Yarrowia lipolytica	Yarrowia lipolytica	Q6CEG1	cterm	52.48579710144927	0.6231884057971014
+Komagataella phaffii	Komagataella phaffii	C4QW44	nterm	39.960350318471335	0.821656050955414
+Komagataella phaffii	Komagataella phaffii	C4QW44	kinasa	86.31872586872586	0.05405405405405406
+Komagataella phaffii	Komagataella phaffii	C4QW44	cterm	64.34492307692308	0.4461538461538462
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	P33886	nterm	45.67369905956113	0.7931034482758621
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	P33886	kinasa	86.259	0.06153846153846154
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	P33886	cterm	84.54153846153847	0.038461538461538464
+Aspergillus nidulans	Aspergillus nidulans	Q5BEU9	nterm	42.42659090909091	0.7878787878787878
+Aspergillus nidulans	Aspergillus nidulans	Q5BEU9	kinasa	78.92476351351351	0.15202702702702703
+Aspergillus nidulans	Aspergillus nidulans	Q5BEU9	cterm	53.50835164835165	0.6153846153846154
+Aspergillus nidulans	Aspergillus nidulans	Q5BEU9	insercion	50.67428571428571	0.42857142857142855
+Neurospora crassa	Neurospora crassa	V5IQK3	nterm	42.5231724137931	0.7827586206896552
+Neurospora crassa	Neurospora crassa	V5IQK3	kinasa	76.75381107491856	0.1791530944625407
+Neurospora crassa	Neurospora crassa	V5IQK3	cterm	56.622790697674425	0.5
+Neurospora crassa	Neurospora crassa	V5IQK3	insercion	38.470000000000006	0.8928571428571429
+Magnaporthe oryzae	Magnaporthe oryzae	Q2KEK2	nterm	41.14751677852349	0.7651006711409396
+Magnaporthe oryzae	Magnaporthe oryzae	Q2KEK2	kinasa	76.59132450331127	0.17218543046357615
+Magnaporthe oryzae	Magnaporthe oryzae	Q2KEK2	cterm	56.39058823529412	0.6
+Magnaporthe oryzae	Magnaporthe oryzae	Q2KEK2	insercion	38.50772727272727	0.8181818181818182
+Fusarium graminearum	Fusarium graminearum	I1RWL6	nterm	40.134651162790696	0.7868217054263565
+Fusarium graminearum	Fusarium graminearum	I1RWL6	kinasa	74.94097719869707	0.18892508143322476
+Fusarium graminearum	Fusarium graminearum	I1RWL6	cterm	56.224512195121946	0.5609756097560976
+Fusarium graminearum	Fusarium graminearum	I1RWL6	insercion	37.491	0.9333333333333333
+Botrytis cinerea	Botrytis cinerea	A0A384JU74	nterm	40.923046875	0.796875
+Botrytis cinerea	Botrytis cinerea	A0A384JU74	kinasa	78.9197972972973	0.14189189189189189
+Botrytis cinerea	Botrytis cinerea	A0A384JU74	cterm	56.56797752808989	0.5168539325842697
+Botrytis cinerea	Botrytis cinerea	A0A384JU74	insercion	56.495	0.3125
+Cryptococcus neoformans	Cryptococcus neoformans	J9VML0	nterm	38.89442176870748	0.7891156462585034
+Cryptococcus neoformans	Cryptococcus neoformans	J9VML0	kinasa	81.79316363636363	0.08
+Cryptococcus neoformans	Cryptococcus neoformans	J9VML0	cterm	71.98175	0.25
+Ustilago maydis	Ustilago maydis	A0A0D1CA86	nterm	42.72604761904761	0.7619047619047619
+Ustilago maydis	Ustilago maydis	A0A0D1CA86	kinasa	85.8544061302682	0.05747126436781609
+Ustilago maydis	Ustilago maydis	A0A0D1CA86	cterm	77.86739130434783	0.2391304347826087
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	nterm	44.942470588235295	0.6941176470588235
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	kinasa	85.14436293436293	0.06563706563706563
+Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	cterm	74.31673913043478	0.2826086956521739

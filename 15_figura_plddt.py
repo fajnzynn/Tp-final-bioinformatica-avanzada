@@ -1,11 +1,14 @@
 """
 15_figura_plddt.py
-Mapa de pLDDT por residuo de los 14 Pbs2, en las bandas de confianza habituales
-(< 50, 50-70, 70-90, > 90), alineado por el inicio del dominio kinasa.
+Mapa de pLDDT por residuo de las proteínas de una subfamilia, en las bandas de
+confianza habituales (< 50, 50-70, 70-90, > 90), alineado por el inicio del
+dominio kinasa.
+Uso: python 15_figura_plddt.py [subfamilia]    (por defecto: Pbs2)
 
-Entrada: resultados/regiones_pbs2.tsv, resultados/plddt_por_residuo.tsv
-Salida:  resultados/plddt_pbs2.png
+Entrada: resultados/regiones_{tag}.tsv, resultados/plddt_por_residuo_{tag}.tsv
+Salida:  resultados/plddt_{tag}.png
 """
+
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -27,13 +30,11 @@ norma = BoundaryNorm([0, 50, 70, 90, 100], bandas.N)
 # matriz especies x posiciones, vacía (NaN) donde no hay proteína
 xmin, xmax = residuos["relativa"].min(), residuos["relativa"].max()
 matriz = np.full((len(regiones), xmax - xmin + 1), np.nan)
-for i, especie in enumerate(regiones["especie"]):
-    filas = residuos[residuos["especie"] == especie]
+
+for i, fila in regiones.iterrows():
+    filas = residuos[residuos["accesion"] == fila["accesion"]]
     matriz[i, (filas["relativa"] - xmin).to_numpy()] = filas["plddt"].to_numpy()
 
-azules = LinearSegmentedColormap.from_list(
-    "azules", ["#cce3fd", "#6aabf1", "#257de0", "#1757ac", "#0e3d7e"])
-azules.set_bad("white")                          # NaN = sin proteína = blanco
 
 fig, ax = plt.subplots(figsize=(9, 5))
 im = ax.imshow(matriz, aspect="auto", cmap=bandas, norm=norma,
@@ -54,7 +55,7 @@ for i in range(1, len(regiones)):
         ax.axhline(i - 0.5, color="#bbbbbb", linewidth=0.8)
 
 ax.set_yticks(range(len(regiones)))
-ax.set_yticklabels(regiones["especie"], fontstyle="italic")
+ax.set_yticklabels(regiones["etiqueta"], fontstyle="italic")
 ax.set_xlabel("Posición relativa al inicio del dominio kinasa (aa)")
 ax.tick_params(axis="y", length=0)
 ax.set_title(SUBFAMILIA, loc="left", pad=30, fontweight="bold")

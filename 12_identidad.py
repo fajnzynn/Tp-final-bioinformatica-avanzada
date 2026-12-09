@@ -20,7 +20,11 @@ SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
 TAG = SUBFAMILIA.lower().replace("/", "")
 
 proteomas = pd.read_csv("proteomas.tsv", sep="\t")
-linaje_de = {e.replace(" ", "_"): l for e, l in zip(proteomas["especie"], proteomas["linaje"])}
+
+regiones = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
+linaje_de = dict(zip(regiones["accesion"], regiones["linaje"]))
+etiqueta_de = dict(zip(regiones["accesion"], regiones["etiqueta"]))
+
 
 def identidad(a, b):
     """% de identidad entre dos secuencias alineadas, sobre las posiciones sin gap en ninguna."""
@@ -39,7 +43,7 @@ for region in ["kinasa", "nterm", "nterm_barajado"]:
     registros = list(SeqIO.parse(f"resultados/{TAG}_{region}_aln.fasta", "fasta"))
     for r1, r2 in combinations(registros, 2):
         ident, comp = identidad(str(r1.seq), str(r2.seq))
-        filas.append({"region": region, "especie_1": r1.id, "especie_2": r2.id,
+        filas.append({"region": region, "especie_1": etiqueta_de[r1.id], "especie_2": etiqueta_de[r2.id],
                       "identidad": ident, "comparadas": comp,"relacion": "mismo linaje" if linaje_de[r1.id] == linaje_de[r2.id] else "distinto linaje"})
 
 tabla = pd.DataFrame(filas)

@@ -23,20 +23,20 @@ hits = []
 todos_scores = []
 
 for linea in open("resultados/hmmsearch_mapkk.tbl"):
-	if linea.startswith("#"):    # es un comentario?
-		continue            # paso a la siguiente linea
-	campos = linea.split()
-	acc = campos[0].split("|")[1]
-	score = float(campos[5])
-	todos_scores.append(score)    # guardo todos los scores para poder comparar luego
-	if score >= SCORE_DE_CORTE and acc not in exclusiones:
-		hits.append(acc)
+    if linea.startswith("#"):    # es un comentario?
+        continue            # paso a la siguiente linea
+    campos = linea.split()
+    acc = campos[0].split("|")[1]
+    score = float(campos[5])
+    todos_scores.append(score)    # guardo todos los scores para poder comparar luego
+    if score >= SCORE_DE_CORTE and acc not in exclusiones:
+        hits.append(acc)
 
 
 for registro in SeqIO.parse("data/todos_proteomas.fasta", "fasta"):
-	acc = registro.id.split("|")[1]
-	if acc in hits:
-		seqs.append(registro)
+    acc = registro.id.split("|")[1]
+    if acc in hits:
+        seqs.append(registro)
 
 SeqIO.write(seqs, "resultados/mapkk.fasta", "fasta")
 

@@ -24,9 +24,9 @@ print(len(accs), SUBFAMILIA, "en la tabla")
 registros = []
 
 for registro in SeqIO.parse("resultados/mapkk.fasta", "fasta"):
-	acc = registro.id.split("|")[1]
-	if acc in accs:
-		registros.append(registro)
+    acc = registro.id.split("|")[1]
+    if acc in accs:
+        registros.append(registro)
 
 # --- escribir
 SeqIO.write(registros, f"resultados/{TAG}.fasta", "fasta")

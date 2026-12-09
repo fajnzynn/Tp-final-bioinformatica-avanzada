@@ -1,0 +1,16 @@
+especie	etiqueta	linaje	accesion	largo	n_term	kinasa	c_term	fragmentos	ins_desde	ins_largo
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK1)	Saccharomycotina	P32490	508	220	268	20	1		
+Saccharomyces cerevisiae	Saccharomyces cerevisiae (MKK2)	Saccharomycotina	P32491	506	213	268	25	1		
+Candida albicans	Candida albicans	Saccharomycotina	A0A1D8PHG7	446	157	266	23	1		
+Kluyveromyces lactis	Kluyveromyces lactis	Saccharomycotina	Q6CRQ2	465	178	267	20	1		
+Yarrowia lipolytica	Yarrowia lipolytica	Saccharomycotina	Q6CET2	522	232	271	19	1		
+Komagataella phaffii	Komagataella phaffii	Saccharomycotina	C4QXY2	435	148	267	20	1		
+Schizosaccharomyces pombe	Schizosaccharomyces pombe	Taphrinomycotina	Q9Y884	363	79	264	20	1		
+Aspergillus nidulans	Aspergillus nidulans	Pezizomycotina	Q5B5J1	502	206	273	23	1		
+Neurospora crassa	Neurospora crassa	Pezizomycotina	Q7RYZ6	518	220	271	27	1		
+Magnaporthe oryzae	Magnaporthe oryzae	Pezizomycotina	G4N6Z6	527	226	271	30	1		
+Fusarium graminearum	Fusarium graminearum	Pezizomycotina	A0A0E0SGT0	524	226	271	27	1		
+Botrytis cinerea	Botrytis cinerea	Pezizomycotina	A0A384JD52	519	228	271	20	1		
+Cryptococcus neoformans	Cryptococcus neoformans	Basidiomycota	J9VLX8	621	330	268	23	1		
+Ustilago maydis	Ustilago maydis	Basidiomycota	A0A0D1DW86	676	217	267	192	1		
+Pleurotus ostreatus	Pleurotus ostreatus	Basidiomycota	A0A8H6ZU70	505	190	259	56	1		
