@@ -1,5 +1,5 @@
 #!/bin/bash
-# correr_todo.sh
+# correr_analisis.sh
 # Corre el pipeline completo desde la semilla (los proteomas ya deben estar en data/).
 set -e
 mkdir -p resultados
