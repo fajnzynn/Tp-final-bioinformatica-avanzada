@@ -1,3 +1,18 @@
+"""
+chequeos/batrachochytrium.py
+Verifica la asignación de subfamilia de las MAPKK de B. dendrobatidis por un
+método independiente del árbol: para cada una, la mediana de identidad contra
+las Pbs2, Ste7 y Mkk1/2 de las demás especies (alineamiento de las 417
+posiciones del perfil).
+
+Correr desde la carpeta principal:  python chequeos/batrachochytrium.py
+
+Entrada: resultados/subfamilias.tsv, resultados/mapkk_core.fasta
+Resultado (dic 2026): F4NZC6 se parece más a Pbs2 y F4PAL6 a Ste7. F4P6X1,
+ubicada en el borde del clado de Ste7, también se parece más a Ste7 (45,7 %
+contra 38-39 % con las otras subfamilias), aunque menos que F4PAL6 (55,9 %).
+"""
+
 from Bio import SeqIO
 import pandas as pd
 
