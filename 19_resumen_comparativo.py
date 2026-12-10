@@ -6,6 +6,8 @@ Uso: python 19_resumen_comparativo.py
 
 Entrada: resultados/{regiones,identidad,plddt_regiones,segmento_previo}_{tag}.tsv
 Salida:  resultados/resumen_comparativo.tsv
+El azar es la mediana entre linajes de cada réplica del barajado.
+Se informan la mediana de las réplicas, su mínimo y su máximo, y el exceso del N-terminal sobre esa mediana.
 """
 import pandas as pd
 
@@ -17,6 +19,11 @@ def mediana_identidad(ide, region, relacion=None):
         sel = sel[sel["relacion"] == relacion]
     return sel["identidad"].median()
 
+def azar_por_replica(ide):
+    """Mediana entre linajes de cada réplica del barajado (un valor por réplica)."""
+    sel = ide[(ide["region"] == "nterm_barajado") & (ide["relacion"] == "distinto linaje")]
+    return sel.groupby("replica")["identidad"].median()
+
 columnas = {}
 for sf in SUBFAMILIAS:
     tag = sf.lower().replace("/", "")
@@ -26,13 +33,18 @@ for sf in SUBFAMILIAS:
     prev = pd.read_csv(f"resultados/segmento_previo_{tag}.tsv", sep="\t")
     nt = pl[pl["region"] == "nterm"]
     kin = pl[pl["region"] == "kinasa"]
+    azar = azar_por_replica(ide)
+    nterm_entre = mediana_identidad(ide, "nterm", "distinto linaje")
 
     columnas[sf] = {
         "Proteínas": len(reg),
         "N-term, largo (aa)": reg["n_term"].median(),
-        "N-term, identidad entre linajes (%)": mediana_identidad(ide, "nterm", "distinto linaje"),
+        "N-term, identidad entre linajes (%)": nterm_entre,
         "N-term, identidad dentro del linaje (%)": mediana_identidad(ide, "nterm", "mismo linaje"),
-        "N-term barajado (%)": mediana_identidad(ide, "nterm_barajado"),
+        "Azar entre linajes, mediana (%)": azar.median(),
+        "Azar, mínimo (%)": azar.min(),
+        "Azar, máximo (%)": azar.max(),
+        "N-term, exceso sobre el azar (puntos)": nterm_entre - azar.median(),
         "N-term, pLDDT": nt["plddt_medio"].median(),
         "N-term, fracción < 50": nt["frac_desorden"].median(),
         "Kinasa, identidad entre linajes (%)": mediana_identidad(ide, "kinasa", "distinto linaje"),

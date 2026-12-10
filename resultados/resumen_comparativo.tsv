@@ -3,7 +3,10 @@ Proteínas	20.0	20.0	20.0
 N-term, largo (aa)	277.0	70.5	210.5
 N-term, identidad entre linajes (%)	29.5	25.9	20.2
 N-term, identidad dentro del linaje (%)	37.8	44.6	25.9
-N-term barajado (%)	18.0	12.9	16.1
+Azar entre linajes, mediana (%)	16.7	15.3	15.7
+Azar, mínimo (%)	14.8	13.0	14.7
+Azar, máximo (%)	18.2	18.2	16.2
+N-term, exceso sobre el azar (puntos)	12.7	10.6	4.5
 N-term, pLDDT	42.4	40.9	40.6
 N-term, fracción < 50	0.8	0.8	0.9
 Kinasa, identidad entre linajes (%)	63.4	52.1	54.1
