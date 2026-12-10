@@ -204,7 +204,7 @@ nterm		Saccharomyces cerevisiae	Ustilago maydis	26.38888888888889	144	distinto l
 nterm		Saccharomyces cerevisiae	Pleurotus ostreatus	30.967741935483872	155	distinto linaje
 nterm		Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	36.458333333333336	96	distinto linaje
 nterm		Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	29.508196721311474	122	distinto linaje
-nterm		Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Saccharomyces cerevisiae	Zymoseptoria tritici	23.853211009174313	218	distinto linaje
 nterm		Saccharomyces cerevisiae	Puccinia graminis	26.720647773279353	247	distinto linaje
 nterm		Saccharomyces cerevisiae	Candida glabrata	56.41891891891892	296	mismo linaje
@@ -222,7 +222,7 @@ nterm		Candida albicans	Ustilago maydis	25.714285714285715	140	distinto linaje
 nterm		Candida albicans	Pleurotus ostreatus	27.205882352941178	136	distinto linaje
 nterm		Candida albicans	Rhizopus delemar (G6F50_005907)	45.88235294117647	85	distinto linaje
 nterm		Candida albicans	Rhizopus delemar (G6F50_012731)	42.42424242424242	99	distinto linaje
-nterm		Candida albicans	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Candida albicans	Zymoseptoria tritici	28.571428571428573	147	distinto linaje
 nterm		Candida albicans	Puccinia graminis	30.952380952380953	168	distinto linaje
 nterm		Candida albicans	Candida glabrata	33.76623376623377	154	mismo linaje
@@ -239,7 +239,7 @@ nterm		Kluyveromyces lactis	Ustilago maydis	28.176795580110497	181	distinto lina
 nterm		Kluyveromyces lactis	Pleurotus ostreatus	28.571428571428573	161	distinto linaje
 nterm		Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	40.59405940594059	101	distinto linaje
 nterm		Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	38.4	125	distinto linaje
-nterm		Kluyveromyces lactis	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Kluyveromyces lactis	Zymoseptoria tritici	22.22222222222222	234	distinto linaje
 nterm		Kluyveromyces lactis	Puccinia graminis	29.31726907630522	249	distinto linaje
 nterm		Kluyveromyces lactis	Candida glabrata	51.515151515151516	297	mismo linaje
@@ -255,7 +255,7 @@ nterm		Yarrowia lipolytica	Ustilago maydis	28.571428571428573	154	distinto linaj
 nterm		Yarrowia lipolytica	Pleurotus ostreatus	33.333333333333336	147	distinto linaje
 nterm		Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	38.541666666666664	96	distinto linaje
 nterm		Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	35.65217391304348	115	distinto linaje
-nterm		Yarrowia lipolytica	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Yarrowia lipolytica	Zymoseptoria tritici	25.274725274725274	182	distinto linaje
 nterm		Yarrowia lipolytica	Puccinia graminis	32.87671232876713	219	distinto linaje
 nterm		Yarrowia lipolytica	Candida glabrata	31.561461794019934	301	mismo linaje
@@ -270,7 +270,7 @@ nterm		Komagataella phaffii	Ustilago maydis	25.433526011560694	173	distinto lina
 nterm		Komagataella phaffii	Pleurotus ostreatus	27.45098039215686	153	distinto linaje
 nterm		Komagataella phaffii	Rhizopus delemar (G6F50_005907)	34.02061855670103	97	distinto linaje
 nterm		Komagataella phaffii	Rhizopus delemar (G6F50_012731)	32.47863247863248	117	distinto linaje
-nterm		Komagataella phaffii	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm		Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Komagataella phaffii	Zymoseptoria tritici	24.378109452736318	201	distinto linaje
 nterm		Komagataella phaffii	Puccinia graminis	29.130434782608695	230	distinto linaje
 nterm		Komagataella phaffii	Candida glabrata	32.142857142857146	224	mismo linaje
@@ -284,7 +284,7 @@ nterm		Schizosaccharomyces pombe	Ustilago maydis	34.11764705882353	170	distinto 
 nterm		Schizosaccharomyces pombe	Pleurotus ostreatus	31.25	144	distinto linaje
 nterm		Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	35.714285714285715	98	distinto linaje
 nterm		Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	36.36363636363637	110	distinto linaje
-nterm		Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Schizosaccharomyces pombe	Zymoseptoria tritici	24.725274725274726	182	distinto linaje
 nterm		Schizosaccharomyces pombe	Puccinia graminis	32.888888888888886	225	distinto linaje
 nterm		Schizosaccharomyces pombe	Candida glabrata	25.53191489361702	235	distinto linaje
@@ -297,7 +297,7 @@ nterm		Aspergillus nidulans	Ustilago maydis	30.718954248366014	153	distinto lina
 nterm		Aspergillus nidulans	Pleurotus ostreatus	31.386861313868614	137	distinto linaje
 nterm		Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	36.734693877551024	98	distinto linaje
 nterm		Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	31.451612903225808	124	distinto linaje
-nterm		Aspergillus nidulans	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Aspergillus nidulans	Zymoseptoria tritici	41.83673469387755	196	mismo linaje
 nterm		Aspergillus nidulans	Puccinia graminis	27.040816326530614	196	distinto linaje
 nterm		Aspergillus nidulans	Candida glabrata	26.486486486486488	185	distinto linaje
@@ -309,7 +309,7 @@ nterm		Neurospora crassa	Ustilago maydis	24.404761904761905	168	distinto linaje
 nterm		Neurospora crassa	Pleurotus ostreatus	26.056338028169016	142	distinto linaje
 nterm		Neurospora crassa	Rhizopus delemar (G6F50_005907)	34.343434343434346	99	distinto linaje
 nterm		Neurospora crassa	Rhizopus delemar (G6F50_012731)	28.571428571428573	126	distinto linaje
-nterm		Neurospora crassa	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Neurospora crassa	Zymoseptoria tritici	38.095238095238095	231	mismo linaje
 nterm		Neurospora crassa	Puccinia graminis	24.107142857142858	224	distinto linaje
 nterm		Neurospora crassa	Candida glabrata	27.317073170731707	205	distinto linaje
@@ -320,7 +320,7 @@ nterm		Magnaporthe oryzae	Ustilago maydis	25.0	164	distinto linaje
 nterm		Magnaporthe oryzae	Pleurotus ostreatus	29.45205479452055	146	distinto linaje
 nterm		Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	34.343434343434346	99	distinto linaje
 nterm		Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	28.571428571428573	126	distinto linaje
-nterm		Magnaporthe oryzae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Magnaporthe oryzae	Zymoseptoria tritici	40.625	224	mismo linaje
 nterm		Magnaporthe oryzae	Puccinia graminis	27.397260273972602	219	distinto linaje
 nterm		Magnaporthe oryzae	Candida glabrata	27.36318407960199	201	distinto linaje
@@ -330,7 +330,7 @@ nterm		Fusarium graminearum	Ustilago maydis	27.45098039215686	153	distinto linaj
 nterm		Fusarium graminearum	Pleurotus ostreatus	29.78723404255319	141	distinto linaje
 nterm		Fusarium graminearum	Rhizopus delemar (G6F50_005907)	36.458333333333336	96	distinto linaje
 nterm		Fusarium graminearum	Rhizopus delemar (G6F50_012731)	31.35593220338983	118	distinto linaje
-nterm		Fusarium graminearum	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Fusarium graminearum	Zymoseptoria tritici	37.850467289719624	214	mismo linaje
 nterm		Fusarium graminearum	Puccinia graminis	28.436018957345972	211	distinto linaje
 nterm		Fusarium graminearum	Candida glabrata	29.032258064516128	217	distinto linaje
@@ -339,7 +339,7 @@ nterm		Botrytis cinerea	Ustilago maydis	35.6687898089172	157	distinto linaje
 nterm		Botrytis cinerea	Pleurotus ostreatus	31.060606060606062	132	distinto linaje
 nterm		Botrytis cinerea	Rhizopus delemar (G6F50_005907)	40.625	96	distinto linaje
 nterm		Botrytis cinerea	Rhizopus delemar (G6F50_012731)	37.1900826446281	121	distinto linaje
-nterm		Botrytis cinerea	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Botrytis cinerea	Zymoseptoria tritici	43.689320388349515	206	mismo linaje
 nterm		Botrytis cinerea	Puccinia graminis	29.468599033816425	207	distinto linaje
 nterm		Botrytis cinerea	Candida glabrata	31.862745098039216	204	distinto linaje
@@ -347,35 +347,35 @@ nterm		Cryptococcus neoformans	Ustilago maydis	37.755102040816325	196	mismo lina
 nterm		Cryptococcus neoformans	Pleurotus ostreatus	32.87671232876713	146	mismo linaje
 nterm		Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	39.361702127659576	94	distinto linaje
 nterm		Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	37.27272727272727	110	distinto linaje
-nterm		Cryptococcus neoformans	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Cryptococcus neoformans	Zymoseptoria tritici	28.88888888888889	180	distinto linaje
 nterm		Cryptococcus neoformans	Puccinia graminis	31.06382978723404	235	mismo linaje
 nterm		Cryptococcus neoformans	Candida glabrata	23.853211009174313	218	distinto linaje
 nterm		Ustilago maydis	Pleurotus ostreatus	42.592592592592595	108	mismo linaje
 nterm		Ustilago maydis	Rhizopus delemar (G6F50_005907)	41.0958904109589	73	distinto linaje
 nterm		Ustilago maydis	Rhizopus delemar (G6F50_012731)	37.362637362637365	91	distinto linaje
-nterm		Ustilago maydis	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm		Ustilago maydis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Ustilago maydis	Zymoseptoria tritici	29.45205479452055	146	distinto linaje
 nterm		Ustilago maydis	Puccinia graminis	38.46153846153846	156	mismo linaje
 nterm		Ustilago maydis	Candida glabrata	23.225806451612904	155	distinto linaje
 nterm		Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	53.40909090909091	88	distinto linaje
 nterm		Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	48.31460674157304	89	distinto linaje
-nterm		Pleurotus ostreatus	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm		Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Pleurotus ostreatus	Zymoseptoria tritici	27.00729927007299	137	distinto linaje
 nterm		Pleurotus ostreatus	Puccinia graminis	42.857142857142854	147	mismo linaje
 nterm		Pleurotus ostreatus	Candida glabrata	31.333333333333332	150	distinto linaje
 nterm		Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)	88.3495145631068	103	mismo linaje
-nterm		Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm		Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	31.0	100	distinto linaje
 nterm		Rhizopus delemar (G6F50_005907)	Puccinia graminis	46.93877551020408	98	distinto linaje
 nterm		Rhizopus delemar (G6F50_005907)	Candida glabrata	39.56043956043956	91	distinto linaje
-nterm		Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm		Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm		Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	27.73109243697479	119	distinto linaje
 nterm		Rhizopus delemar (G6F50_012731)	Puccinia graminis	40.0	125	distinto linaje
 nterm		Rhizopus delemar (G6F50_012731)	Candida glabrata	36.03603603603604	111	distinto linaje
-nterm		Batrachochytrium dendrobatidis	Zymoseptoria tritici	66.66666666666667	3	distinto linaje
-nterm		Batrachochytrium dendrobatidis	Puccinia graminis	66.66666666666667	3	distinto linaje
-nterm		Batrachochytrium dendrobatidis	Candida glabrata	66.66666666666667	3	distinto linaje
+nterm		Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm		Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm		Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm		Zymoseptoria tritici	Puccinia graminis	26.16822429906542	214	distinto linaje
 nterm		Zymoseptoria tritici	Candida glabrata	29.38144329896907	194	distinto linaje
 nterm		Puccinia graminis	Candida glabrata	32.589285714285715	224	distinto linaje
@@ -394,7 +394,7 @@ nterm_barajado	10	Saccharomyces cerevisiae	Ustilago maydis	11.688311688311689	15
 nterm_barajado	10	Saccharomyces cerevisiae	Pleurotus ostreatus	19.834710743801654	121	distinto linaje
 nterm_barajado	10	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	20.0	100	distinto linaje
 nterm_barajado	10	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	20.689655172413794	87	distinto linaje
-nterm_barajado	10	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	10	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Saccharomyces cerevisiae	Zymoseptoria tritici	16.265060240963855	166	distinto linaje
 nterm_barajado	10	Saccharomyces cerevisiae	Puccinia graminis	16.0	250	distinto linaje
 nterm_barajado	10	Saccharomyces cerevisiae	Candida glabrata	15.357142857142858	280	mismo linaje
@@ -412,7 +412,7 @@ nterm_barajado	10	Candida albicans	Ustilago maydis	18.75	96	distinto linaje
 nterm_barajado	10	Candida albicans	Pleurotus ostreatus	13.333333333333334	90	distinto linaje
 nterm_barajado	10	Candida albicans	Rhizopus delemar (G6F50_005907)	21.428571428571427	70	distinto linaje
 nterm_barajado	10	Candida albicans	Rhizopus delemar (G6F50_012731)	25.0	44	distinto linaje
-nterm_barajado	10	Candida albicans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Candida albicans	Zymoseptoria tritici	16.470588235294116	85	distinto linaje
 nterm_barajado	10	Candida albicans	Puccinia graminis	20.13422818791946	149	distinto linaje
 nterm_barajado	10	Candida albicans	Candida glabrata	19.285714285714285	140	mismo linaje
@@ -429,7 +429,7 @@ nterm_barajado	10	Kluyveromyces lactis	Ustilago maydis	17.24137931034483	174	dis
 nterm_barajado	10	Kluyveromyces lactis	Pleurotus ostreatus	15.483870967741936	155	distinto linaje
 nterm_barajado	10	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	16.483516483516482	91	distinto linaje
 nterm_barajado	10	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	18.39080459770115	87	distinto linaje
-nterm_barajado	10	Kluyveromyces lactis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Kluyveromyces lactis	Zymoseptoria tritici	17.934782608695652	184	distinto linaje
 nterm_barajado	10	Kluyveromyces lactis	Puccinia graminis	12.686567164179104	268	distinto linaje
 nterm_barajado	10	Kluyveromyces lactis	Candida glabrata	12.933753943217665	317	mismo linaje
@@ -445,7 +445,7 @@ nterm_barajado	10	Yarrowia lipolytica	Ustilago maydis	20.46783625730994	171	dist
 nterm_barajado	10	Yarrowia lipolytica	Pleurotus ostreatus	15.789473684210526	152	distinto linaje
 nterm_barajado	10	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	24.59016393442623	61	distinto linaje
 nterm_barajado	10	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	28.333333333333332	120	distinto linaje
-nterm_barajado	10	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Yarrowia lipolytica	Zymoseptoria tritici	16.50943396226415	212	distinto linaje
 nterm_barajado	10	Yarrowia lipolytica	Puccinia graminis	15.352697095435685	241	distinto linaje
 nterm_barajado	10	Yarrowia lipolytica	Candida glabrata	18.94736842105263	285	mismo linaje
@@ -474,7 +474,7 @@ nterm_barajado	10	Schizosaccharomyces pombe	Ustilago maydis	17.391304347826086	1
 nterm_barajado	10	Schizosaccharomyces pombe	Pleurotus ostreatus	21.49532710280374	107	distinto linaje
 nterm_barajado	10	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	20.224719101123597	89	distinto linaje
 nterm_barajado	10	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	24.63768115942029	69	distinto linaje
-nterm_barajado	10	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Schizosaccharomyces pombe	Zymoseptoria tritici	19.07894736842105	152	distinto linaje
 nterm_barajado	10	Schizosaccharomyces pombe	Puccinia graminis	15.384615384615385	221	distinto linaje
 nterm_barajado	10	Schizosaccharomyces pombe	Candida glabrata	18.253968253968253	252	distinto linaje
@@ -487,7 +487,7 @@ nterm_barajado	10	Aspergillus nidulans	Ustilago maydis	15.503875968992247	129	di
 nterm_barajado	10	Aspergillus nidulans	Pleurotus ostreatus	18.867924528301888	106	distinto linaje
 nterm_barajado	10	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	17.80821917808219	73	distinto linaje
 nterm_barajado	10	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	21.428571428571427	70	distinto linaje
-nterm_barajado	10	Aspergillus nidulans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Aspergillus nidulans	Zymoseptoria tritici	16.153846153846153	130	mismo linaje
 nterm_barajado	10	Aspergillus nidulans	Puccinia graminis	15.300546448087431	183	distinto linaje
 nterm_barajado	10	Aspergillus nidulans	Candida glabrata	22.65193370165746	181	distinto linaje
@@ -499,7 +499,7 @@ nterm_barajado	10	Neurospora crassa	Ustilago maydis	13.291139240506329	158	disti
 nterm_barajado	10	Neurospora crassa	Pleurotus ostreatus	20.0	145	distinto linaje
 nterm_barajado	10	Neurospora crassa	Rhizopus delemar (G6F50_005907)	17.333333333333332	75	distinto linaje
 nterm_barajado	10	Neurospora crassa	Rhizopus delemar (G6F50_012731)	14.782608695652174	115	distinto linaje
-nterm_barajado	10	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	10	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Neurospora crassa	Zymoseptoria tritici	22.875816993464053	153	mismo linaje
 nterm_barajado	10	Neurospora crassa	Puccinia graminis	25.114155251141554	219	distinto linaje
 nterm_barajado	10	Neurospora crassa	Candida glabrata	15.454545454545455	220	distinto linaje
@@ -510,7 +510,7 @@ nterm_barajado	10	Magnaporthe oryzae	Ustilago maydis	17.449664429530202	149	dist
 nterm_barajado	10	Magnaporthe oryzae	Pleurotus ostreatus	15.909090909090908	132	distinto linaje
 nterm_barajado	10	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	19.047619047619047	84	distinto linaje
 nterm_barajado	10	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	15.730337078651685	89	distinto linaje
-nterm_barajado	10	Magnaporthe oryzae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	10	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Magnaporthe oryzae	Zymoseptoria tritici	21.666666666666668	120	mismo linaje
 nterm_barajado	10	Magnaporthe oryzae	Puccinia graminis	15.88785046728972	214	distinto linaje
 nterm_barajado	10	Magnaporthe oryzae	Candida glabrata	16.580310880829014	193	distinto linaje
@@ -529,7 +529,7 @@ nterm_barajado	10	Botrytis cinerea	Ustilago maydis	22.794117647058822	136	distin
 nterm_barajado	10	Botrytis cinerea	Pleurotus ostreatus	25.0	96	distinto linaje
 nterm_barajado	10	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	18.085106382978722	94	distinto linaje
 nterm_barajado	10	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	17.857142857142858	84	distinto linaje
-nterm_barajado	10	Botrytis cinerea	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	10	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Botrytis cinerea	Zymoseptoria tritici	17.6056338028169	142	mismo linaje
 nterm_barajado	10	Botrytis cinerea	Puccinia graminis	10.795454545454545	176	distinto linaje
 nterm_barajado	10	Botrytis cinerea	Candida glabrata	17.83783783783784	185	distinto linaje
@@ -537,7 +537,7 @@ nterm_barajado	10	Cryptococcus neoformans	Ustilago maydis	16.216216216216218	148
 nterm_barajado	10	Cryptococcus neoformans	Pleurotus ostreatus	18.181818181818183	121	mismo linaje
 nterm_barajado	10	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	17.857142857142858	84	distinto linaje
 nterm_barajado	10	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	27.272727272727273	88	distinto linaje
-nterm_barajado	10	Cryptococcus neoformans	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	10	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Cryptococcus neoformans	Zymoseptoria tritici	20.71005917159763	169	distinto linaje
 nterm_barajado	10	Cryptococcus neoformans	Puccinia graminis	19.367588932806324	253	mismo linaje
 nterm_barajado	10	Cryptococcus neoformans	Candida glabrata	15.899581589958158	239	distinto linaje
@@ -559,13 +559,13 @@ nterm_barajado	10	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis
 nterm_barajado	10	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	17.46031746031746	63	distinto linaje
 nterm_barajado	10	Rhizopus delemar (G6F50_005907)	Puccinia graminis	12.658227848101266	79	distinto linaje
 nterm_barajado	10	Rhizopus delemar (G6F50_005907)	Candida glabrata	19.10112359550562	89	distinto linaje
-nterm_barajado	10	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	10	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	10	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	20.0	115	distinto linaje
 nterm_barajado	10	Rhizopus delemar (G6F50_012731)	Puccinia graminis	16.666666666666668	78	distinto linaje
 nterm_barajado	10	Rhizopus delemar (G6F50_012731)	Candida glabrata	17.431192660550458	109	distinto linaje
-nterm_barajado	10	Batrachochytrium dendrobatidis	Zymoseptoria tritici	0.0	3	distinto linaje
-nterm_barajado	10	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	3	distinto linaje
-nterm_barajado	10	Batrachochytrium dendrobatidis	Candida glabrata	33.333333333333336	3	distinto linaje
+nterm_barajado	10	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	10	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	10	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	10	Zymoseptoria tritici	Puccinia graminis	15.64245810055866	179	distinto linaje
 nterm_barajado	10	Zymoseptoria tritici	Candida glabrata	17.766497461928935	197	distinto linaje
 nterm_barajado	10	Puccinia graminis	Candida glabrata	16.733067729083665	251	distinto linaje
@@ -584,7 +584,7 @@ nterm_barajado	1	Saccharomyces cerevisiae	Ustilago maydis	13.432835820895523	134
 nterm_barajado	1	Saccharomyces cerevisiae	Pleurotus ostreatus	21.0	100	distinto linaje
 nterm_barajado	1	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	19.736842105263158	76	distinto linaje
 nterm_barajado	1	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	15.596330275229358	109	distinto linaje
-nterm_barajado	1	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	1	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	1	Saccharomyces cerevisiae	Zymoseptoria tritici	14.054054054054054	185	distinto linaje
 nterm_barajado	1	Saccharomyces cerevisiae	Puccinia graminis	19.607843137254903	204	distinto linaje
 nterm_barajado	1	Saccharomyces cerevisiae	Candida glabrata	16.289592760180994	221	mismo linaje
@@ -619,7 +619,7 @@ nterm_barajado	1	Kluyveromyces lactis	Ustilago maydis	16.11111111111111	180	dist
 nterm_barajado	1	Kluyveromyces lactis	Pleurotus ostreatus	17.142857142857142	105	distinto linaje
 nterm_barajado	1	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	18.181818181818183	77	distinto linaje
 nterm_barajado	1	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	16.666666666666668	120	distinto linaje
-nterm_barajado	1	Kluyveromyces lactis	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	1	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	1	Kluyveromyces lactis	Zymoseptoria tritici	14.634146341463415	205	distinto linaje
 nterm_barajado	1	Kluyveromyces lactis	Puccinia graminis	16.25615763546798	203	distinto linaje
 nterm_barajado	1	Kluyveromyces lactis	Candida glabrata	12.698412698412698	252	mismo linaje
@@ -689,7 +689,7 @@ nterm_barajado	1	Neurospora crassa	Ustilago maydis	20.338983050847457	177	distin
 nterm_barajado	1	Neurospora crassa	Pleurotus ostreatus	21.92982456140351	114	distinto linaje
 nterm_barajado	1	Neurospora crassa	Rhizopus delemar (G6F50_005907)	20.0	70	distinto linaje
 nterm_barajado	1	Neurospora crassa	Rhizopus delemar (G6F50_012731)	19.82758620689655	116	distinto linaje
-nterm_barajado	1	Neurospora crassa	Batrachochytrium dendrobatidis	100.0	2	distinto linaje
+nterm_barajado	1	Neurospora crassa	Batrachochytrium dendrobatidis		2	distinto linaje
 nterm_barajado	1	Neurospora crassa	Zymoseptoria tritici	17.587939698492463	199	mismo linaje
 nterm_barajado	1	Neurospora crassa	Puccinia graminis	19.81566820276498	217	distinto linaje
 nterm_barajado	1	Neurospora crassa	Candida glabrata	12.236286919831224	237	distinto linaje
@@ -732,7 +732,7 @@ nterm_barajado	1	Cryptococcus neoformans	Zymoseptoria tritici	18.07909604519774	
 nterm_barajado	1	Cryptococcus neoformans	Puccinia graminis	12.820512820512821	195	mismo linaje
 nterm_barajado	1	Cryptococcus neoformans	Candida glabrata	14.883720930232558	215	distinto linaje
 nterm_barajado	1	Ustilago maydis	Pleurotus ostreatus	19.767441860465116	86	mismo linaje
-nterm_barajado	1	Ustilago maydis	Rhizopus delemar (G6F50_005907)	27.77777777777778	18	distinto linaje
+nterm_barajado	1	Ustilago maydis	Rhizopus delemar (G6F50_005907)		18	distinto linaje
 nterm_barajado	1	Ustilago maydis	Rhizopus delemar (G6F50_012731)	22.82608695652174	92	distinto linaje
 nterm_barajado	1	Ustilago maydis	Batrachochytrium dendrobatidis		0	distinto linaje
 nterm_barajado	1	Ustilago maydis	Zymoseptoria tritici	20.64516129032258	155	distinto linaje
@@ -774,7 +774,7 @@ nterm_barajado	2	Saccharomyces cerevisiae	Ustilago maydis	11.363636363636363	132
 nterm_barajado	2	Saccharomyces cerevisiae	Pleurotus ostreatus	14.583333333333334	96	distinto linaje
 nterm_barajado	2	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	14.492753623188406	69	distinto linaje
 nterm_barajado	2	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	13.924050632911392	79	distinto linaje
-nterm_barajado	2	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	2	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Saccharomyces cerevisiae	Zymoseptoria tritici	10.062893081761006	159	distinto linaje
 nterm_barajado	2	Saccharomyces cerevisiae	Puccinia graminis	13.658536585365853	205	distinto linaje
 nterm_barajado	2	Saccharomyces cerevisiae	Candida glabrata	15.98360655737705	244	mismo linaje
@@ -792,7 +792,7 @@ nterm_barajado	2	Candida albicans	Ustilago maydis	18.705035971223023	139	distint
 nterm_barajado	2	Candida albicans	Pleurotus ostreatus	15.09433962264151	106	distinto linaje
 nterm_barajado	2	Candida albicans	Rhizopus delemar (G6F50_005907)	17.142857142857142	70	distinto linaje
 nterm_barajado	2	Candida albicans	Rhizopus delemar (G6F50_012731)	20.967741935483872	62	distinto linaje
-nterm_barajado	2	Candida albicans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Candida albicans	Zymoseptoria tritici	20.496894409937887	161	distinto linaje
 nterm_barajado	2	Candida albicans	Puccinia graminis	21.678321678321677	143	distinto linaje
 nterm_barajado	2	Candida albicans	Candida glabrata	15.789473684210526	171	mismo linaje
@@ -809,7 +809,7 @@ nterm_barajado	2	Kluyveromyces lactis	Ustilago maydis	16.666666666666668	162	dis
 nterm_barajado	2	Kluyveromyces lactis	Pleurotus ostreatus	13.245033112582782	151	distinto linaje
 nterm_barajado	2	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	15.625	96	distinto linaje
 nterm_barajado	2	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	11.711711711711711	111	distinto linaje
-nterm_barajado	2	Kluyveromyces lactis	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	2	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Kluyveromyces lactis	Zymoseptoria tritici	11.267605633802816	213	distinto linaje
 nterm_barajado	2	Kluyveromyces lactis	Puccinia graminis	17.314487632508833	283	distinto linaje
 nterm_barajado	2	Kluyveromyces lactis	Candida glabrata	14.338235294117647	272	mismo linaje
@@ -825,7 +825,7 @@ nterm_barajado	2	Yarrowia lipolytica	Ustilago maydis	19.01840490797546	163	disti
 nterm_barajado	2	Yarrowia lipolytica	Pleurotus ostreatus	16.176470588235293	136	distinto linaje
 nterm_barajado	2	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	20.0	90	distinto linaje
 nterm_barajado	2	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	16.666666666666668	120	distinto linaje
-nterm_barajado	2	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Yarrowia lipolytica	Zymoseptoria tritici	13.541666666666666	192	distinto linaje
 nterm_barajado	2	Yarrowia lipolytica	Puccinia graminis	18.39080459770115	261	distinto linaje
 nterm_barajado	2	Yarrowia lipolytica	Candida glabrata	16.602316602316602	259	mismo linaje
@@ -840,7 +840,7 @@ nterm_barajado	2	Komagataella phaffii	Ustilago maydis	14.285714285714286	119	dis
 nterm_barajado	2	Komagataella phaffii	Pleurotus ostreatus	15.126050420168067	119	distinto linaje
 nterm_barajado	2	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	20.833333333333332	72	distinto linaje
 nterm_barajado	2	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	20.895522388059703	67	distinto linaje
-nterm_barajado	2	Komagataella phaffii	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Komagataella phaffii	Zymoseptoria tritici	14.117647058823529	170	distinto linaje
 nterm_barajado	2	Komagataella phaffii	Puccinia graminis	14.084507042253522	213	distinto linaje
 nterm_barajado	2	Komagataella phaffii	Candida glabrata	16.05504587155963	218	mismo linaje
@@ -854,7 +854,7 @@ nterm_barajado	2	Schizosaccharomyces pombe	Ustilago maydis	20.149253731343283	13
 nterm_barajado	2	Schizosaccharomyces pombe	Pleurotus ostreatus	19.387755102040817	98	distinto linaje
 nterm_barajado	2	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	20.895522388059703	67	distinto linaje
 nterm_barajado	2	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	27.142857142857142	70	distinto linaje
-nterm_barajado	2	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Schizosaccharomyces pombe	Zymoseptoria tritici	19.662921348314608	178	distinto linaje
 nterm_barajado	2	Schizosaccharomyces pombe	Puccinia graminis	19.289340101522843	197	distinto linaje
 nterm_barajado	2	Schizosaccharomyces pombe	Candida glabrata	16.600790513833992	253	distinto linaje
@@ -867,7 +867,7 @@ nterm_barajado	2	Aspergillus nidulans	Ustilago maydis	16.541353383458645	133	dis
 nterm_barajado	2	Aspergillus nidulans	Pleurotus ostreatus	11.818181818181818	110	distinto linaje
 nterm_barajado	2	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	15.584415584415584	77	distinto linaje
 nterm_barajado	2	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	15.116279069767442	86	distinto linaje
-nterm_barajado	2	Aspergillus nidulans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Aspergillus nidulans	Zymoseptoria tritici	10.112359550561798	178	mismo linaje
 nterm_barajado	2	Aspergillus nidulans	Puccinia graminis	22.596153846153847	208	distinto linaje
 nterm_barajado	2	Aspergillus nidulans	Candida glabrata	11.83673469387755	245	distinto linaje
@@ -879,7 +879,7 @@ nterm_barajado	2	Neurospora crassa	Ustilago maydis	18.238993710691823	159	distin
 nterm_barajado	2	Neurospora crassa	Pleurotus ostreatus	17.424242424242426	132	distinto linaje
 nterm_barajado	2	Neurospora crassa	Rhizopus delemar (G6F50_005907)	17.647058823529413	85	distinto linaje
 nterm_barajado	2	Neurospora crassa	Rhizopus delemar (G6F50_012731)	20.58823529411765	102	distinto linaje
-nterm_barajado	2	Neurospora crassa	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	2	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Neurospora crassa	Zymoseptoria tritici	13.756613756613756	189	mismo linaje
 nterm_barajado	2	Neurospora crassa	Puccinia graminis	18.877551020408163	196	distinto linaje
 nterm_barajado	2	Neurospora crassa	Candida glabrata	15.178571428571429	224	distinto linaje
@@ -890,7 +890,7 @@ nterm_barajado	2	Magnaporthe oryzae	Ustilago maydis	21.08108108108108	185	distin
 nterm_barajado	2	Magnaporthe oryzae	Pleurotus ostreatus	12.096774193548388	124	distinto linaje
 nterm_barajado	2	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	23.18840579710145	69	distinto linaje
 nterm_barajado	2	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	21.839080459770116	87	distinto linaje
-nterm_barajado	2	Magnaporthe oryzae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	2	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Magnaporthe oryzae	Zymoseptoria tritici	14.044943820224718	178	mismo linaje
 nterm_barajado	2	Magnaporthe oryzae	Puccinia graminis	16.939890710382514	183	distinto linaje
 nterm_barajado	2	Magnaporthe oryzae	Candida glabrata	16.444444444444443	225	distinto linaje
@@ -900,7 +900,7 @@ nterm_barajado	2	Fusarium graminearum	Ustilago maydis	14.285714285714286	133	dis
 nterm_barajado	2	Fusarium graminearum	Pleurotus ostreatus	19.00826446280992	121	distinto linaje
 nterm_barajado	2	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	14.285714285714286	91	distinto linaje
 nterm_barajado	2	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	15.476190476190476	84	distinto linaje
-nterm_barajado	2	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	1	distinto linaje
+nterm_barajado	2	Fusarium graminearum	Batrachochytrium dendrobatidis		1	distinto linaje
 nterm_barajado	2	Fusarium graminearum	Zymoseptoria tritici	19.2090395480226	177	mismo linaje
 nterm_barajado	2	Fusarium graminearum	Puccinia graminis	16.167664670658684	167	distinto linaje
 nterm_barajado	2	Fusarium graminearum	Candida glabrata	19.90521327014218	211	distinto linaje
@@ -909,7 +909,7 @@ nterm_barajado	2	Botrytis cinerea	Ustilago maydis	20.0	130	distinto linaje
 nterm_barajado	2	Botrytis cinerea	Pleurotus ostreatus	20.512820512820515	117	distinto linaje
 nterm_barajado	2	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	18.91891891891892	74	distinto linaje
 nterm_barajado	2	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	21.0	100	distinto linaje
-nterm_barajado	2	Botrytis cinerea	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	2	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Botrytis cinerea	Zymoseptoria tritici	19.753086419753085	162	mismo linaje
 nterm_barajado	2	Botrytis cinerea	Puccinia graminis	17.613636363636363	176	distinto linaje
 nterm_barajado	2	Botrytis cinerea	Candida glabrata	14.851485148514852	202	distinto linaje
@@ -917,7 +917,7 @@ nterm_barajado	2	Cryptococcus neoformans	Ustilago maydis	15.172413793103448	145	
 nterm_barajado	2	Cryptococcus neoformans	Pleurotus ostreatus	15.09433962264151	106	mismo linaje
 nterm_barajado	2	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	13.793103448275861	87	distinto linaje
 nterm_barajado	2	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	16.0	100	distinto linaje
-nterm_barajado	2	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Cryptococcus neoformans	Zymoseptoria tritici	14.45086705202312	173	distinto linaje
 nterm_barajado	2	Cryptococcus neoformans	Puccinia graminis	21.120689655172413	232	mismo linaje
 nterm_barajado	2	Cryptococcus neoformans	Candida glabrata	10.8	250	distinto linaje
@@ -930,7 +930,7 @@ nterm_barajado	2	Ustilago maydis	Puccinia graminis	15.068493150684931	146	mismo 
 nterm_barajado	2	Ustilago maydis	Candida glabrata	18.34319526627219	169	distinto linaje
 nterm_barajado	2	Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	27.272727272727273	55	distinto linaje
 nterm_barajado	2	Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	13.924050632911392	79	distinto linaje
-nterm_barajado	2	Pleurotus ostreatus	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	2	Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	2	Pleurotus ostreatus	Zymoseptoria tritici	22.137404580152673	131	distinto linaje
 nterm_barajado	2	Pleurotus ostreatus	Puccinia graminis	20.32520325203252	123	mismo linaje
 nterm_barajado	2	Pleurotus ostreatus	Candida glabrata	14.482758620689655	145	distinto linaje
@@ -943,9 +943,9 @@ nterm_barajado	2	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	2	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	21.27659574468085	94	distinto linaje
 nterm_barajado	2	Rhizopus delemar (G6F50_012731)	Puccinia graminis	18.095238095238095	105	distinto linaje
 nterm_barajado	2	Rhizopus delemar (G6F50_012731)	Candida glabrata	17.272727272727273	110	distinto linaje
-nterm_barajado	2	Batrachochytrium dendrobatidis	Zymoseptoria tritici	33.333333333333336	3	distinto linaje
-nterm_barajado	2	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	3	distinto linaje
-nterm_barajado	2	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	2	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	2	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	2	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	2	Zymoseptoria tritici	Puccinia graminis	15.217391304347826	184	distinto linaje
 nterm_barajado	2	Zymoseptoria tritici	Candida glabrata	11.555555555555555	225	distinto linaje
 nterm_barajado	2	Puccinia graminis	Candida glabrata	15.725806451612904	248	distinto linaje
@@ -964,7 +964,7 @@ nterm_barajado	3	Saccharomyces cerevisiae	Ustilago maydis	6.993006993006993	143	
 nterm_barajado	3	Saccharomyces cerevisiae	Pleurotus ostreatus	12.5	120	distinto linaje
 nterm_barajado	3	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	10.843373493975903	83	distinto linaje
 nterm_barajado	3	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	13.541666666666666	96	distinto linaje
-nterm_barajado	3	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Saccharomyces cerevisiae	Zymoseptoria tritici	15.555555555555555	180	distinto linaje
 nterm_barajado	3	Saccharomyces cerevisiae	Puccinia graminis	25.291828793774318	257	distinto linaje
 nterm_barajado	3	Saccharomyces cerevisiae	Candida glabrata	18.385650224215247	223	mismo linaje
@@ -982,7 +982,7 @@ nterm_barajado	3	Candida albicans	Ustilago maydis	11.764705882352942	102	distint
 nterm_barajado	3	Candida albicans	Pleurotus ostreatus	11.827956989247312	93	distinto linaje
 nterm_barajado	3	Candida albicans	Rhizopus delemar (G6F50_005907)	13.953488372093023	43	distinto linaje
 nterm_barajado	3	Candida albicans	Rhizopus delemar (G6F50_012731)	10.843373493975903	83	distinto linaje
-nterm_barajado	3	Candida albicans	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	3	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Candida albicans	Zymoseptoria tritici	11.666666666666666	120	distinto linaje
 nterm_barajado	3	Candida albicans	Puccinia graminis	14.598540145985401	137	distinto linaje
 nterm_barajado	3	Candida albicans	Candida glabrata	12.295081967213115	122	mismo linaje
@@ -999,7 +999,7 @@ nterm_barajado	3	Kluyveromyces lactis	Ustilago maydis	13.698630136986301	146	dis
 nterm_barajado	3	Kluyveromyces lactis	Pleurotus ostreatus	21.768707482993197	147	distinto linaje
 nterm_barajado	3	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	8.695652173913043	92	distinto linaje
 nterm_barajado	3	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	16.8141592920354	113	distinto linaje
-nterm_barajado	3	Kluyveromyces lactis	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	3	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Kluyveromyces lactis	Zymoseptoria tritici	19.696969696969695	198	distinto linaje
 nterm_barajado	3	Kluyveromyces lactis	Puccinia graminis	14.354066985645932	209	distinto linaje
 nterm_barajado	3	Kluyveromyces lactis	Candida glabrata	18.43003412969283	293	mismo linaje
@@ -1015,7 +1015,7 @@ nterm_barajado	3	Yarrowia lipolytica	Ustilago maydis	12.195121951219512	164	dist
 nterm_barajado	3	Yarrowia lipolytica	Pleurotus ostreatus	21.374045801526716	131	distinto linaje
 nterm_barajado	3	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	15.789473684210526	95	distinto linaje
 nterm_barajado	3	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	17.391304347826086	115	distinto linaje
-nterm_barajado	3	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Yarrowia lipolytica	Zymoseptoria tritici	12.272727272727273	220	distinto linaje
 nterm_barajado	3	Yarrowia lipolytica	Puccinia graminis	16.194331983805668	247	distinto linaje
 nterm_barajado	3	Yarrowia lipolytica	Candida glabrata	23.448275862068964	290	mismo linaje
@@ -1030,7 +1030,7 @@ nterm_barajado	3	Komagataella phaffii	Ustilago maydis	10.236220472440944	127	dis
 nterm_barajado	3	Komagataella phaffii	Pleurotus ostreatus	14.52991452991453	117	distinto linaje
 nterm_barajado	3	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	24.137931034482758	87	distinto linaje
 nterm_barajado	3	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	13.414634146341463	82	distinto linaje
-nterm_barajado	3	Komagataella phaffii	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	3	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Komagataella phaffii	Zymoseptoria tritici	12.76595744680851	141	distinto linaje
 nterm_barajado	3	Komagataella phaffii	Puccinia graminis	10.502283105022832	219	distinto linaje
 nterm_barajado	3	Komagataella phaffii	Candida glabrata	13.0	200	mismo linaje
@@ -1044,7 +1044,7 @@ nterm_barajado	3	Schizosaccharomyces pombe	Ustilago maydis	12.820512820512821	11
 nterm_barajado	3	Schizosaccharomyces pombe	Pleurotus ostreatus	18.045112781954888	133	distinto linaje
 nterm_barajado	3	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	11.25	80	distinto linaje
 nterm_barajado	3	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	19.81132075471698	106	distinto linaje
-nterm_barajado	3	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	3	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Schizosaccharomyces pombe	Zymoseptoria tritici	17.365269461077844	167	distinto linaje
 nterm_barajado	3	Schizosaccharomyces pombe	Puccinia graminis	15.42056074766355	214	distinto linaje
 nterm_barajado	3	Schizosaccharomyces pombe	Candida glabrata	16.071428571428573	224	distinto linaje
@@ -1057,7 +1057,7 @@ nterm_barajado	3	Aspergillus nidulans	Ustilago maydis	21.487603305785125	121	dis
 nterm_barajado	3	Aspergillus nidulans	Pleurotus ostreatus	18.055555555555557	144	distinto linaje
 nterm_barajado	3	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	11.594202898550725	69	distinto linaje
 nterm_barajado	3	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	19.19191919191919	99	distinto linaje
-nterm_barajado	3	Aspergillus nidulans	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	3	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Aspergillus nidulans	Zymoseptoria tritici	14.685314685314685	143	mismo linaje
 nterm_barajado	3	Aspergillus nidulans	Puccinia graminis	15.517241379310345	116	distinto linaje
 nterm_barajado	3	Aspergillus nidulans	Candida glabrata	17.766497461928935	197	distinto linaje
@@ -1069,7 +1069,7 @@ nterm_barajado	3	Neurospora crassa	Ustilago maydis	22.580645161290324	155	distin
 nterm_barajado	3	Neurospora crassa	Pleurotus ostreatus	21.27659574468085	141	distinto linaje
 nterm_barajado	3	Neurospora crassa	Rhizopus delemar (G6F50_005907)	14.285714285714286	77	distinto linaje
 nterm_barajado	3	Neurospora crassa	Rhizopus delemar (G6F50_012731)	16.666666666666668	102	distinto linaje
-nterm_barajado	3	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Neurospora crassa	Zymoseptoria tritici	16.470588235294116	170	mismo linaje
 nterm_barajado	3	Neurospora crassa	Puccinia graminis	9.62962962962963	135	distinto linaje
 nterm_barajado	3	Neurospora crassa	Candida glabrata	14.285714285714286	189	distinto linaje
@@ -1080,7 +1080,7 @@ nterm_barajado	3	Magnaporthe oryzae	Ustilago maydis	16.0	125	distinto linaje
 nterm_barajado	3	Magnaporthe oryzae	Pleurotus ostreatus	15.748031496062993	127	distinto linaje
 nterm_barajado	3	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	13.698630136986301	73	distinto linaje
 nterm_barajado	3	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	11.764705882352942	102	distinto linaje
-nterm_barajado	3	Magnaporthe oryzae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Magnaporthe oryzae	Zymoseptoria tritici	16.836734693877553	196	mismo linaje
 nterm_barajado	3	Magnaporthe oryzae	Puccinia graminis	21.354166666666668	192	distinto linaje
 nterm_barajado	3	Magnaporthe oryzae	Candida glabrata	12.91866028708134	209	distinto linaje
@@ -1090,7 +1090,7 @@ nterm_barajado	3	Fusarium graminearum	Ustilago maydis	19.37984496124031	129	dist
 nterm_barajado	3	Fusarium graminearum	Pleurotus ostreatus	11.538461538461538	104	distinto linaje
 nterm_barajado	3	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	15.151515151515152	66	distinto linaje
 nterm_barajado	3	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	19.718309859154928	71	distinto linaje
-nterm_barajado	3	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Fusarium graminearum	Zymoseptoria tritici	17.482517482517483	143	mismo linaje
 nterm_barajado	3	Fusarium graminearum	Puccinia graminis	13.970588235294118	136	distinto linaje
 nterm_barajado	3	Fusarium graminearum	Candida glabrata	17.370892018779344	213	distinto linaje
@@ -1099,7 +1099,7 @@ nterm_barajado	3	Botrytis cinerea	Ustilago maydis	17.346938775510203	98	distinto
 nterm_barajado	3	Botrytis cinerea	Pleurotus ostreatus	17.272727272727273	110	distinto linaje
 nterm_barajado	3	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	15.789473684210526	38	distinto linaje
 nterm_barajado	3	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	25.333333333333332	75	distinto linaje
-nterm_barajado	3	Botrytis cinerea	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	3	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Botrytis cinerea	Zymoseptoria tritici	14.615384615384615	130	mismo linaje
 nterm_barajado	3	Botrytis cinerea	Puccinia graminis	15.384615384615385	130	distinto linaje
 nterm_barajado	3	Botrytis cinerea	Candida glabrata	16.56050955414013	157	distinto linaje
@@ -1107,12 +1107,12 @@ nterm_barajado	3	Cryptococcus neoformans	Ustilago maydis	14.655172413793103	116	
 nterm_barajado	3	Cryptococcus neoformans	Pleurotus ostreatus	18.367346938775512	98	mismo linaje
 nterm_barajado	3	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	9.63855421686747	83	distinto linaje
 nterm_barajado	3	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	22.471910112359552	89	distinto linaje
-nterm_barajado	3	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Cryptococcus neoformans	Zymoseptoria tritici	15.328467153284672	137	distinto linaje
 nterm_barajado	3	Cryptococcus neoformans	Puccinia graminis	13.551401869158878	214	mismo linaje
 nterm_barajado	3	Cryptococcus neoformans	Candida glabrata	11.39240506329114	158	distinto linaje
 nterm_barajado	3	Ustilago maydis	Pleurotus ostreatus	21.62162162162162	74	mismo linaje
-nterm_barajado	3	Ustilago maydis	Rhizopus delemar (G6F50_005907)	6.896551724137931	29	distinto linaje
+nterm_barajado	3	Ustilago maydis	Rhizopus delemar (G6F50_005907)		29	distinto linaje
 nterm_barajado	3	Ustilago maydis	Rhizopus delemar (G6F50_012731)	24.0	100	distinto linaje
 nterm_barajado	3	Ustilago maydis	Batrachochytrium dendrobatidis		0	distinto linaje
 nterm_barajado	3	Ustilago maydis	Zymoseptoria tritici	15.037593984962406	133	distinto linaje
@@ -1120,22 +1120,22 @@ nterm_barajado	3	Ustilago maydis	Puccinia graminis	13.592233009708737	103	mismo 
 nterm_barajado	3	Ustilago maydis	Candida glabrata	17.037037037037038	135	distinto linaje
 nterm_barajado	3	Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	19.696969696969695	66	distinto linaje
 nterm_barajado	3	Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	24.705882352941178	85	distinto linaje
-nterm_barajado	3	Pleurotus ostreatus	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	3	Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Pleurotus ostreatus	Zymoseptoria tritici	17.857142857142858	112	distinto linaje
 nterm_barajado	3	Pleurotus ostreatus	Puccinia graminis	14.772727272727273	88	mismo linaje
 nterm_barajado	3	Pleurotus ostreatus	Candida glabrata	13.934426229508198	122	distinto linaje
-nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)	15.0	20	mismo linaje
-nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)		20	mismo linaje
+nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	23.636363636363637	55	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Puccinia graminis	13.25301204819277	83	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_005907)	Candida glabrata	13.043478260869565	69	distinto linaje
-nterm_barajado	3	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	3	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	28.91566265060241	83	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_012731)	Puccinia graminis	15.662650602409638	83	distinto linaje
 nterm_barajado	3	Rhizopus delemar (G6F50_012731)	Candida glabrata	13.402061855670103	97	distinto linaje
 nterm_barajado	3	Batrachochytrium dendrobatidis	Zymoseptoria tritici		0	distinto linaje
-nterm_barajado	3	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	3	distinto linaje
-nterm_barajado	3	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	3	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	3	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	3	Zymoseptoria tritici	Puccinia graminis	16.05839416058394	137	distinto linaje
 nterm_barajado	3	Zymoseptoria tritici	Candida glabrata	14.43298969072165	194	distinto linaje
 nterm_barajado	3	Puccinia graminis	Candida glabrata	16.374269005847953	171	distinto linaje
@@ -1154,7 +1154,7 @@ nterm_barajado	4	Saccharomyces cerevisiae	Ustilago maydis	13.66120218579235	183	
 nterm_barajado	4	Saccharomyces cerevisiae	Pleurotus ostreatus	20.0	150	distinto linaje
 nterm_barajado	4	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	25.0	100	distinto linaje
 nterm_barajado	4	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	11.607142857142858	112	distinto linaje
-nterm_barajado	4	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Saccharomyces cerevisiae	Zymoseptoria tritici	13.131313131313131	198	distinto linaje
 nterm_barajado	4	Saccharomyces cerevisiae	Puccinia graminis	18.045112781954888	266	distinto linaje
 nterm_barajado	4	Saccharomyces cerevisiae	Candida glabrata	11.290322580645162	248	mismo linaje
@@ -1189,7 +1189,7 @@ nterm_barajado	4	Kluyveromyces lactis	Ustilago maydis	13.333333333333334	180	dis
 nterm_barajado	4	Kluyveromyces lactis	Pleurotus ostreatus	16.89189189189189	148	distinto linaje
 nterm_barajado	4	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	13.461538461538462	104	distinto linaje
 nterm_barajado	4	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	18.867924528301888	106	distinto linaje
-nterm_barajado	4	Kluyveromyces lactis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Kluyveromyces lactis	Zymoseptoria tritici	14.285714285714286	203	distinto linaje
 nterm_barajado	4	Kluyveromyces lactis	Puccinia graminis	16.52542372881356	236	distinto linaje
 nterm_barajado	4	Kluyveromyces lactis	Candida glabrata	12.890625	256	mismo linaje
@@ -1205,7 +1205,7 @@ nterm_barajado	4	Yarrowia lipolytica	Ustilago maydis	14.835164835164836	182	dist
 nterm_barajado	4	Yarrowia lipolytica	Pleurotus ostreatus	17.93103448275862	145	distinto linaje
 nterm_barajado	4	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	14.893617021276595	94	distinto linaje
 nterm_barajado	4	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	18.0327868852459	122	distinto linaje
-nterm_barajado	4	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Yarrowia lipolytica	Zymoseptoria tritici	14.347826086956522	230	distinto linaje
 nterm_barajado	4	Yarrowia lipolytica	Puccinia graminis	14.509803921568627	255	distinto linaje
 nterm_barajado	4	Yarrowia lipolytica	Candida glabrata	14.772727272727273	264	mismo linaje
@@ -1220,7 +1220,7 @@ nterm_barajado	4	Komagataella phaffii	Ustilago maydis	10.95890410958904	146	dist
 nterm_barajado	4	Komagataella phaffii	Pleurotus ostreatus	13.636363636363637	110	distinto linaje
 nterm_barajado	4	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	12.048192771084338	83	distinto linaje
 nterm_barajado	4	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	17.441860465116278	86	distinto linaje
-nterm_barajado	4	Komagataella phaffii	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Komagataella phaffii	Zymoseptoria tritici	16.11111111111111	180	distinto linaje
 nterm_barajado	4	Komagataella phaffii	Puccinia graminis	12.206572769953052	213	distinto linaje
 nterm_barajado	4	Komagataella phaffii	Candida glabrata	25.278810408921935	269	mismo linaje
@@ -1234,7 +1234,7 @@ nterm_barajado	4	Schizosaccharomyces pombe	Ustilago maydis	12.844036697247706	10
 nterm_barajado	4	Schizosaccharomyces pombe	Pleurotus ostreatus	12.195121951219512	82	distinto linaje
 nterm_barajado	4	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	16.455696202531644	79	distinto linaje
 nterm_barajado	4	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	14.0625	64	distinto linaje
-nterm_barajado	4	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	100.0	3	distinto linaje
+nterm_barajado	4	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Schizosaccharomyces pombe	Zymoseptoria tritici	9.774436090225564	133	distinto linaje
 nterm_barajado	4	Schizosaccharomyces pombe	Puccinia graminis	13.75	160	distinto linaje
 nterm_barajado	4	Schizosaccharomyces pombe	Candida glabrata	15.813953488372093	215	distinto linaje
@@ -1247,7 +1247,7 @@ nterm_barajado	4	Aspergillus nidulans	Ustilago maydis	21.768707482993197	147	dis
 nterm_barajado	4	Aspergillus nidulans	Pleurotus ostreatus	18.64406779661017	118	distinto linaje
 nterm_barajado	4	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	12.195121951219512	82	distinto linaje
 nterm_barajado	4	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	15.116279069767442	86	distinto linaje
-nterm_barajado	4	Aspergillus nidulans	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	4	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Aspergillus nidulans	Zymoseptoria tritici	16.184971098265898	173	mismo linaje
 nterm_barajado	4	Aspergillus nidulans	Puccinia graminis	12.820512820512821	195	distinto linaje
 nterm_barajado	4	Aspergillus nidulans	Candida glabrata	16.74641148325359	209	distinto linaje
@@ -1259,7 +1259,7 @@ nterm_barajado	4	Neurospora crassa	Ustilago maydis	14.285714285714286	175	distin
 nterm_barajado	4	Neurospora crassa	Pleurotus ostreatus	14.960629921259843	127	distinto linaje
 nterm_barajado	4	Neurospora crassa	Rhizopus delemar (G6F50_005907)	14.814814814814815	54	distinto linaje
 nterm_barajado	4	Neurospora crassa	Rhizopus delemar (G6F50_012731)	19.19191919191919	99	distinto linaje
-nterm_barajado	4	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Neurospora crassa	Zymoseptoria tritici	23.25581395348837	172	mismo linaje
 nterm_barajado	4	Neurospora crassa	Puccinia graminis	11.822660098522167	203	distinto linaje
 nterm_barajado	4	Neurospora crassa	Candida glabrata	18.04123711340206	194	distinto linaje
@@ -1270,7 +1270,7 @@ nterm_barajado	4	Magnaporthe oryzae	Ustilago maydis	16.27906976744186	129	distin
 nterm_barajado	4	Magnaporthe oryzae	Pleurotus ostreatus	15.789473684210526	95	distinto linaje
 nterm_barajado	4	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	13.580246913580247	81	distinto linaje
 nterm_barajado	4	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	12.162162162162161	74	distinto linaje
-nterm_barajado	4	Magnaporthe oryzae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	4	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Magnaporthe oryzae	Zymoseptoria tritici	16.438356164383563	146	mismo linaje
 nterm_barajado	4	Magnaporthe oryzae	Puccinia graminis	12.23404255319149	188	distinto linaje
 nterm_barajado	4	Magnaporthe oryzae	Candida glabrata	21.428571428571427	266	distinto linaje
@@ -1280,7 +1280,7 @@ nterm_barajado	4	Fusarium graminearum	Ustilago maydis	14.606741573033707	178	dis
 nterm_barajado	4	Fusarium graminearum	Pleurotus ostreatus	18.88111888111888	143	distinto linaje
 nterm_barajado	4	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	18.181818181818183	66	distinto linaje
 nterm_barajado	4	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	15.238095238095237	105	distinto linaje
-nterm_barajado	4	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Fusarium graminearum	Zymoseptoria tritici	16.853932584269664	178	mismo linaje
 nterm_barajado	4	Fusarium graminearum	Puccinia graminis	20.689655172413794	203	distinto linaje
 nterm_barajado	4	Fusarium graminearum	Candida glabrata	12.865497076023392	171	distinto linaje
@@ -1289,7 +1289,7 @@ nterm_barajado	4	Botrytis cinerea	Ustilago maydis	16.96969696969697	165	distinto
 nterm_barajado	4	Botrytis cinerea	Pleurotus ostreatus	14.0625	128	distinto linaje
 nterm_barajado	4	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	11.11111111111111	63	distinto linaje
 nterm_barajado	4	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	33.944954128440365	109	distinto linaje
-nterm_barajado	4	Botrytis cinerea	Batrachochytrium dendrobatidis	0.0	1	distinto linaje
+nterm_barajado	4	Botrytis cinerea	Batrachochytrium dendrobatidis		1	distinto linaje
 nterm_barajado	4	Botrytis cinerea	Zymoseptoria tritici	25.789473684210527	190	mismo linaje
 nterm_barajado	4	Botrytis cinerea	Puccinia graminis	12.5	184	distinto linaje
 nterm_barajado	4	Botrytis cinerea	Candida glabrata	16.666666666666668	186	distinto linaje
@@ -1297,24 +1297,24 @@ nterm_barajado	4	Cryptococcus neoformans	Ustilago maydis	17.365269461077844	167	
 nterm_barajado	4	Cryptococcus neoformans	Pleurotus ostreatus	16.40625	128	mismo linaje
 nterm_barajado	4	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	16.666666666666668	84	distinto linaje
 nterm_barajado	4	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	24.719101123595507	89	distinto linaje
-nterm_barajado	4	Cryptococcus neoformans	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	4	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Cryptococcus neoformans	Zymoseptoria tritici	26.486486486486488	185	distinto linaje
 nterm_barajado	4	Cryptococcus neoformans	Puccinia graminis	14.732142857142858	224	mismo linaje
 nterm_barajado	4	Cryptococcus neoformans	Candida glabrata	15.92039800995025	201	distinto linaje
 nterm_barajado	4	Ustilago maydis	Pleurotus ostreatus	24.81203007518797	133	mismo linaje
 nterm_barajado	4	Ustilago maydis	Rhizopus delemar (G6F50_005907)	12.76595744680851	47	distinto linaje
 nterm_barajado	4	Ustilago maydis	Rhizopus delemar (G6F50_012731)	19.81132075471698	106	distinto linaje
-nterm_barajado	4	Ustilago maydis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Ustilago maydis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Ustilago maydis	Zymoseptoria tritici	16.470588235294116	170	distinto linaje
 nterm_barajado	4	Ustilago maydis	Puccinia graminis	14.673913043478262	184	mismo linaje
 nterm_barajado	4	Ustilago maydis	Candida glabrata	14.864864864864865	148	distinto linaje
 nterm_barajado	4	Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	18.6046511627907	43	distinto linaje
 nterm_barajado	4	Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	15.942028985507246	69	distinto linaje
-nterm_barajado	4	Pleurotus ostreatus	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	4	Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	4	Pleurotus ostreatus	Zymoseptoria tritici	18.333333333333332	120	distinto linaje
 nterm_barajado	4	Pleurotus ostreatus	Puccinia graminis	18.978102189781023	137	mismo linaje
 nterm_barajado	4	Pleurotus ostreatus	Candida glabrata	15.0	120	distinto linaje
-nterm_barajado	4	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)	33.333333333333336	15	mismo linaje
+nterm_barajado	4	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)		15	mismo linaje
 nterm_barajado	4	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis		0	distinto linaje
 nterm_barajado	4	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	16.176470588235293	68	distinto linaje
 nterm_barajado	4	Rhizopus delemar (G6F50_005907)	Puccinia graminis	21.875	96	distinto linaje
@@ -1323,9 +1323,9 @@ nterm_barajado	4	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	4	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	20.833333333333332	120	distinto linaje
 nterm_barajado	4	Rhizopus delemar (G6F50_012731)	Puccinia graminis	21.0	100	distinto linaje
 nterm_barajado	4	Rhizopus delemar (G6F50_012731)	Candida glabrata	22.448979591836736	98	distinto linaje
-nterm_barajado	4	Batrachochytrium dendrobatidis	Zymoseptoria tritici	0.0	3	distinto linaje
-nterm_barajado	4	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	3	distinto linaje
-nterm_barajado	4	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	4	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	4	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	4	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	4	Zymoseptoria tritici	Puccinia graminis	14.438502673796792	187	distinto linaje
 nterm_barajado	4	Zymoseptoria tritici	Candida glabrata	16.48936170212766	188	distinto linaje
 nterm_barajado	4	Puccinia graminis	Candida glabrata	12.796208530805687	211	distinto linaje
@@ -1410,7 +1410,7 @@ nterm_barajado	5	Komagataella phaffii	Ustilago maydis	16.923076923076923	130	dis
 nterm_barajado	5	Komagataella phaffii	Pleurotus ostreatus	14.074074074074074	135	distinto linaje
 nterm_barajado	5	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	22.727272727272727	88	distinto linaje
 nterm_barajado	5	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	18.309859154929576	71	distinto linaje
-nterm_barajado	5	Komagataella phaffii	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	5	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Komagataella phaffii	Zymoseptoria tritici	18.085106382978722	188	distinto linaje
 nterm_barajado	5	Komagataella phaffii	Puccinia graminis	14.883720930232558	215	distinto linaje
 nterm_barajado	5	Komagataella phaffii	Candida glabrata	13.944223107569721	251	mismo linaje
@@ -1424,7 +1424,7 @@ nterm_barajado	5	Schizosaccharomyces pombe	Ustilago maydis	13.571428571428571	14
 nterm_barajado	5	Schizosaccharomyces pombe	Pleurotus ostreatus	18.51851851851852	108	distinto linaje
 nterm_barajado	5	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	17.073170731707318	82	distinto linaje
 nterm_barajado	5	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	29.761904761904763	84	distinto linaje
-nterm_barajado	5	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	5	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Schizosaccharomyces pombe	Zymoseptoria tritici	17.22222222222222	180	distinto linaje
 nterm_barajado	5	Schizosaccharomyces pombe	Puccinia graminis	19.11111111111111	225	distinto linaje
 nterm_barajado	5	Schizosaccharomyces pombe	Candida glabrata	21.27659574468085	235	distinto linaje
@@ -1449,7 +1449,7 @@ nterm_barajado	5	Neurospora crassa	Ustilago maydis	14.655172413793103	116	distin
 nterm_barajado	5	Neurospora crassa	Pleurotus ostreatus	18.055555555555557	72	distinto linaje
 nterm_barajado	5	Neurospora crassa	Rhizopus delemar (G6F50_005907)	16.666666666666668	66	distinto linaje
 nterm_barajado	5	Neurospora crassa	Rhizopus delemar (G6F50_012731)	13.953488372093023	86	distinto linaje
-nterm_barajado	5	Neurospora crassa	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	5	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Neurospora crassa	Zymoseptoria tritici	16.875	160	mismo linaje
 nterm_barajado	5	Neurospora crassa	Puccinia graminis	12.574850299401197	167	distinto linaje
 nterm_barajado	5	Neurospora crassa	Candida glabrata	9.289617486338798	183	distinto linaje
@@ -1460,7 +1460,7 @@ nterm_barajado	5	Magnaporthe oryzae	Ustilago maydis	13.013698630136986	146	disti
 nterm_barajado	5	Magnaporthe oryzae	Pleurotus ostreatus	14.851485148514852	101	distinto linaje
 nterm_barajado	5	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	22.89156626506024	83	distinto linaje
 nterm_barajado	5	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	23.68421052631579	76	distinto linaje
-nterm_barajado	5	Magnaporthe oryzae	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	5	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Magnaporthe oryzae	Zymoseptoria tritici	25.380710659898476	197	mismo linaje
 nterm_barajado	5	Magnaporthe oryzae	Puccinia graminis	14.973262032085561	187	distinto linaje
 nterm_barajado	5	Magnaporthe oryzae	Candida glabrata	14.479638009049774	221	distinto linaje
@@ -1470,7 +1470,7 @@ nterm_barajado	5	Fusarium graminearum	Ustilago maydis	16.379310344827587	116	dis
 nterm_barajado	5	Fusarium graminearum	Pleurotus ostreatus	18.0	100	distinto linaje
 nterm_barajado	5	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	11.764705882352942	68	distinto linaje
 nterm_barajado	5	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	15.384615384615385	65	distinto linaje
-nterm_barajado	5	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	5	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Fusarium graminearum	Zymoseptoria tritici	15.76086956521739	184	mismo linaje
 nterm_barajado	5	Fusarium graminearum	Puccinia graminis	12.258064516129032	155	distinto linaje
 nterm_barajado	5	Fusarium graminearum	Candida glabrata	16.417910447761194	201	distinto linaje
@@ -1487,7 +1487,7 @@ nterm_barajado	5	Cryptococcus neoformans	Ustilago maydis	16.9811320754717	106	mi
 nterm_barajado	5	Cryptococcus neoformans	Pleurotus ostreatus	18.11023622047244	127	mismo linaje
 nterm_barajado	5	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	22.972972972972972	74	distinto linaje
 nterm_barajado	5	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	25.974025974025974	77	distinto linaje
-nterm_barajado	5	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	5	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Cryptococcus neoformans	Zymoseptoria tritici	19.708029197080293	137	distinto linaje
 nterm_barajado	5	Cryptococcus neoformans	Puccinia graminis	20.441988950276244	181	mismo linaje
 nterm_barajado	5	Cryptococcus neoformans	Candida glabrata	13.551401869158878	214	distinto linaje
@@ -1505,7 +1505,7 @@ nterm_barajado	5	Pleurotus ostreatus	Zymoseptoria tritici	13.72549019607843	102	
 nterm_barajado	5	Pleurotus ostreatus	Puccinia graminis	17.699115044247787	113	mismo linaje
 nterm_barajado	5	Pleurotus ostreatus	Candida glabrata	16.78832116788321	137	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)	26.19047619047619	42	mismo linaje
-nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	20.58823529411765	68	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Puccinia graminis	14.102564102564102	78	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_005907)	Candida glabrata	15.584415584415584	77	distinto linaje
@@ -1513,9 +1513,9 @@ nterm_barajado	5	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	5	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	23.4375	64	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_012731)	Puccinia graminis	22.22222222222222	90	distinto linaje
 nterm_barajado	5	Rhizopus delemar (G6F50_012731)	Candida glabrata	19.17808219178082	73	distinto linaje
-nterm_barajado	5	Batrachochytrium dendrobatidis	Zymoseptoria tritici	66.66666666666667	3	distinto linaje
+nterm_barajado	5	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
 nterm_barajado	5	Batrachochytrium dendrobatidis	Puccinia graminis		0	distinto linaje
-nterm_barajado	5	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	5	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	5	Zymoseptoria tritici	Puccinia graminis	19.745222929936304	157	distinto linaje
 nterm_barajado	5	Zymoseptoria tritici	Candida glabrata	23.45679012345679	243	distinto linaje
 nterm_barajado	5	Puccinia graminis	Candida glabrata	12.380952380952381	210	distinto linaje
@@ -1551,7 +1551,7 @@ nterm_barajado	6	Candida albicans	Cryptococcus neoformans	14.383561643835616	146
 nterm_barajado	6	Candida albicans	Ustilago maydis	25.555555555555557	90	distinto linaje
 nterm_barajado	6	Candida albicans	Pleurotus ostreatus	24.50980392156863	102	distinto linaje
 nterm_barajado	6	Candida albicans	Rhizopus delemar (G6F50_005907)	14.035087719298245	57	distinto linaje
-nterm_barajado	6	Candida albicans	Rhizopus delemar (G6F50_012731)	29.62962962962963	27	distinto linaje
+nterm_barajado	6	Candida albicans	Rhizopus delemar (G6F50_012731)		27	distinto linaje
 nterm_barajado	6	Candida albicans	Batrachochytrium dendrobatidis		0	distinto linaje
 nterm_barajado	6	Candida albicans	Zymoseptoria tritici	16.129032258064516	155	distinto linaje
 nterm_barajado	6	Candida albicans	Puccinia graminis	19.463087248322147	149	distinto linaje
@@ -1569,7 +1569,7 @@ nterm_barajado	6	Kluyveromyces lactis	Ustilago maydis	16.580310880829014	193	dis
 nterm_barajado	6	Kluyveromyces lactis	Pleurotus ostreatus	16.91176470588235	136	distinto linaje
 nterm_barajado	6	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	22.82608695652174	92	distinto linaje
 nterm_barajado	6	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	15.662650602409638	83	distinto linaje
-nterm_barajado	6	Kluyveromyces lactis	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	6	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Kluyveromyces lactis	Zymoseptoria tritici	16.908212560386474	207	distinto linaje
 nterm_barajado	6	Kluyveromyces lactis	Puccinia graminis	17.94871794871795	234	distinto linaje
 nterm_barajado	6	Kluyveromyces lactis	Candida glabrata	21.794871794871796	234	mismo linaje
@@ -1585,7 +1585,7 @@ nterm_barajado	6	Yarrowia lipolytica	Ustilago maydis	18.04123711340206	194	disti
 nterm_barajado	6	Yarrowia lipolytica	Pleurotus ostreatus	19.548872180451127	133	distinto linaje
 nterm_barajado	6	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	22.22222222222222	81	distinto linaje
 nterm_barajado	6	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	34.5679012345679	81	distinto linaje
-nterm_barajado	6	Yarrowia lipolytica	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	6	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Yarrowia lipolytica	Zymoseptoria tritici	15.425531914893616	188	distinto linaje
 nterm_barajado	6	Yarrowia lipolytica	Puccinia graminis	17.51152073732719	217	distinto linaje
 nterm_barajado	6	Yarrowia lipolytica	Candida glabrata	20.425531914893618	235	mismo linaje
@@ -1600,7 +1600,7 @@ nterm_barajado	6	Komagataella phaffii	Ustilago maydis	17.293233082706767	133	dis
 nterm_barajado	6	Komagataella phaffii	Pleurotus ostreatus	19.607843137254903	153	distinto linaje
 nterm_barajado	6	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	11.39240506329114	79	distinto linaje
 nterm_barajado	6	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	15.384615384615385	39	distinto linaje
-nterm_barajado	6	Komagataella phaffii	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Komagataella phaffii	Zymoseptoria tritici	17.391304347826086	184	distinto linaje
 nterm_barajado	6	Komagataella phaffii	Puccinia graminis	17.67241379310345	232	distinto linaje
 nterm_barajado	6	Komagataella phaffii	Candida glabrata	14.743589743589743	156	mismo linaje
@@ -1614,7 +1614,7 @@ nterm_barajado	6	Schizosaccharomyces pombe	Ustilago maydis	18.181818181818183	12
 nterm_barajado	6	Schizosaccharomyces pombe	Pleurotus ostreatus	20.0	145	distinto linaje
 nterm_barajado	6	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	27.142857142857142	70	distinto linaje
 nterm_barajado	6	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	14.473684210526315	76	distinto linaje
-nterm_barajado	6	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Schizosaccharomyces pombe	Zymoseptoria tritici	21.11111111111111	180	distinto linaje
 nterm_barajado	6	Schizosaccharomyces pombe	Puccinia graminis	21.904761904761905	210	distinto linaje
 nterm_barajado	6	Schizosaccharomyces pombe	Candida glabrata	18.75	176	distinto linaje
@@ -1627,7 +1627,7 @@ nterm_barajado	6	Aspergillus nidulans	Ustilago maydis	18.115942028985508	138	dis
 nterm_barajado	6	Aspergillus nidulans	Pleurotus ostreatus	21.58273381294964	139	distinto linaje
 nterm_barajado	6	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	21.21212121212121	66	distinto linaje
 nterm_barajado	6	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	20.512820512820515	39	distinto linaje
-nterm_barajado	6	Aspergillus nidulans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Aspergillus nidulans	Zymoseptoria tritici	21.428571428571427	168	mismo linaje
 nterm_barajado	6	Aspergillus nidulans	Puccinia graminis	20.81218274111675	197	distinto linaje
 nterm_barajado	6	Aspergillus nidulans	Candida glabrata	14.56953642384106	151	distinto linaje
@@ -1639,7 +1639,7 @@ nterm_barajado	6	Neurospora crassa	Ustilago maydis	28.571428571428573	196	distin
 nterm_barajado	6	Neurospora crassa	Pleurotus ostreatus	15.686274509803921	102	distinto linaje
 nterm_barajado	6	Neurospora crassa	Rhizopus delemar (G6F50_005907)	17.073170731707318	82	distinto linaje
 nterm_barajado	6	Neurospora crassa	Rhizopus delemar (G6F50_012731)	24.0	75	distinto linaje
-nterm_barajado	6	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Neurospora crassa	Zymoseptoria tritici	18.181818181818183	132	mismo linaje
 nterm_barajado	6	Neurospora crassa	Puccinia graminis	16.438356164383563	146	distinto linaje
 nterm_barajado	6	Neurospora crassa	Candida glabrata	16.184971098265898	173	distinto linaje
@@ -1659,8 +1659,8 @@ nterm_barajado	6	Fusarium graminearum	Cryptococcus neoformans	14.659685863874346
 nterm_barajado	6	Fusarium graminearum	Ustilago maydis	20.80536912751678	149	distinto linaje
 nterm_barajado	6	Fusarium graminearum	Pleurotus ostreatus	23.134328358208954	134	distinto linaje
 nterm_barajado	6	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	20.27027027027027	74	distinto linaje
-nterm_barajado	6	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	28.571428571428573	28	distinto linaje
-nterm_barajado	6	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Fusarium graminearum	Rhizopus delemar (G6F50_012731)		28	distinto linaje
+nterm_barajado	6	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Fusarium graminearum	Zymoseptoria tritici	22.52747252747253	182	mismo linaje
 nterm_barajado	6	Fusarium graminearum	Puccinia graminis	21.164021164021165	189	distinto linaje
 nterm_barajado	6	Fusarium graminearum	Candida glabrata	17.197452229299362	157	distinto linaje
@@ -1669,7 +1669,7 @@ nterm_barajado	6	Botrytis cinerea	Ustilago maydis	32.05128205128205	156	distinto
 nterm_barajado	6	Botrytis cinerea	Pleurotus ostreatus	19.54022988505747	87	distinto linaje
 nterm_barajado	6	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	23.28767123287671	73	distinto linaje
 nterm_barajado	6	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	19.444444444444443	108	distinto linaje
-nterm_barajado	6	Botrytis cinerea	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	6	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Botrytis cinerea	Zymoseptoria tritici	20.535714285714285	112	mismo linaje
 nterm_barajado	6	Botrytis cinerea	Puccinia graminis	18.96551724137931	116	distinto linaje
 nterm_barajado	6	Botrytis cinerea	Candida glabrata	17.647058823529413	136	distinto linaje
@@ -1677,14 +1677,14 @@ nterm_barajado	6	Cryptococcus neoformans	Ustilago maydis	18.045112781954888	133	
 nterm_barajado	6	Cryptococcus neoformans	Pleurotus ostreatus	18.65671641791045	134	mismo linaje
 nterm_barajado	6	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	19.736842105263158	76	distinto linaje
 nterm_barajado	6	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	16.666666666666668	66	distinto linaje
-nterm_barajado	6	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Cryptococcus neoformans	Zymoseptoria tritici	16.875	160	distinto linaje
 nterm_barajado	6	Cryptococcus neoformans	Puccinia graminis	17.258883248730964	197	mismo linaje
 nterm_barajado	6	Cryptococcus neoformans	Candida glabrata	16.568047337278106	169	distinto linaje
 nterm_barajado	6	Ustilago maydis	Pleurotus ostreatus	22.352941176470587	85	mismo linaje
 nterm_barajado	6	Ustilago maydis	Rhizopus delemar (G6F50_005907)	23.4375	64	distinto linaje
 nterm_barajado	6	Ustilago maydis	Rhizopus delemar (G6F50_012731)	17.5	40	distinto linaje
-nterm_barajado	6	Ustilago maydis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	6	Ustilago maydis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	6	Ustilago maydis	Zymoseptoria tritici	24.324324324324323	111	distinto linaje
 nterm_barajado	6	Ustilago maydis	Puccinia graminis	20.8	125	mismo linaje
 nterm_barajado	6	Ustilago maydis	Candida glabrata	20.76923076923077	130	distinto linaje
@@ -1700,7 +1700,7 @@ nterm_barajado	6	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	30.3571428
 nterm_barajado	6	Rhizopus delemar (G6F50_005907)	Puccinia graminis	22.093023255813954	86	distinto linaje
 nterm_barajado	6	Rhizopus delemar (G6F50_005907)	Candida glabrata	30.952380952380953	84	distinto linaje
 nterm_barajado	6	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis		0	distinto linaje
-nterm_barajado	6	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	27.272727272727273	22	distinto linaje
+nterm_barajado	6	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici		22	distinto linaje
 nterm_barajado	6	Rhizopus delemar (G6F50_012731)	Puccinia graminis	23.91304347826087	46	distinto linaje
 nterm_barajado	6	Rhizopus delemar (G6F50_012731)	Candida glabrata	13.414634146341463	82	distinto linaje
 nterm_barajado	6	Batrachochytrium dendrobatidis	Zymoseptoria tritici		0	distinto linaje
@@ -1724,7 +1724,7 @@ nterm_barajado	7	Saccharomyces cerevisiae	Ustilago maydis	13.068181818181818	176
 nterm_barajado	7	Saccharomyces cerevisiae	Pleurotus ostreatus	14.893617021276595	141	distinto linaje
 nterm_barajado	7	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	15.625	64	distinto linaje
 nterm_barajado	7	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	16.49484536082474	97	distinto linaje
-nterm_barajado	7	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Saccharomyces cerevisiae	Zymoseptoria tritici	18.0	150	distinto linaje
 nterm_barajado	7	Saccharomyces cerevisiae	Puccinia graminis	14.492753623188406	207	distinto linaje
 nterm_barajado	7	Saccharomyces cerevisiae	Candida glabrata	13.438735177865613	253	mismo linaje
@@ -1742,7 +1742,7 @@ nterm_barajado	7	Candida albicans	Ustilago maydis	19.23076923076923	156	distinto
 nterm_barajado	7	Candida albicans	Pleurotus ostreatus	20.0	125	distinto linaje
 nterm_barajado	7	Candida albicans	Rhizopus delemar (G6F50_005907)	25.0	56	distinto linaje
 nterm_barajado	7	Candida albicans	Rhizopus delemar (G6F50_012731)	20.952380952380953	105	distinto linaje
-nterm_barajado	7	Candida albicans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Candida albicans	Zymoseptoria tritici	17.355371900826448	121	distinto linaje
 nterm_barajado	7	Candida albicans	Puccinia graminis	10.738255033557047	149	distinto linaje
 nterm_barajado	7	Candida albicans	Candida glabrata	13.836477987421384	159	mismo linaje
@@ -1759,7 +1759,7 @@ nterm_barajado	7	Kluyveromyces lactis	Ustilago maydis	17.24137931034483	174	dist
 nterm_barajado	7	Kluyveromyces lactis	Pleurotus ostreatus	14.723926380368098	163	distinto linaje
 nterm_barajado	7	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	18.367346938775512	98	distinto linaje
 nterm_barajado	7	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	16.129032258064516	124	distinto linaje
-nterm_barajado	7	Kluyveromyces lactis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Kluyveromyces lactis	Zymoseptoria tritici	12.322274881516588	211	distinto linaje
 nterm_barajado	7	Kluyveromyces lactis	Puccinia graminis	11.057692307692308	208	distinto linaje
 nterm_barajado	7	Kluyveromyces lactis	Candida glabrata	15.789473684210526	285	mismo linaje
@@ -1775,7 +1775,7 @@ nterm_barajado	7	Yarrowia lipolytica	Ustilago maydis	15.508021390374331	187	dist
 nterm_barajado	7	Yarrowia lipolytica	Pleurotus ostreatus	14.383561643835616	146	distinto linaje
 nterm_barajado	7	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	16.483516483516482	91	distinto linaje
 nterm_barajado	7	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	19.81132075471698	106	distinto linaje
-nterm_barajado	7	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Yarrowia lipolytica	Zymoseptoria tritici	14.204545454545455	176	distinto linaje
 nterm_barajado	7	Yarrowia lipolytica	Puccinia graminis	16.666666666666668	246	distinto linaje
 nterm_barajado	7	Yarrowia lipolytica	Candida glabrata	16.083916083916083	286	mismo linaje
@@ -1790,7 +1790,7 @@ nterm_barajado	7	Komagataella phaffii	Ustilago maydis	14.838709677419354	155	dis
 nterm_barajado	7	Komagataella phaffii	Pleurotus ostreatus	15.463917525773196	97	distinto linaje
 nterm_barajado	7	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	15.384615384615385	65	distinto linaje
 nterm_barajado	7	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	22.0	100	distinto linaje
-nterm_barajado	7	Komagataella phaffii	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Komagataella phaffii	Zymoseptoria tritici	25.806451612903224	93	distinto linaje
 nterm_barajado	7	Komagataella phaffii	Puccinia graminis	13.452914798206278	223	distinto linaje
 nterm_barajado	7	Komagataella phaffii	Candida glabrata	16.19047619047619	210	mismo linaje
@@ -1817,7 +1817,7 @@ nterm_barajado	7	Aspergillus nidulans	Ustilago maydis	18.51851851851852	135	dist
 nterm_barajado	7	Aspergillus nidulans	Pleurotus ostreatus	14.765100671140939	149	distinto linaje
 nterm_barajado	7	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	17.28395061728395	81	distinto linaje
 nterm_barajado	7	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	13.636363636363637	110	distinto linaje
-nterm_barajado	7	Aspergillus nidulans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Aspergillus nidulans	Zymoseptoria tritici	17.159763313609467	169	mismo linaje
 nterm_barajado	7	Aspergillus nidulans	Puccinia graminis	9.929078014184396	141	distinto linaje
 nterm_barajado	7	Aspergillus nidulans	Candida glabrata	20.737327188940093	217	distinto linaje
@@ -1829,7 +1829,7 @@ nterm_barajado	7	Neurospora crassa	Ustilago maydis	18.238993710691823	159	distin
 nterm_barajado	7	Neurospora crassa	Pleurotus ostreatus	19.310344827586206	145	distinto linaje
 nterm_barajado	7	Neurospora crassa	Rhizopus delemar (G6F50_005907)	25.974025974025974	77	distinto linaje
 nterm_barajado	7	Neurospora crassa	Rhizopus delemar (G6F50_012731)	16.363636363636363	110	distinto linaje
-nterm_barajado	7	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Neurospora crassa	Zymoseptoria tritici	18.674698795180724	166	mismo linaje
 nterm_barajado	7	Neurospora crassa	Puccinia graminis	11.688311688311689	154	distinto linaje
 nterm_barajado	7	Neurospora crassa	Candida glabrata	20.093457943925234	214	distinto linaje
@@ -1840,7 +1840,7 @@ nterm_barajado	7	Magnaporthe oryzae	Ustilago maydis	18.42105263157895	152	distin
 nterm_barajado	7	Magnaporthe oryzae	Pleurotus ostreatus	15.909090909090908	132	distinto linaje
 nterm_barajado	7	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	25.675675675675677	74	distinto linaje
 nterm_barajado	7	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	15.151515151515152	99	distinto linaje
-nterm_barajado	7	Magnaporthe oryzae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Magnaporthe oryzae	Zymoseptoria tritici	20.858895705521473	163	mismo linaje
 nterm_barajado	7	Magnaporthe oryzae	Puccinia graminis	16.129032258064516	186	distinto linaje
 nterm_barajado	7	Magnaporthe oryzae	Candida glabrata	15.74468085106383	235	distinto linaje
@@ -1850,7 +1850,7 @@ nterm_barajado	7	Fusarium graminearum	Ustilago maydis	16.9811320754717	159	disti
 nterm_barajado	7	Fusarium graminearum	Pleurotus ostreatus	21.656050955414013	157	distinto linaje
 nterm_barajado	7	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	20.54794520547945	73	distinto linaje
 nterm_barajado	7	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	15.789473684210526	114	distinto linaje
-nterm_barajado	7	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Fusarium graminearum	Zymoseptoria tritici	13.77245508982036	167	mismo linaje
 nterm_barajado	7	Fusarium graminearum	Puccinia graminis	14.583333333333334	144	distinto linaje
 nterm_barajado	7	Fusarium graminearum	Candida glabrata	13.461538461538462	208	distinto linaje
@@ -1859,7 +1859,7 @@ nterm_barajado	7	Botrytis cinerea	Ustilago maydis	17.757009345794394	107	distint
 nterm_barajado	7	Botrytis cinerea	Pleurotus ostreatus	21.705426356589147	129	distinto linaje
 nterm_barajado	7	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	20.0	70	distinto linaje
 nterm_barajado	7	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	23.076923076923077	91	distinto linaje
-nterm_barajado	7	Botrytis cinerea	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Botrytis cinerea	Zymoseptoria tritici	22.54335260115607	173	mismo linaje
 nterm_barajado	7	Botrytis cinerea	Puccinia graminis	14.150943396226415	106	distinto linaje
 nterm_barajado	7	Botrytis cinerea	Candida glabrata	17.261904761904763	168	distinto linaje
@@ -1867,20 +1867,20 @@ nterm_barajado	7	Cryptococcus neoformans	Ustilago maydis	16.666666666666668	168	
 nterm_barajado	7	Cryptococcus neoformans	Pleurotus ostreatus	14.141414141414142	99	mismo linaje
 nterm_barajado	7	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	15.384615384615385	65	distinto linaje
 nterm_barajado	7	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	23.46938775510204	98	distinto linaje
-nterm_barajado	7	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Cryptococcus neoformans	Zymoseptoria tritici	16.50485436893204	103	distinto linaje
 nterm_barajado	7	Cryptococcus neoformans	Puccinia graminis	23.93822393822394	259	mismo linaje
 nterm_barajado	7	Cryptococcus neoformans	Candida glabrata	14.222222222222221	225	distinto linaje
 nterm_barajado	7	Ustilago maydis	Pleurotus ostreatus	14.782608695652174	115	mismo linaje
 nterm_barajado	7	Ustilago maydis	Rhizopus delemar (G6F50_005907)	18.181818181818183	66	distinto linaje
 nterm_barajado	7	Ustilago maydis	Rhizopus delemar (G6F50_012731)	17.0	100	distinto linaje
-nterm_barajado	7	Ustilago maydis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	7	Ustilago maydis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Ustilago maydis	Zymoseptoria tritici	19.642857142857142	112	distinto linaje
 nterm_barajado	7	Ustilago maydis	Puccinia graminis	7.547169811320755	159	mismo linaje
 nterm_barajado	7	Ustilago maydis	Candida glabrata	16.384180790960453	177	distinto linaje
 nterm_barajado	7	Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	27.868852459016395	61	distinto linaje
 nterm_barajado	7	Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	18.88888888888889	90	distinto linaje
-nterm_barajado	7	Pleurotus ostreatus	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	7	Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	7	Pleurotus ostreatus	Zymoseptoria tritici	15.827338129496402	139	distinto linaje
 nterm_barajado	7	Pleurotus ostreatus	Puccinia graminis	13.0	100	mismo linaje
 nterm_barajado	7	Pleurotus ostreatus	Candida glabrata	20.833333333333332	144	distinto linaje
@@ -1893,9 +1893,9 @@ nterm_barajado	7	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	7	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	23.45679012345679	81	distinto linaje
 nterm_barajado	7	Rhizopus delemar (G6F50_012731)	Puccinia graminis	13.541666666666666	96	distinto linaje
 nterm_barajado	7	Rhizopus delemar (G6F50_012731)	Candida glabrata	14.166666666666666	120	distinto linaje
-nterm_barajado	7	Batrachochytrium dendrobatidis	Zymoseptoria tritici	0.0	3	distinto linaje
-nterm_barajado	7	Batrachochytrium dendrobatidis	Puccinia graminis	66.66666666666667	3	distinto linaje
-nterm_barajado	7	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	7	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	7	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	7	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	7	Zymoseptoria tritici	Puccinia graminis	15.053763440860216	93	distinto linaje
 nterm_barajado	7	Zymoseptoria tritici	Candida glabrata	15.168539325842696	178	distinto linaje
 nterm_barajado	7	Puccinia graminis	Candida glabrata	11.11111111111111	216	distinto linaje
@@ -1914,7 +1914,7 @@ nterm_barajado	8	Saccharomyces cerevisiae	Ustilago maydis	20.218579234972676	183
 nterm_barajado	8	Saccharomyces cerevisiae	Pleurotus ostreatus	13.513513513513514	148	distinto linaje
 nterm_barajado	8	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	15.909090909090908	88	distinto linaje
 nterm_barajado	8	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	20.491803278688526	122	distinto linaje
-nterm_barajado	8	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Saccharomyces cerevisiae	Zymoseptoria tritici	10.43956043956044	182	distinto linaje
 nterm_barajado	8	Saccharomyces cerevisiae	Puccinia graminis	16.587677725118482	211	distinto linaje
 nterm_barajado	8	Saccharomyces cerevisiae	Candida glabrata	13.235294117647058	272	mismo linaje
@@ -1932,7 +1932,7 @@ nterm_barajado	8	Candida albicans	Ustilago maydis	25.53191489361702	94	distinto 
 nterm_barajado	8	Candida albicans	Pleurotus ostreatus	25.0	76	distinto linaje
 nterm_barajado	8	Candida albicans	Rhizopus delemar (G6F50_005907)	24.074074074074073	54	distinto linaje
 nterm_barajado	8	Candida albicans	Rhizopus delemar (G6F50_012731)	19.444444444444443	72	distinto linaje
-nterm_barajado	8	Candida albicans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Candida albicans	Zymoseptoria tritici	13.392857142857142	112	distinto linaje
 nterm_barajado	8	Candida albicans	Puccinia graminis	20.245398773006134	163	distinto linaje
 nterm_barajado	8	Candida albicans	Candida glabrata	22.727272727272727	154	mismo linaje
@@ -1949,7 +1949,7 @@ nterm_barajado	8	Kluyveromyces lactis	Ustilago maydis	14.4	125	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Pleurotus ostreatus	11.607142857142858	112	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	15.584415584415584	77	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	12.087912087912088	91	distinto linaje
-nterm_barajado	8	Kluyveromyces lactis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Zymoseptoria tritici	18.62348178137652	247	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Puccinia graminis	11.737089201877934	213	distinto linaje
 nterm_barajado	8	Kluyveromyces lactis	Candida glabrata	13.733905579399142	233	mismo linaje
@@ -1965,7 +1965,7 @@ nterm_barajado	8	Yarrowia lipolytica	Ustilago maydis	16.666666666666668	198	dist
 nterm_barajado	8	Yarrowia lipolytica	Pleurotus ostreatus	17.088607594936708	158	distinto linaje
 nterm_barajado	8	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	13.978494623655914	93	distinto linaje
 nterm_barajado	8	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	13.223140495867769	121	distinto linaje
-nterm_barajado	8	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Yarrowia lipolytica	Zymoseptoria tritici	15.88785046728972	214	distinto linaje
 nterm_barajado	8	Yarrowia lipolytica	Puccinia graminis	20.168067226890756	238	distinto linaje
 nterm_barajado	8	Yarrowia lipolytica	Candida glabrata	19.345238095238095	336	mismo linaje
@@ -1980,7 +1980,7 @@ nterm_barajado	8	Komagataella phaffii	Ustilago maydis	13.235294117647058	136	dis
 nterm_barajado	8	Komagataella phaffii	Pleurotus ostreatus	19.607843137254903	102	distinto linaje
 nterm_barajado	8	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	18.571428571428573	70	distinto linaje
 nterm_barajado	8	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	15.068493150684931	73	distinto linaje
-nterm_barajado	8	Komagataella phaffii	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Komagataella phaffii	Zymoseptoria tritici	17.621145374449338	227	distinto linaje
 nterm_barajado	8	Komagataella phaffii	Puccinia graminis	12.10762331838565	223	distinto linaje
 nterm_barajado	8	Komagataella phaffii	Candida glabrata	14.222222222222221	225	mismo linaje
@@ -1994,7 +1994,7 @@ nterm_barajado	8	Schizosaccharomyces pombe	Ustilago maydis	18.47826086956522	184
 nterm_barajado	8	Schizosaccharomyces pombe	Pleurotus ostreatus	18.840579710144926	138	distinto linaje
 nterm_barajado	8	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_005907)	22.54901960784314	102	distinto linaje
 nterm_barajado	8	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_012731)	18.58407079646018	113	distinto linaje
-nterm_barajado	8	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Schizosaccharomyces pombe	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Schizosaccharomyces pombe	Zymoseptoria tritici	10.27027027027027	185	distinto linaje
 nterm_barajado	8	Schizosaccharomyces pombe	Puccinia graminis	16.585365853658537	205	distinto linaje
 nterm_barajado	8	Schizosaccharomyces pombe	Candida glabrata	14.937759336099585	241	distinto linaje
@@ -2019,7 +2019,7 @@ nterm_barajado	8	Neurospora crassa	Ustilago maydis	21.59090909090909	176	distint
 nterm_barajado	8	Neurospora crassa	Pleurotus ostreatus	25.36231884057971	138	distinto linaje
 nterm_barajado	8	Neurospora crassa	Rhizopus delemar (G6F50_005907)	25.757575757575758	66	distinto linaje
 nterm_barajado	8	Neurospora crassa	Rhizopus delemar (G6F50_012731)	21.21212121212121	99	distinto linaje
-nterm_barajado	8	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Neurospora crassa	Zymoseptoria tritici	15.555555555555555	135	mismo linaje
 nterm_barajado	8	Neurospora crassa	Puccinia graminis	14.285714285714286	182	distinto linaje
 nterm_barajado	8	Neurospora crassa	Candida glabrata	15.283842794759826	229	distinto linaje
@@ -2040,7 +2040,7 @@ nterm_barajado	8	Fusarium graminearum	Ustilago maydis	16.556291390728475	151	dis
 nterm_barajado	8	Fusarium graminearum	Pleurotus ostreatus	20.37037037037037	108	distinto linaje
 nterm_barajado	8	Fusarium graminearum	Rhizopus delemar (G6F50_005907)	17.94871794871795	78	distinto linaje
 nterm_barajado	8	Fusarium graminearum	Rhizopus delemar (G6F50_012731)	20.987654320987655	81	distinto linaje
-nterm_barajado	8	Fusarium graminearum	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	8	Fusarium graminearum	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Fusarium graminearum	Zymoseptoria tritici	16.915422885572138	201	mismo linaje
 nterm_barajado	8	Fusarium graminearum	Puccinia graminis	15.957446808510639	188	distinto linaje
 nterm_barajado	8	Fusarium graminearum	Candida glabrata	20.0	225	distinto linaje
@@ -2049,7 +2049,7 @@ nterm_barajado	8	Botrytis cinerea	Ustilago maydis	18.51851851851852	135	distinto
 nterm_barajado	8	Botrytis cinerea	Pleurotus ostreatus	21.92982456140351	114	distinto linaje
 nterm_barajado	8	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	8.064516129032258	62	distinto linaje
 nterm_barajado	8	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	14.130434782608695	92	distinto linaje
-nterm_barajado	8	Botrytis cinerea	Batrachochytrium dendrobatidis	66.66666666666667	3	distinto linaje
+nterm_barajado	8	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Botrytis cinerea	Zymoseptoria tritici	29.6875	192	mismo linaje
 nterm_barajado	8	Botrytis cinerea	Puccinia graminis	13.450292397660819	171	distinto linaje
 nterm_barajado	8	Botrytis cinerea	Candida glabrata	12.796208530805687	211	distinto linaje
@@ -2057,7 +2057,7 @@ nterm_barajado	8	Cryptococcus neoformans	Ustilago maydis	17.2972972972973	185	mi
 nterm_barajado	8	Cryptococcus neoformans	Pleurotus ostreatus	20.491803278688526	122	mismo linaje
 nterm_barajado	8	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	12.345679012345679	81	distinto linaje
 nterm_barajado	8	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	16.161616161616163	99	distinto linaje
-nterm_barajado	8	Cryptococcus neoformans	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	8	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	8	Cryptococcus neoformans	Zymoseptoria tritici	16.470588235294116	170	distinto linaje
 nterm_barajado	8	Cryptococcus neoformans	Puccinia graminis	19.897959183673468	196	mismo linaje
 nterm_barajado	8	Cryptococcus neoformans	Candida glabrata	19.76284584980237	253	distinto linaje
@@ -2083,9 +2083,9 @@ nterm_barajado	8	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	8	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	12.67605633802817	71	distinto linaje
 nterm_barajado	8	Rhizopus delemar (G6F50_012731)	Puccinia graminis	17.441860465116278	86	distinto linaje
 nterm_barajado	8	Rhizopus delemar (G6F50_012731)	Candida glabrata	20.512820512820515	117	distinto linaje
-nterm_barajado	8	Batrachochytrium dendrobatidis	Zymoseptoria tritici	0.0	3	distinto linaje
-nterm_barajado	8	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	2	distinto linaje
-nterm_barajado	8	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	8	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	8	Batrachochytrium dendrobatidis	Puccinia graminis		2	distinto linaje
+nterm_barajado	8	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	8	Zymoseptoria tritici	Puccinia graminis	21.05263157894737	190	distinto linaje
 nterm_barajado	8	Zymoseptoria tritici	Candida glabrata	10.648148148148149	216	distinto linaje
 nterm_barajado	8	Puccinia graminis	Candida glabrata	16.19047619047619	210	distinto linaje
@@ -2104,7 +2104,7 @@ nterm_barajado	9	Saccharomyces cerevisiae	Ustilago maydis	15.131578947368421	152
 nterm_barajado	9	Saccharomyces cerevisiae	Pleurotus ostreatus	14.285714285714286	126	distinto linaje
 nterm_barajado	9	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_005907)	11.11111111111111	81	distinto linaje
 nterm_barajado	9	Saccharomyces cerevisiae	Rhizopus delemar (G6F50_012731)	21.25984251968504	127	distinto linaje
-nterm_barajado	9	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	9	Saccharomyces cerevisiae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Saccharomyces cerevisiae	Zymoseptoria tritici	17.431192660550458	218	distinto linaje
 nterm_barajado	9	Saccharomyces cerevisiae	Puccinia graminis	17.289719626168225	214	distinto linaje
 nterm_barajado	9	Saccharomyces cerevisiae	Candida glabrata	15.209125475285171	263	mismo linaje
@@ -2122,7 +2122,7 @@ nterm_barajado	9	Candida albicans	Ustilago maydis	18.51851851851852	108	distinto
 nterm_barajado	9	Candida albicans	Pleurotus ostreatus	12.195121951219512	82	distinto linaje
 nterm_barajado	9	Candida albicans	Rhizopus delemar (G6F50_005907)	17.54385964912281	57	distinto linaje
 nterm_barajado	9	Candida albicans	Rhizopus delemar (G6F50_012731)	15.714285714285714	70	distinto linaje
-nterm_barajado	9	Candida albicans	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	9	Candida albicans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Candida albicans	Zymoseptoria tritici	14.40677966101695	118	distinto linaje
 nterm_barajado	9	Candida albicans	Puccinia graminis	14.184397163120567	141	distinto linaje
 nterm_barajado	9	Candida albicans	Candida glabrata	17.449664429530202	149	mismo linaje
@@ -2139,7 +2139,7 @@ nterm_barajado	9	Kluyveromyces lactis	Ustilago maydis	19.51219512195122	164	dist
 nterm_barajado	9	Kluyveromyces lactis	Pleurotus ostreatus	11.594202898550725	138	distinto linaje
 nterm_barajado	9	Kluyveromyces lactis	Rhizopus delemar (G6F50_005907)	25.675675675675677	74	distinto linaje
 nterm_barajado	9	Kluyveromyces lactis	Rhizopus delemar (G6F50_012731)	22.641509433962263	106	distinto linaje
-nterm_barajado	9	Kluyveromyces lactis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Kluyveromyces lactis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Kluyveromyces lactis	Zymoseptoria tritici	18.34061135371179	229	distinto linaje
 nterm_barajado	9	Kluyveromyces lactis	Puccinia graminis	17.46031746031746	189	distinto linaje
 nterm_barajado	9	Kluyveromyces lactis	Candida glabrata	16.955017301038062	289	mismo linaje
@@ -2155,7 +2155,7 @@ nterm_barajado	9	Yarrowia lipolytica	Ustilago maydis	21.428571428571427	182	dist
 nterm_barajado	9	Yarrowia lipolytica	Pleurotus ostreatus	13.043478260869565	92	distinto linaje
 nterm_barajado	9	Yarrowia lipolytica	Rhizopus delemar (G6F50_005907)	25.35211267605634	71	distinto linaje
 nterm_barajado	9	Yarrowia lipolytica	Rhizopus delemar (G6F50_012731)	21.978021978021978	91	distinto linaje
-nterm_barajado	9	Yarrowia lipolytica	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Yarrowia lipolytica	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Yarrowia lipolytica	Zymoseptoria tritici	12.820512820512821	156	distinto linaje
 nterm_barajado	9	Yarrowia lipolytica	Puccinia graminis	19.736842105263158	228	distinto linaje
 nterm_barajado	9	Yarrowia lipolytica	Candida glabrata	15.695067264573991	223	mismo linaje
@@ -2170,7 +2170,7 @@ nterm_barajado	9	Komagataella phaffii	Ustilago maydis	13.605442176870747	147	dis
 nterm_barajado	9	Komagataella phaffii	Pleurotus ostreatus	14.912280701754385	114	distinto linaje
 nterm_barajado	9	Komagataella phaffii	Rhizopus delemar (G6F50_005907)	21.62162162162162	74	distinto linaje
 nterm_barajado	9	Komagataella phaffii	Rhizopus delemar (G6F50_012731)	17.97752808988764	89	distinto linaje
-nterm_barajado	9	Komagataella phaffii	Batrachochytrium dendrobatidis	33.333333333333336	3	distinto linaje
+nterm_barajado	9	Komagataella phaffii	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Komagataella phaffii	Zymoseptoria tritici	6.875	160	distinto linaje
 nterm_barajado	9	Komagataella phaffii	Puccinia graminis	16.019417475728154	206	distinto linaje
 nterm_barajado	9	Komagataella phaffii	Candida glabrata	16.517857142857142	224	mismo linaje
@@ -2197,7 +2197,7 @@ nterm_barajado	9	Aspergillus nidulans	Ustilago maydis	18.404907975460123	163	dis
 nterm_barajado	9	Aspergillus nidulans	Pleurotus ostreatus	11.956521739130435	92	distinto linaje
 nterm_barajado	9	Aspergillus nidulans	Rhizopus delemar (G6F50_005907)	21.91780821917808	73	distinto linaje
 nterm_barajado	9	Aspergillus nidulans	Rhizopus delemar (G6F50_012731)	21.428571428571427	84	distinto linaje
-nterm_barajado	9	Aspergillus nidulans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Aspergillus nidulans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Aspergillus nidulans	Zymoseptoria tritici	14.285714285714286	161	mismo linaje
 nterm_barajado	9	Aspergillus nidulans	Puccinia graminis	17.073170731707318	164	distinto linaje
 nterm_barajado	9	Aspergillus nidulans	Candida glabrata	17.391304347826086	207	distinto linaje
@@ -2209,7 +2209,7 @@ nterm_barajado	9	Neurospora crassa	Ustilago maydis	26.143790849673202	153	distin
 nterm_barajado	9	Neurospora crassa	Pleurotus ostreatus	13.934426229508198	122	distinto linaje
 nterm_barajado	9	Neurospora crassa	Rhizopus delemar (G6F50_005907)	22.972972972972972	74	distinto linaje
 nterm_barajado	9	Neurospora crassa	Rhizopus delemar (G6F50_012731)	23.232323232323232	99	distinto linaje
-nterm_barajado	9	Neurospora crassa	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Neurospora crassa	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Neurospora crassa	Zymoseptoria tritici	23.863636363636363	176	mismo linaje
 nterm_barajado	9	Neurospora crassa	Puccinia graminis	21.649484536082475	194	distinto linaje
 nterm_barajado	9	Neurospora crassa	Candida glabrata	15.929203539823009	226	distinto linaje
@@ -2220,7 +2220,7 @@ nterm_barajado	9	Magnaporthe oryzae	Ustilago maydis	18.96551724137931	116	distin
 nterm_barajado	9	Magnaporthe oryzae	Pleurotus ostreatus	15.384615384615385	104	distinto linaje
 nterm_barajado	9	Magnaporthe oryzae	Rhizopus delemar (G6F50_005907)	14.893617021276595	47	distinto linaje
 nterm_barajado	9	Magnaporthe oryzae	Rhizopus delemar (G6F50_012731)	15.662650602409638	83	distinto linaje
-nterm_barajado	9	Magnaporthe oryzae	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Magnaporthe oryzae	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Magnaporthe oryzae	Zymoseptoria tritici	12.5	144	mismo linaje
 nterm_barajado	9	Magnaporthe oryzae	Puccinia graminis	22.685185185185187	216	distinto linaje
 nterm_barajado	9	Magnaporthe oryzae	Candida glabrata	11.34020618556701	194	distinto linaje
@@ -2239,7 +2239,7 @@ nterm_barajado	9	Botrytis cinerea	Ustilago maydis	22.033898305084747	118	distint
 nterm_barajado	9	Botrytis cinerea	Pleurotus ostreatus	27.848101265822784	158	distinto linaje
 nterm_barajado	9	Botrytis cinerea	Rhizopus delemar (G6F50_005907)	15.254237288135593	59	distinto linaje
 nterm_barajado	9	Botrytis cinerea	Rhizopus delemar (G6F50_012731)	17.821782178217823	101	distinto linaje
-nterm_barajado	9	Botrytis cinerea	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Botrytis cinerea	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Botrytis cinerea	Zymoseptoria tritici	19.736842105263158	152	mismo linaje
 nterm_barajado	9	Botrytis cinerea	Puccinia graminis	21.428571428571427	182	distinto linaje
 nterm_barajado	9	Botrytis cinerea	Candida glabrata	15.168539325842696	178	distinto linaje
@@ -2247,25 +2247,25 @@ nterm_barajado	9	Cryptococcus neoformans	Ustilago maydis	25.210084033613445	119	
 nterm_barajado	9	Cryptococcus neoformans	Pleurotus ostreatus	17.02127659574468	94	mismo linaje
 nterm_barajado	9	Cryptococcus neoformans	Rhizopus delemar (G6F50_005907)	21.666666666666668	60	distinto linaje
 nterm_barajado	9	Cryptococcus neoformans	Rhizopus delemar (G6F50_012731)	22.33009708737864	103	distinto linaje
-nterm_barajado	9	Cryptococcus neoformans	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Cryptococcus neoformans	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Cryptococcus neoformans	Zymoseptoria tritici	23.59550561797753	178	distinto linaje
 nterm_barajado	9	Cryptococcus neoformans	Puccinia graminis	24.651162790697676	215	mismo linaje
 nterm_barajado	9	Cryptococcus neoformans	Candida glabrata	14.537444933920705	227	distinto linaje
 nterm_barajado	9	Ustilago maydis	Pleurotus ostreatus	12.941176470588236	85	mismo linaje
 nterm_barajado	9	Ustilago maydis	Rhizopus delemar (G6F50_005907)	24.56140350877193	57	distinto linaje
 nterm_barajado	9	Ustilago maydis	Rhizopus delemar (G6F50_012731)	17.1875	64	distinto linaje
-nterm_barajado	9	Ustilago maydis	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Ustilago maydis	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Ustilago maydis	Zymoseptoria tritici	18.978102189781023	137	distinto linaje
 nterm_barajado	9	Ustilago maydis	Puccinia graminis	19.594594594594593	148	mismo linaje
 nterm_barajado	9	Ustilago maydis	Candida glabrata	15.2317880794702	151	distinto linaje
 nterm_barajado	9	Pleurotus ostreatus	Rhizopus delemar (G6F50_005907)	9.375	64	distinto linaje
 nterm_barajado	9	Pleurotus ostreatus	Rhizopus delemar (G6F50_012731)	16.39344262295082	61	distinto linaje
-nterm_barajado	9	Pleurotus ostreatus	Batrachochytrium dendrobatidis	100.0	3	distinto linaje
+nterm_barajado	9	Pleurotus ostreatus	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Pleurotus ostreatus	Zymoseptoria tritici	15.789473684210526	114	distinto linaje
 nterm_barajado	9	Pleurotus ostreatus	Puccinia graminis	15.384615384615385	117	mismo linaje
 nterm_barajado	9	Pleurotus ostreatus	Candida glabrata	13.138686131386862	137	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Rhizopus delemar (G6F50_012731)	24.489795918367346	49	mismo linaje
-nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis	0.0	3	distinto linaje
+nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Batrachochytrium dendrobatidis		3	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Zymoseptoria tritici	18.309859154929576	71	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Puccinia graminis	17.105263157894736	76	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_005907)	Candida glabrata	19.387755102040817	98	distinto linaje
@@ -2273,9 +2273,9 @@ nterm_barajado	9	Rhizopus delemar (G6F50_012731)	Batrachochytrium dendrobatidis	
 nterm_barajado	9	Rhizopus delemar (G6F50_012731)	Zymoseptoria tritici	22.115384615384617	104	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_012731)	Puccinia graminis	24.731182795698924	93	distinto linaje
 nterm_barajado	9	Rhizopus delemar (G6F50_012731)	Candida glabrata	22.0	100	distinto linaje
-nterm_barajado	9	Batrachochytrium dendrobatidis	Zymoseptoria tritici	0.0	3	distinto linaje
-nterm_barajado	9	Batrachochytrium dendrobatidis	Puccinia graminis	0.0	3	distinto linaje
-nterm_barajado	9	Batrachochytrium dendrobatidis	Candida glabrata	0.0	3	distinto linaje
+nterm_barajado	9	Batrachochytrium dendrobatidis	Zymoseptoria tritici		3	distinto linaje
+nterm_barajado	9	Batrachochytrium dendrobatidis	Puccinia graminis		3	distinto linaje
+nterm_barajado	9	Batrachochytrium dendrobatidis	Candida glabrata		3	distinto linaje
 nterm_barajado	9	Zymoseptoria tritici	Puccinia graminis	14.965986394557824	147	distinto linaje
 nterm_barajado	9	Zymoseptoria tritici	Candida glabrata	14.583333333333334	192	distinto linaje
 nterm_barajado	9	Puccinia graminis	Candida glabrata	17.903930131004365	229	distinto linaje

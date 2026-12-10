@@ -25,6 +25,8 @@ from Bio import SeqIO
 
 SUBFAMILIA = sys.argv[1] if len(sys.argv) > 1 else "Pbs2"
 TAG = SUBFAMILIA.lower().replace("/", "")
+MIN_COMPARADAS = 30 # Número minimo de posiciones de secuencia comparadas para considerar el alineamiento. Hay especies que no tienen casi N-terminal,
+                    #y añadirlas al analisis n oes representativo
 
 regiones = pd.read_csv(f"resultados/regiones_{TAG}.tsv", sep="\t")
 linaje_de = dict(zip(regiones["accesion"], regiones["linaje"]))
@@ -52,8 +54,8 @@ def identidad(a, b):
         comparadas += 1
         if x == y:
             iguales += 1
-    if comparadas == 0:              # sin posiciones en común: identidad indefinida
-        return float("nan"), 0
+    if comparadas < MIN_COMPARADAS:    # muy pocas posiciones: identidad indefinida
+        return float("nan"), comparadas
     return 100 * iguales / comparadas, comparadas
 
 
@@ -80,9 +82,10 @@ pares_por_replica = tabla[tabla["region"] == "nterm_barajado"].groupby("replica"
 assert (pares_por_replica == pares_nterm).all(), \
     "Alguna réplica del barajado no tiene las mismas secuencias que el N-terminal"
 
-sin_solapamiento = tabla["identidad"].isna().sum()
-if sin_solapamiento:
-    print(f"ATENCIÓN: {sin_solapamiento} pares sin posiciones en común (identidad indefinida)")
+indefinidos = tabla["identidad"].isna().sum()
+
+if indefinidos:
+    print(f"ATENCIÓN: {indefinidos} pares con menos de {MIN_COMPARADAS} posiciones comparadas (identidad indefinida)")
 
 tabla.to_csv(f"resultados/identidad_{TAG}.tsv", sep="\t", index=False)
 print(len(tabla), "comparaciones")

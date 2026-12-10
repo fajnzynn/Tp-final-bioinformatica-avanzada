@@ -1,10 +1,14 @@
 """
 13_figura_identidad.py
 Figura de identidad entre pares por región y por relación (mismo o distinto
-linaje), con el rango del control barajado como referencia.
+linaje). La banda gris es el rango de las medianas entre linajes de las réplicas
+del barajado; la línea punteada, su mediana. El n cuenta solo pares con
+identidad definida.
 
-Entrada: resultados/identidad_pbs2.tsv
-Salida:  resultados/identidad_pbs2.png
+Uso: python 13_figura_identidad.py [Subfamilia]   (por defecto Pbs2)
+
+Entrada: resultados/identidad_{tag}.tsv
+Salida:  resultados/identidad_{tag}.png
 """
 
 import numpy as np
@@ -25,11 +29,14 @@ posiciones = [0, 1, 2.5, 3.5]
 
 fig, ax = plt.subplots(figsize=(7, 4.5))
 
-# piso de azar: banda gris (cuartiles del barajado) y su mediana punteada
-azar = tabla[tabla["region"] == "nterm_barajado"]["identidad"]
-ax.fill_between([1.9, 4.1], azar.quantile(0.25), azar.quantile(0.75), color="#eeeeee", zorder=0)
+# piso de azar: medianas entre linajes de cada réplica del barajado;
+# banda = rango entre réplicas, línea punteada = mediana de las réplicas
+
+barajado = tabla[(tabla["region"] == "nterm_barajado") & (tabla["relacion"] == "distinto linaje")]
+azar = barajado.groupby("replica")["identidad"].median()
+ax.fill_between([1.9, 4.1], azar.min(), azar.max(), color="#eeeeee", zorder=0)
 ax.hlines(azar.median(), 1.9, 4.1, color="#999999", linestyle="--", linewidth=1, zorder=1)
-ax.text(4.15, azar.median(), "azar\n(N-term barajado)", va="center", fontsize=8, color="#666666")
+ax.text(4.15, azar.median(), f"azar\n({len(azar)} réplicas)", va="center", fontsize=8, color="#666666")
 
 etiquetas = []
 for pos, (region, relacion) in zip(posiciones, grupos):
@@ -37,7 +44,7 @@ for pos, (region, relacion) in zip(posiciones, grupos):
     x = pos + rng.uniform(-0.15, 0.15, len(valores))      # desplazamiento horizontal
     ax.scatter(x, valores, s=14, color=colores[region], alpha=0.8, zorder=3)
     ax.hlines(valores.median(), pos - 0.25, pos + 0.25, color="#333333", linewidth=2, zorder=4)
-    etiquetas.append(f"{relacion.replace(' ', chr(10))}\n(n = {len(valores)})")
+    etiquetas.append(f"{relacion.replace(' ', chr(10))}\n(n = {valores.count()})")
 
 ax.set_xticks(posiciones)
 ax.set_xticklabels(etiquetas, fontsize=9)
