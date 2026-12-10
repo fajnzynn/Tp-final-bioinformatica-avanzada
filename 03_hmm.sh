@@ -16,5 +16,8 @@ mafft --quiet --localpair --maxiterate 1000 semilla.fasta > resultados/semilla_a
 hmmbuild resultados/mapkk.hmm resultados/semilla_aln.fasta
 
 # Búsqueda en todos los proteomas juntos, sin corte de E-value
-zcat data/proteomas/*.fasta.gz > data/todos_proteomas.fasta
+> data/todos_proteomas.fasta                                  # vacía el archivo
+for upid in $(tail -n +2 proteomas.tsv | cut -f1); do         # UPIDs de la tabla
+    zcat "data/proteomas/${upid}.fasta.gz" >> data/todos_proteomas.fasta
+done
 hmmsearch --tblout resultados/hmmsearch_mapkk.tbl resultados/mapkk.hmm data/todos_proteomas.fasta > resultados/hmmsearch_mapkk.txt

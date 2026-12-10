@@ -3,7 +3,7 @@
 Selecciona las MAPKK a partir de la búsqueda con el perfil HMM.
 
 Entrada: resultados/hmmsearch_mapkk.tbl (salida --tblout de hmmsearch)
-         excluir.txt (accesiones a descartar, p. ej. isoformas redundantes)
+         excluir.tsv (accesiones a descartar, p. ej. isoformas redundantes)
          data/todos_proteomas.fasta
 Salida:  resultados/mapkk.fasta (secuencias que pasan el corte)
          resultados/scores_hmmsearch.png (scores ordenados, con el corte marcado)
@@ -11,13 +11,13 @@ Salida:  resultados/mapkk.fasta (secuencias que pasan el corte)
 El corte (SCORE_DE_CORTE) se ubicó en el salto de la distribución de scores,
 entre la última MAPKK (381,6 bits) y la primera kinasa que no lo es (275,9 bits).
 """
-
+import pandas as pd
 from Bio import SeqIO
 import matplotlib.pyplot as plt
 
 SCORE_DE_CORTE = 300   # bits; ubicado entre el salto 381 y 275 (ver readme)
 
-exclusiones = open("excluir.txt").read().split()
+exclusiones = list(pd.read_csv("excluir.tsv", sep="\t")["accesion"])
 seqs = []
 hits = []
 todos_scores = []
@@ -61,7 +61,6 @@ ax.text(len(hits) + 3, 420, f"{n_sobre_corte} hits sobre el corte", fontsize=9, 
 
 # etiquetas directas en lugar de leyenda
 
-ax.text(len(hits) + 3, 420, f"MAPKK (n = {len(hits)})", fontsize=9, color="#333333")
 ax.text(N_MOSTRAR * 0.6, 250, "otras kinasas", fontsize=9, color="#333333")
 ax.text(N_MOSTRAR, SCORE_DE_CORTE + 6, f"corte: {SCORE_DE_CORTE} bits",
         ha="right", fontsize=9, color="#555555")

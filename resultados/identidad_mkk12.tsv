@@ -1,19 +1,24 @@
 region	especie_1	especie_2	identidad	comparadas	relacion
 kinasa	Saccharomyces cerevisiae (MKK1)	Saccharomyces cerevisiae (MKK2)	80.97014925373135	268	mismo linaje
-kinasa	Saccharomyces cerevisiae (MKK1)	Candida albicans	54.961832061068705	262	mismo linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Candida albicans	55.172413793103445	261	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Kluyveromyces lactis	76.77902621722846	267	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Yarrowia lipolytica	67.41573033707866	267	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Komagataella phaffii	68.16479400749064	267	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Schizosaccharomyces pombe	54.752851711026615	263	distinto linaje
-kinasa	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	57.30337078651685	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	57.67790262172284	267	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Neurospora crassa	57.30337078651685	267	distinto linaje
-kinasa	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	58.052434456928836	267	distinto linaje
-kinasa	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	55.43071161048689	267	distinto linaje
-kinasa	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	57.30337078651685	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	58.42696629213483	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	55.80524344569288	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	57.67790262172284	267	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Cryptococcus neoformans	47.940074906367045	267	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Ustilago maydis	55.6390977443609	266	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK1)	Pleurotus ostreatus	50.3875968992248	258	distinto linaje
-kinasa	Saccharomyces cerevisiae (MKK2)	Candida albicans	53.81679389312977	262	mismo linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004380)	48.06201550387597	258	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004275)	49.808429118773944	261	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Zymoseptoria tritici	55.056179775280896	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Puccinia graminis	52.83018867924528	265	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK1)	Candida glabrata	81.34328358208955	268	mismo linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Candida albicans	54.02298850574713	261	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK2)	Kluyveromyces lactis	74.53183520599251	267	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK2)	Yarrowia lipolytica	65.1685393258427	267	mismo linaje
 kinasa	Saccharomyces cerevisiae (MKK2)	Komagataella phaffii	67.04119850187266	267	mismo linaje
@@ -26,9 +31,14 @@ kinasa	Saccharomyces cerevisiae (MKK2)	Botrytis cinerea	56.554307116104866	267	d
 kinasa	Saccharomyces cerevisiae (MKK2)	Cryptococcus neoformans	48.68913857677903	267	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK2)	Ustilago maydis	54.51127819548872	266	distinto linaje
 kinasa	Saccharomyces cerevisiae (MKK2)	Pleurotus ostreatus	50.775193798449614	258	distinto linaje
-kinasa	Candida albicans	Kluyveromyces lactis	54.58015267175573	262	mismo linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004380)	47.674418604651166	258	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004275)	50.191570881226056	261	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Zymoseptoria tritici	56.17977528089887	267	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Puccinia graminis	52.45283018867924	265	distinto linaje
+kinasa	Saccharomyces cerevisiae (MKK2)	Candida glabrata	79.1044776119403	268	mismo linaje
+kinasa	Candida albicans	Kluyveromyces lactis	54.78927203065134	261	mismo linaje
 kinasa	Candida albicans	Yarrowia lipolytica	55.725190839694655	262	mismo linaje
-kinasa	Candida albicans	Komagataella phaffii	54.961832061068705	262	mismo linaje
+kinasa	Candida albicans	Komagataella phaffii	55.172413793103445	261	mismo linaje
 kinasa	Candida albicans	Schizosaccharomyces pombe	52.12355212355212	259	distinto linaje
 kinasa	Candida albicans	Aspergillus nidulans	55.725190839694655	262	distinto linaje
 kinasa	Candida albicans	Neurospora crassa	53.81679389312977	262	distinto linaje
@@ -36,8 +46,13 @@ kinasa	Candida albicans	Magnaporthe oryzae	53.81679389312977	262	distinto linaje
 kinasa	Candida albicans	Fusarium graminearum	52.67175572519084	262	distinto linaje
 kinasa	Candida albicans	Botrytis cinerea	54.19847328244275	262	distinto linaje
 kinasa	Candida albicans	Cryptococcus neoformans	46.18320610687023	262	distinto linaje
-kinasa	Candida albicans	Ustilago maydis	47.70992366412214	262	distinto linaje
+kinasa	Candida albicans	Ustilago maydis	48.091603053435115	262	distinto linaje
 kinasa	Candida albicans	Pleurotus ostreatus	45.703125	256	distinto linaje
+kinasa	Candida albicans	Rhizopus delemar (G6F50_004380)	44.488188976377955	254	distinto linaje
+kinasa	Candida albicans	Rhizopus delemar (G6F50_004275)	45.525291828793776	257	distinto linaje
+kinasa	Candida albicans	Zymoseptoria tritici	54.19847328244275	262	distinto linaje
+kinasa	Candida albicans	Puccinia graminis	48.84615384615385	260	distinto linaje
+kinasa	Candida albicans	Candida glabrata	52.87356321839081	261	mismo linaje
 kinasa	Kluyveromyces lactis	Yarrowia lipolytica	66.29213483146067	267	mismo linaje
 kinasa	Kluyveromyces lactis	Komagataella phaffii	65.54307116104869	267	mismo linaje
 kinasa	Kluyveromyces lactis	Schizosaccharomyces pombe	56.653992395437264	263	distinto linaje
@@ -49,16 +64,26 @@ kinasa	Kluyveromyces lactis	Botrytis cinerea	58.42696629213483	267	distinto lina
 kinasa	Kluyveromyces lactis	Cryptococcus neoformans	49.438202247191015	267	distinto linaje
 kinasa	Kluyveromyces lactis	Ustilago maydis	54.13533834586466	266	distinto linaje
 kinasa	Kluyveromyces lactis	Pleurotus ostreatus	49.224806201550386	258	distinto linaje
+kinasa	Kluyveromyces lactis	Rhizopus delemar (G6F50_004380)	46.89922480620155	258	distinto linaje
+kinasa	Kluyveromyces lactis	Rhizopus delemar (G6F50_004275)	48.65900383141762	261	distinto linaje
+kinasa	Kluyveromyces lactis	Zymoseptoria tritici	56.17977528089887	267	distinto linaje
+kinasa	Kluyveromyces lactis	Puccinia graminis	52.83018867924528	265	distinto linaje
+kinasa	Kluyveromyces lactis	Candida glabrata	72.65917602996255	267	mismo linaje
 kinasa	Yarrowia lipolytica	Komagataella phaffii	70.4119850187266	267	mismo linaje
 kinasa	Yarrowia lipolytica	Schizosaccharomyces pombe	63.25757575757576	264	distinto linaje
-kinasa	Yarrowia lipolytica	Aspergillus nidulans	64.81481481481481	270	distinto linaje
+kinasa	Yarrowia lipolytica	Aspergillus nidulans	65.18518518518519	270	distinto linaje
 kinasa	Yarrowia lipolytica	Neurospora crassa	61.851851851851855	270	distinto linaje
-kinasa	Yarrowia lipolytica	Magnaporthe oryzae	63.333333333333336	270	distinto linaje
-kinasa	Yarrowia lipolytica	Fusarium graminearum	62.96296296296296	270	distinto linaje
-kinasa	Yarrowia lipolytica	Botrytis cinerea	64.44444444444444	270	distinto linaje
+kinasa	Yarrowia lipolytica	Magnaporthe oryzae	63.7037037037037	270	distinto linaje
+kinasa	Yarrowia lipolytica	Fusarium graminearum	63.333333333333336	270	distinto linaje
+kinasa	Yarrowia lipolytica	Botrytis cinerea	64.81481481481481	270	distinto linaje
 kinasa	Yarrowia lipolytica	Cryptococcus neoformans	51.865671641791046	268	distinto linaje
-kinasa	Yarrowia lipolytica	Ustilago maydis	59.9250936329588	267	distinto linaje
+kinasa	Yarrowia lipolytica	Ustilago maydis	60.29962546816479	267	distinto linaje
 kinasa	Yarrowia lipolytica	Pleurotus ostreatus	52.8957528957529	259	distinto linaje
+kinasa	Yarrowia lipolytica	Rhizopus delemar (G6F50_004380)	49.034749034749034	259	distinto linaje
+kinasa	Yarrowia lipolytica	Rhizopus delemar (G6F50_004275)	50.76335877862596	262	distinto linaje
+kinasa	Yarrowia lipolytica	Zymoseptoria tritici	63.7037037037037	270	distinto linaje
+kinasa	Yarrowia lipolytica	Puccinia graminis	55.762081784386616	269	distinto linaje
+kinasa	Yarrowia lipolytica	Candida glabrata	65.1685393258427	267	mismo linaje
 kinasa	Komagataella phaffii	Schizosaccharomyces pombe	58.555133079847906	263	distinto linaje
 kinasa	Komagataella phaffii	Aspergillus nidulans	58.80149812734082	267	distinto linaje
 kinasa	Komagataella phaffii	Neurospora crassa	58.052434456928836	267	distinto linaje
@@ -68,14 +93,24 @@ kinasa	Komagataella phaffii	Botrytis cinerea	56.92883895131086	267	distinto lina
 kinasa	Komagataella phaffii	Cryptococcus neoformans	48.31460674157304	267	distinto linaje
 kinasa	Komagataella phaffii	Ustilago maydis	57.89473684210526	266	distinto linaje
 kinasa	Komagataella phaffii	Pleurotus ostreatus	51.93798449612403	258	distinto linaje
+kinasa	Komagataella phaffii	Rhizopus delemar (G6F50_004380)	48.06201550387597	258	distinto linaje
+kinasa	Komagataella phaffii	Rhizopus delemar (G6F50_004275)	49.808429118773944	261	distinto linaje
+kinasa	Komagataella phaffii	Zymoseptoria tritici	56.17977528089887	267	distinto linaje
+kinasa	Komagataella phaffii	Puccinia graminis	55.094339622641506	265	distinto linaje
+kinasa	Komagataella phaffii	Candida glabrata	65.54307116104869	267	mismo linaje
 kinasa	Schizosaccharomyces pombe	Aspergillus nidulans	57.196969696969695	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Neurospora crassa	55.68181818181818	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Magnaporthe oryzae	54.92424242424242	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Fusarium graminearum	54.54545454545455	264	distinto linaje
-kinasa	Schizosaccharomyces pombe	Botrytis cinerea	56.81818181818182	264	distinto linaje
+kinasa	Schizosaccharomyces pombe	Botrytis cinerea	56.43939393939394	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Cryptococcus neoformans	52.27272727272727	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Ustilago maydis	61.74242424242424	264	distinto linaje
 kinasa	Schizosaccharomyces pombe	Pleurotus ostreatus	51.93798449612403	258	distinto linaje
+kinasa	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004380)	50.3875968992248	258	distinto linaje
+kinasa	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004275)	52.10727969348659	261	distinto linaje
+kinasa	Schizosaccharomyces pombe	Zymoseptoria tritici	54.54545454545455	264	distinto linaje
+kinasa	Schizosaccharomyces pombe	Puccinia graminis	55.303030303030305	264	distinto linaje
+kinasa	Schizosaccharomyces pombe	Candida glabrata	55.133079847908746	263	distinto linaje
 kinasa	Aspergillus nidulans	Neurospora crassa	81.91881918819188	271	mismo linaje
 kinasa	Aspergillus nidulans	Magnaporthe oryzae	87.45387453874538	271	mismo linaje
 kinasa	Aspergillus nidulans	Fusarium graminearum	85.23985239852398	271	mismo linaje
@@ -83,234 +118,454 @@ kinasa	Aspergillus nidulans	Botrytis cinerea	90.4059040590406	271	mismo linaje
 kinasa	Aspergillus nidulans	Cryptococcus neoformans	49.25373134328358	268	distinto linaje
 kinasa	Aspergillus nidulans	Ustilago maydis	58.80149812734082	267	distinto linaje
 kinasa	Aspergillus nidulans	Pleurotus ostreatus	54.44015444015444	259	distinto linaje
+kinasa	Aspergillus nidulans	Rhizopus delemar (G6F50_004380)	50.19305019305019	259	distinto linaje
+kinasa	Aspergillus nidulans	Rhizopus delemar (G6F50_004275)	51.14503816793893	262	distinto linaje
+kinasa	Aspergillus nidulans	Zymoseptoria tritici	88.19188191881919	271	mismo linaje
+kinasa	Aspergillus nidulans	Puccinia graminis	51.11940298507463	268	distinto linaje
+kinasa	Aspergillus nidulans	Candida glabrata	58.42696629213483	267	distinto linaje
 kinasa	Neurospora crassa	Magnaporthe oryzae	84.50184501845018	271	mismo linaje
 kinasa	Neurospora crassa	Fusarium graminearum	81.54981549815498	271	mismo linaje
 kinasa	Neurospora crassa	Botrytis cinerea	84.87084870848709	271	mismo linaje
 kinasa	Neurospora crassa	Cryptococcus neoformans	46.26865671641791	268	distinto linaje
 kinasa	Neurospora crassa	Ustilago maydis	55.43071161048689	267	distinto linaje
 kinasa	Neurospora crassa	Pleurotus ostreatus	50.965250965250966	259	distinto linaje
+kinasa	Neurospora crassa	Rhizopus delemar (G6F50_004380)	48.262548262548265	259	distinto linaje
+kinasa	Neurospora crassa	Rhizopus delemar (G6F50_004275)	51.908396946564885	262	distinto linaje
+kinasa	Neurospora crassa	Zymoseptoria tritici	77.85977859778598	271	mismo linaje
+kinasa	Neurospora crassa	Puccinia graminis	48.88059701492537	268	distinto linaje
+kinasa	Neurospora crassa	Candida glabrata	58.42696629213483	267	distinto linaje
 kinasa	Magnaporthe oryzae	Fusarium graminearum	87.82287822878229	271	mismo linaje
 kinasa	Magnaporthe oryzae	Botrytis cinerea	88.56088560885608	271	mismo linaje
 kinasa	Magnaporthe oryzae	Cryptococcus neoformans	47.38805970149254	268	distinto linaje
 kinasa	Magnaporthe oryzae	Ustilago maydis	55.056179775280896	267	distinto linaje
 kinasa	Magnaporthe oryzae	Pleurotus ostreatus	54.054054054054056	259	distinto linaje
+kinasa	Magnaporthe oryzae	Rhizopus delemar (G6F50_004380)	47.49034749034749	259	distinto linaje
+kinasa	Magnaporthe oryzae	Rhizopus delemar (G6F50_004275)	49.61832061068702	262	distinto linaje
+kinasa	Magnaporthe oryzae	Zymoseptoria tritici	81.54981549815498	271	mismo linaje
+kinasa	Magnaporthe oryzae	Puccinia graminis	48.134328358208954	268	distinto linaje
+kinasa	Magnaporthe oryzae	Candida glabrata	58.42696629213483	267	distinto linaje
 kinasa	Fusarium graminearum	Botrytis cinerea	86.71586715867159	271	mismo linaje
 kinasa	Fusarium graminearum	Cryptococcus neoformans	48.134328358208954	268	distinto linaje
 kinasa	Fusarium graminearum	Ustilago maydis	56.17977528089887	267	distinto linaje
 kinasa	Fusarium graminearum	Pleurotus ostreatus	54.44015444015444	259	distinto linaje
+kinasa	Fusarium graminearum	Rhizopus delemar (G6F50_004380)	48.262548262548265	259	distinto linaje
+kinasa	Fusarium graminearum	Rhizopus delemar (G6F50_004275)	50.76335877862596	262	distinto linaje
+kinasa	Fusarium graminearum	Zymoseptoria tritici	81.54981549815498	271	mismo linaje
+kinasa	Fusarium graminearum	Puccinia graminis	50.37313432835821	268	distinto linaje
+kinasa	Fusarium graminearum	Candida glabrata	57.30337078651685	267	distinto linaje
 kinasa	Botrytis cinerea	Cryptococcus neoformans	47.76119402985075	268	distinto linaje
 kinasa	Botrytis cinerea	Ustilago maydis	58.052434456928836	267	distinto linaje
 kinasa	Botrytis cinerea	Pleurotus ostreatus	54.054054054054056	259	distinto linaje
-kinasa	Cryptococcus neoformans	Ustilago maydis	57.67790262172284	267	mismo linaje
+kinasa	Botrytis cinerea	Rhizopus delemar (G6F50_004380)	49.034749034749034	259	distinto linaje
+kinasa	Botrytis cinerea	Rhizopus delemar (G6F50_004275)	50.76335877862596	262	distinto linaje
+kinasa	Botrytis cinerea	Zymoseptoria tritici	84.87084870848709	271	mismo linaje
+kinasa	Botrytis cinerea	Puccinia graminis	50.37313432835821	268	distinto linaje
+kinasa	Botrytis cinerea	Candida glabrata	58.80149812734082	267	distinto linaje
+kinasa	Cryptococcus neoformans	Ustilago maydis	57.30337078651685	267	mismo linaje
 kinasa	Cryptococcus neoformans	Pleurotus ostreatus	52.12355212355212	259	mismo linaje
+kinasa	Cryptococcus neoformans	Rhizopus delemar (G6F50_004380)	46.33204633204633	259	distinto linaje
+kinasa	Cryptococcus neoformans	Rhizopus delemar (G6F50_004275)	51.14503816793893	262	distinto linaje
+kinasa	Cryptococcus neoformans	Zymoseptoria tritici	51.492537313432834	268	distinto linaje
+kinasa	Cryptococcus neoformans	Puccinia graminis	50.37593984962406	266	mismo linaje
+kinasa	Cryptococcus neoformans	Candida glabrata	47.56554307116105	267	distinto linaje
 kinasa	Ustilago maydis	Pleurotus ostreatus	53.66795366795367	259	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Saccharomyces cerevisiae (MKK2)	35.714285714285715	196	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Candida albicans	22.794117647058822	136	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Kluyveromyces lactis	26.993865030674847	163	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Yarrowia lipolytica	21.153846153846153	156	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Komagataella phaffii	19.083969465648856	131	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Schizosaccharomyces pombe	12.121212121212121	66	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	25.280898876404493	178	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Neurospora crassa	23.03030303030303	165	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	23.25581395348837	172	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	25.862068965517242	174	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	25.98870056497175	177	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Cryptococcus neoformans	16.93121693121693	189	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Ustilago maydis	21.022727272727273	176	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK1)	Pleurotus ostreatus	13.855421686746988	166	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Candida albicans	16.417910447761194	134	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Kluyveromyces lactis	33.98692810457516	153	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Yarrowia lipolytica	18.88111888111888	143	mismo linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Komagataella phaffii	12.686567164179104	134	mismo linaje
+kinasa	Ustilago maydis	Rhizopus delemar (G6F50_004380)	55.98455598455598	259	distinto linaje
+kinasa	Ustilago maydis	Rhizopus delemar (G6F50_004275)	59.541984732824424	262	distinto linaje
+kinasa	Ustilago maydis	Zymoseptoria tritici	56.554307116104866	267	distinto linaje
+kinasa	Ustilago maydis	Puccinia graminis	65.28301886792453	265	mismo linaje
+kinasa	Ustilago maydis	Candida glabrata	56.015037593984964	266	distinto linaje
+kinasa	Pleurotus ostreatus	Rhizopus delemar (G6F50_004380)	47.03557312252964	253	distinto linaje
+kinasa	Pleurotus ostreatus	Rhizopus delemar (G6F50_004275)	47.265625	256	distinto linaje
+kinasa	Pleurotus ostreatus	Zymoseptoria tritici	52.8957528957529	259	distinto linaje
+kinasa	Pleurotus ostreatus	Puccinia graminis	53.66795366795367	259	mismo linaje
+kinasa	Pleurotus ostreatus	Candida glabrata	48.83720930232558	258	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004380)	Rhizopus delemar (G6F50_004275)	71.04247104247104	259	mismo linaje
+kinasa	Rhizopus delemar (G6F50_004380)	Zymoseptoria tritici	47.87644787644788	259	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004380)	Puccinia graminis	54.44015444015444	259	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004380)	Candida glabrata	48.44961240310077	258	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004275)	Zymoseptoria tritici	50.76335877862596	262	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004275)	Puccinia graminis	54.961832061068705	262	distinto linaje
+kinasa	Rhizopus delemar (G6F50_004275)	Candida glabrata	48.275862068965516	261	distinto linaje
+kinasa	Zymoseptoria tritici	Puccinia graminis	49.62686567164179	268	distinto linaje
+kinasa	Zymoseptoria tritici	Candida glabrata	55.056179775280896	267	distinto linaje
+kinasa	Puccinia graminis	Candida glabrata	51.320754716981135	265	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Saccharomyces cerevisiae (MKK2)	33.50253807106599	197	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Candida albicans	22.580645161290324	124	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Kluyveromyces lactis	31.84713375796178	157	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Yarrowia lipolytica	19.78021978021978	182	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Komagataella phaffii	25.892857142857142	112	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Schizosaccharomyces pombe	17.647058823529413	68	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	22.435897435897434	156	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Neurospora crassa	23.776223776223777	143	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	23.80952380952381	147	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	26.845637583892618	149	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	24.528301886792452	159	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Cryptococcus neoformans	17.010309278350515	194	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Ustilago maydis	22.535211267605632	142	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Pleurotus ostreatus	17.880794701986755	151	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004380)	23.80952380952381	42	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004275)	15.555555555555555	90	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Zymoseptoria tritici	25.925925925925927	162	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Puccinia graminis	20.54794520547945	146	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK1)	Candida glabrata	39.75155279503105	161	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Candida albicans	19.166666666666668	120	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Kluyveromyces lactis	37.80487804878049	164	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Yarrowia lipolytica	15.625	192	mismo linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Komagataella phaffii	24.324324324324323	111	mismo linaje
 nterm	Saccharomyces cerevisiae (MKK2)	Schizosaccharomyces pombe	11.940298507462687	67	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Aspergillus nidulans	19.774011299435028	177	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Neurospora crassa	18.75	160	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Magnaporthe oryzae	20.35928143712575	167	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Fusarium graminearum	21.176470588235293	170	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Botrytis cinerea	21.387283236994218	173	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Cryptococcus neoformans	16.022099447513813	181	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Ustilago maydis	20.606060606060606	165	distinto linaje
-nterm	Saccharomyces cerevisiae (MKK2)	Pleurotus ostreatus	11.834319526627219	169	distinto linaje
-nterm	Candida albicans	Kluyveromyces lactis	19.130434782608695	115	mismo linaje
-nterm	Candida albicans	Yarrowia lipolytica	18.627450980392158	102	mismo linaje
-nterm	Candida albicans	Komagataella phaffii	15.533980582524272	103	mismo linaje
-nterm	Candida albicans	Schizosaccharomyces pombe	15.873015873015873	63	distinto linaje
-nterm	Candida albicans	Aspergillus nidulans	24.59016393442623	122	distinto linaje
-nterm	Candida albicans	Neurospora crassa	19.81981981981982	111	distinto linaje
-nterm	Candida albicans	Magnaporthe oryzae	22.01834862385321	109	distinto linaje
-nterm	Candida albicans	Fusarium graminearum	18.75	112	distinto linaje
-nterm	Candida albicans	Botrytis cinerea	20.491803278688526	122	distinto linaje
-nterm	Candida albicans	Cryptococcus neoformans	21.13821138211382	123	distinto linaje
-nterm	Candida albicans	Ustilago maydis	18.48739495798319	119	distinto linaje
-nterm	Candida albicans	Pleurotus ostreatus	21.10091743119266	109	distinto linaje
-nterm	Kluyveromyces lactis	Yarrowia lipolytica	18.51851851851852	135	mismo linaje
-nterm	Kluyveromyces lactis	Komagataella phaffii	16.52892561983471	121	mismo linaje
-nterm	Kluyveromyces lactis	Schizosaccharomyces pombe	14.705882352941176	68	distinto linaje
-nterm	Kluyveromyces lactis	Aspergillus nidulans	20.253164556962027	158	distinto linaje
-nterm	Kluyveromyces lactis	Neurospora crassa	21.93548387096774	155	distinto linaje
-nterm	Kluyveromyces lactis	Magnaporthe oryzae	20.12987012987013	154	distinto linaje
-nterm	Kluyveromyces lactis	Fusarium graminearum	21.794871794871796	156	distinto linaje
-nterm	Kluyveromyces lactis	Botrytis cinerea	22.435897435897434	156	distinto linaje
-nterm	Kluyveromyces lactis	Cryptococcus neoformans	21.38364779874214	159	distinto linaje
-nterm	Kluyveromyces lactis	Ustilago maydis	25.517241379310345	145	distinto linaje
-nterm	Kluyveromyces lactis	Pleurotus ostreatus	17.80821917808219	146	distinto linaje
-nterm	Yarrowia lipolytica	Komagataella phaffii	19.469026548672566	113	mismo linaje
-nterm	Yarrowia lipolytica	Schizosaccharomyces pombe	16.176470588235293	68	distinto linaje
-nterm	Yarrowia lipolytica	Aspergillus nidulans	23.125	160	distinto linaje
-nterm	Yarrowia lipolytica	Neurospora crassa	25.13368983957219	187	distinto linaje
-nterm	Yarrowia lipolytica	Magnaporthe oryzae	26.153846153846153	195	distinto linaje
-nterm	Yarrowia lipolytica	Fusarium graminearum	23.711340206185568	194	distinto linaje
-nterm	Yarrowia lipolytica	Botrytis cinerea	23.655913978494624	186	distinto linaje
-nterm	Yarrowia lipolytica	Cryptococcus neoformans	19.41747572815534	206	distinto linaje
-nterm	Yarrowia lipolytica	Ustilago maydis	18.79194630872483	149	distinto linaje
-nterm	Yarrowia lipolytica	Pleurotus ostreatus	16.455696202531644	158	distinto linaje
-nterm	Komagataella phaffii	Schizosaccharomyces pombe	24.242424242424242	66	distinto linaje
-nterm	Komagataella phaffii	Aspergillus nidulans	17.647058823529413	136	distinto linaje
-nterm	Komagataella phaffii	Neurospora crassa	21.21212121212121	132	distinto linaje
-nterm	Komagataella phaffii	Magnaporthe oryzae	24.62686567164179	134	distinto linaje
-nterm	Komagataella phaffii	Fusarium graminearum	22.463768115942027	138	distinto linaje
-nterm	Komagataella phaffii	Botrytis cinerea	21.323529411764707	136	distinto linaje
-nterm	Komagataella phaffii	Cryptococcus neoformans	19.852941176470587	136	distinto linaje
-nterm	Komagataella phaffii	Ustilago maydis	22.80701754385965	114	distinto linaje
-nterm	Komagataella phaffii	Pleurotus ostreatus	14.049586776859504	121	distinto linaje
-nterm	Schizosaccharomyces pombe	Aspergillus nidulans	21.428571428571427	70	distinto linaje
-nterm	Schizosaccharomyces pombe	Neurospora crassa	24.285714285714285	70	distinto linaje
-nterm	Schizosaccharomyces pombe	Magnaporthe oryzae	18.571428571428573	70	distinto linaje
-nterm	Schizosaccharomyces pombe	Fusarium graminearum	18.571428571428573	70	distinto linaje
-nterm	Schizosaccharomyces pombe	Botrytis cinerea	24.285714285714285	70	distinto linaje
-nterm	Schizosaccharomyces pombe	Cryptococcus neoformans	20.54794520547945	73	distinto linaje
-nterm	Schizosaccharomyces pombe	Ustilago maydis	15.873015873015873	63	distinto linaje
-nterm	Schizosaccharomyces pombe	Pleurotus ostreatus	13.636363636363637	66	distinto linaje
-nterm	Aspergillus nidulans	Neurospora crassa	52.1978021978022	182	mismo linaje
-nterm	Aspergillus nidulans	Magnaporthe oryzae	48.38709677419355	186	mismo linaje
-nterm	Aspergillus nidulans	Fusarium graminearum	50.526315789473685	190	mismo linaje
-nterm	Aspergillus nidulans	Botrytis cinerea	55.10204081632653	196	mismo linaje
-nterm	Aspergillus nidulans	Cryptococcus neoformans	29.67032967032967	182	distinto linaje
-nterm	Aspergillus nidulans	Ustilago maydis	23.417721518987342	158	distinto linaje
-nterm	Aspergillus nidulans	Pleurotus ostreatus	20.0	170	distinto linaje
-nterm	Neurospora crassa	Magnaporthe oryzae	60.37735849056604	212	mismo linaje
-nterm	Neurospora crassa	Fusarium graminearum	64.95327102803738	214	mismo linaje
-nterm	Neurospora crassa	Botrytis cinerea	64.5933014354067	209	mismo linaje
-nterm	Neurospora crassa	Cryptococcus neoformans	28.985507246376812	207	distinto linaje
-nterm	Neurospora crassa	Ustilago maydis	21.62162162162162	148	distinto linaje
-nterm	Neurospora crassa	Pleurotus ostreatus	20.253164556962027	158	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Aspergillus nidulans	16.770186335403725	161	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Neurospora crassa	17.123287671232877	146	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Magnaporthe oryzae	17.763157894736842	152	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Fusarium graminearum	19.736842105263158	152	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Botrytis cinerea	18.51851851851852	162	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Cryptococcus neoformans	16.417910447761194	201	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Ustilago maydis	18.705035971223023	139	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Pleurotus ostreatus	12.582781456953642	151	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004380)	26.829268292682926	41	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004275)	18.39080459770115	87	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Zymoseptoria tritici	18.128654970760234	171	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Puccinia graminis	23.376623376623378	154	distinto linaje
+nterm	Saccharomyces cerevisiae (MKK2)	Candida glabrata	37.19512195121951	164	mismo linaje
+nterm	Candida albicans	Kluyveromyces lactis	23.2	125	mismo linaje
+nterm	Candida albicans	Yarrowia lipolytica	18.65671641791045	134	mismo linaje
+nterm	Candida albicans	Komagataella phaffii	19.736842105263158	76	mismo linaje
+nterm	Candida albicans	Schizosaccharomyces pombe	20.754716981132077	53	distinto linaje
+nterm	Candida albicans	Aspergillus nidulans	21.96969696969697	132	distinto linaje
+nterm	Candida albicans	Neurospora crassa	16.8	125	distinto linaje
+nterm	Candida albicans	Magnaporthe oryzae	20.155038759689923	129	distinto linaje
+nterm	Candida albicans	Fusarium graminearum	16.27906976744186	129	distinto linaje
+nterm	Candida albicans	Botrytis cinerea	17.05426356589147	129	distinto linaje
+nterm	Candida albicans	Cryptococcus neoformans	15.107913669064748	139	distinto linaje
+nterm	Candida albicans	Ustilago maydis	20.833333333333332	96	distinto linaje
+nterm	Candida albicans	Pleurotus ostreatus	15.178571428571429	112	distinto linaje
+nterm	Candida albicans	Rhizopus delemar (G6F50_004380)	26.31578947368421	38	distinto linaje
+nterm	Candida albicans	Rhizopus delemar (G6F50_004275)	19.736842105263158	76	distinto linaje
+nterm	Candida albicans	Zymoseptoria tritici	18.38235294117647	136	distinto linaje
+nterm	Candida albicans	Puccinia graminis	15.652173913043478	115	distinto linaje
+nterm	Candida albicans	Candida glabrata	21.84873949579832	119	mismo linaje
+nterm	Kluyveromyces lactis	Yarrowia lipolytica	17.058823529411764	170	mismo linaje
+nterm	Kluyveromyces lactis	Komagataella phaffii	21.73913043478261	92	mismo linaje
+nterm	Kluyveromyces lactis	Schizosaccharomyces pombe	15.254237288135593	59	distinto linaje
+nterm	Kluyveromyces lactis	Aspergillus nidulans	22.22222222222222	153	distinto linaje
+nterm	Kluyveromyces lactis	Neurospora crassa	21.323529411764707	136	distinto linaje
+nterm	Kluyveromyces lactis	Magnaporthe oryzae	18.115942028985508	138	distinto linaje
+nterm	Kluyveromyces lactis	Fusarium graminearum	19.148936170212767	141	distinto linaje
+nterm	Kluyveromyces lactis	Botrytis cinerea	17.880794701986755	151	distinto linaje
+nterm	Kluyveromyces lactis	Cryptococcus neoformans	20.58823529411765	170	distinto linaje
+nterm	Kluyveromyces lactis	Ustilago maydis	24.409448818897637	127	distinto linaje
+nterm	Kluyveromyces lactis	Pleurotus ostreatus	13.768115942028986	138	distinto linaje
+nterm	Kluyveromyces lactis	Rhizopus delemar (G6F50_004380)	23.80952380952381	42	distinto linaje
+nterm	Kluyveromyces lactis	Rhizopus delemar (G6F50_004275)	15.0	80	distinto linaje
+nterm	Kluyveromyces lactis	Zymoseptoria tritici	20.625	160	distinto linaje
+nterm	Kluyveromyces lactis	Puccinia graminis	25.925925925925927	135	distinto linaje
+nterm	Kluyveromyces lactis	Candida glabrata	36.12903225806452	155	mismo linaje
+nterm	Yarrowia lipolytica	Komagataella phaffii	24.793388429752067	121	mismo linaje
+nterm	Yarrowia lipolytica	Schizosaccharomyces pombe	20.54794520547945	73	distinto linaje
+nterm	Yarrowia lipolytica	Aspergillus nidulans	21.11111111111111	180	distinto linaje
+nterm	Yarrowia lipolytica	Neurospora crassa	21.604938271604937	162	distinto linaje
+nterm	Yarrowia lipolytica	Magnaporthe oryzae	24.11764705882353	170	distinto linaje
+nterm	Yarrowia lipolytica	Fusarium graminearum	23.837209302325583	172	distinto linaje
+nterm	Yarrowia lipolytica	Botrytis cinerea	24.725274725274726	182	distinto linaje
+nterm	Yarrowia lipolytica	Cryptococcus neoformans	14.027149321266968	221	distinto linaje
+nterm	Yarrowia lipolytica	Ustilago maydis	17.088607594936708	158	distinto linaje
+nterm	Yarrowia lipolytica	Pleurotus ostreatus	18.902439024390244	164	distinto linaje
+nterm	Yarrowia lipolytica	Rhizopus delemar (G6F50_004380)	16.9811320754717	53	distinto linaje
+nterm	Yarrowia lipolytica	Rhizopus delemar (G6F50_004275)	20.833333333333332	96	distinto linaje
+nterm	Yarrowia lipolytica	Zymoseptoria tritici	19.576719576719576	189	distinto linaje
+nterm	Yarrowia lipolytica	Puccinia graminis	19.047619047619047	168	distinto linaje
+nterm	Yarrowia lipolytica	Candida glabrata	20.73170731707317	164	mismo linaje
+nterm	Komagataella phaffii	Schizosaccharomyces pombe	18.333333333333332	60	distinto linaje
+nterm	Komagataella phaffii	Aspergillus nidulans	22.950819672131146	122	distinto linaje
+nterm	Komagataella phaffii	Neurospora crassa	24.56140350877193	114	distinto linaje
+nterm	Komagataella phaffii	Magnaporthe oryzae	29.20353982300885	113	distinto linaje
+nterm	Komagataella phaffii	Fusarium graminearum	26.724137931034484	116	distinto linaje
+nterm	Komagataella phaffii	Botrytis cinerea	26.050420168067227	119	distinto linaje
+nterm	Komagataella phaffii	Cryptococcus neoformans	20.14388489208633	139	distinto linaje
+nterm	Komagataella phaffii	Ustilago maydis	20.87912087912088	91	distinto linaje
+nterm	Komagataella phaffii	Pleurotus ostreatus	11.206896551724139	116	distinto linaje
+nterm	Komagataella phaffii	Rhizopus delemar (G6F50_004380)	26.470588235294116	34	distinto linaje
+nterm	Komagataella phaffii	Rhizopus delemar (G6F50_004275)	14.705882352941176	68	distinto linaje
+nterm	Komagataella phaffii	Zymoseptoria tritici	26.050420168067227	119	distinto linaje
+nterm	Komagataella phaffii	Puccinia graminis	22.52252252252252	111	distinto linaje
+nterm	Komagataella phaffii	Candida glabrata	24.770642201834864	109	mismo linaje
+nterm	Schizosaccharomyces pombe	Aspergillus nidulans	21.73913043478261	69	distinto linaje
+nterm	Schizosaccharomyces pombe	Neurospora crassa	27.272727272727273	66	distinto linaje
+nterm	Schizosaccharomyces pombe	Magnaporthe oryzae	25.714285714285715	70	distinto linaje
+nterm	Schizosaccharomyces pombe	Fusarium graminearum	24.285714285714285	70	distinto linaje
+nterm	Schizosaccharomyces pombe	Botrytis cinerea	25.714285714285715	70	distinto linaje
+nterm	Schizosaccharomyces pombe	Cryptococcus neoformans	18.181818181818183	77	distinto linaje
+nterm	Schizosaccharomyces pombe	Ustilago maydis	18.367346938775512	49	distinto linaje
+nterm	Schizosaccharomyces pombe	Pleurotus ostreatus	22.36842105263158	76	distinto linaje
+nterm	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004380)	16.27906976744186	43	distinto linaje
+nterm	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004275)	19.148936170212767	47	distinto linaje
+nterm	Schizosaccharomyces pombe	Zymoseptoria tritici	24.285714285714285	70	distinto linaje
+nterm	Schizosaccharomyces pombe	Puccinia graminis	14.705882352941176	68	distinto linaje
+nterm	Schizosaccharomyces pombe	Candida glabrata	16.176470588235293	68	distinto linaje
+nterm	Aspergillus nidulans	Neurospora crassa	52.54237288135593	177	mismo linaje
+nterm	Aspergillus nidulans	Magnaporthe oryzae	49.72375690607735	181	mismo linaje
+nterm	Aspergillus nidulans	Fusarium graminearum	51.891891891891895	185	mismo linaje
+nterm	Aspergillus nidulans	Botrytis cinerea	55.208333333333336	192	mismo linaje
+nterm	Aspergillus nidulans	Cryptococcus neoformans	20.3125	192	distinto linaje
+nterm	Aspergillus nidulans	Ustilago maydis	21.52777777777778	144	distinto linaje
+nterm	Aspergillus nidulans	Pleurotus ostreatus	21.192052980132452	151	distinto linaje
+nterm	Aspergillus nidulans	Rhizopus delemar (G6F50_004380)	22.916666666666668	48	distinto linaje
+nterm	Aspergillus nidulans	Rhizopus delemar (G6F50_004275)	22.33009708737864	103	distinto linaje
+nterm	Aspergillus nidulans	Zymoseptoria tritici	45.68527918781726	197	mismo linaje
+nterm	Aspergillus nidulans	Puccinia graminis	18.51851851851852	162	distinto linaje
+nterm	Aspergillus nidulans	Candida glabrata	14.634146341463415	164	distinto linaje
+nterm	Neurospora crassa	Magnaporthe oryzae	61.79245283018868	212	mismo linaje
+nterm	Neurospora crassa	Fusarium graminearum	65.72769953051643	213	mismo linaje
+nterm	Neurospora crassa	Botrytis cinerea	65.38461538461539	208	mismo linaje
+nterm	Neurospora crassa	Cryptococcus neoformans	25.13368983957219	187	distinto linaje
+nterm	Neurospora crassa	Ustilago maydis	20.0	130	distinto linaje
+nterm	Neurospora crassa	Pleurotus ostreatus	23.18840579710145	138	distinto linaje
+nterm	Neurospora crassa	Rhizopus delemar (G6F50_004380)	32.5	40	distinto linaje
+nterm	Neurospora crassa	Rhizopus delemar (G6F50_004275)	21.21212121212121	99	distinto linaje
+nterm	Neurospora crassa	Zymoseptoria tritici	54.74860335195531	179	mismo linaje
+nterm	Neurospora crassa	Puccinia graminis	18.79194630872483	149	distinto linaje
+nterm	Neurospora crassa	Candida glabrata	18.620689655172413	145	distinto linaje
 nterm	Magnaporthe oryzae	Fusarium graminearum	74.88584474885845	219	mismo linaje
 nterm	Magnaporthe oryzae	Botrytis cinerea	65.88785046728972	214	mismo linaje
-nterm	Magnaporthe oryzae	Cryptococcus neoformans	26.540284360189574	211	distinto linaje
-nterm	Magnaporthe oryzae	Ustilago maydis	21.153846153846153	156	distinto linaje
-nterm	Magnaporthe oryzae	Pleurotus ostreatus	20.121951219512194	164	distinto linaje
+nterm	Magnaporthe oryzae	Cryptococcus neoformans	23.4375	192	distinto linaje
+nterm	Magnaporthe oryzae	Ustilago maydis	16.666666666666668	138	distinto linaje
+nterm	Magnaporthe oryzae	Pleurotus ostreatus	26.24113475177305	141	distinto linaje
+nterm	Magnaporthe oryzae	Rhizopus delemar (G6F50_004380)	22.916666666666668	48	distinto linaje
+nterm	Magnaporthe oryzae	Rhizopus delemar (G6F50_004275)	19.607843137254903	102	distinto linaje
+nterm	Magnaporthe oryzae	Zymoseptoria tritici	51.630434782608695	184	mismo linaje
+nterm	Magnaporthe oryzae	Puccinia graminis	18.125	160	distinto linaje
+nterm	Magnaporthe oryzae	Candida glabrata	19.727891156462587	147	distinto linaje
 nterm	Fusarium graminearum	Botrytis cinerea	69.5852534562212	217	mismo linaje
-nterm	Fusarium graminearum	Cryptococcus neoformans	24.056603773584907	212	distinto linaje
-nterm	Fusarium graminearum	Ustilago maydis	22.29299363057325	157	distinto linaje
-nterm	Fusarium graminearum	Pleurotus ostreatus	17.261904761904763	168	distinto linaje
-nterm	Botrytis cinerea	Cryptococcus neoformans	26.108374384236452	203	distinto linaje
-nterm	Botrytis cinerea	Ustilago maydis	21.019108280254777	157	distinto linaje
-nterm	Botrytis cinerea	Pleurotus ostreatus	17.964071856287426	167	distinto linaje
-nterm	Cryptococcus neoformans	Ustilago maydis	24.2603550295858	169	mismo linaje
-nterm	Cryptococcus neoformans	Pleurotus ostreatus	18.75	176	mismo linaje
-nterm	Ustilago maydis	Pleurotus ostreatus	15.09433962264151	159	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Saccharomyces cerevisiae (MKK2)	20.161290322580644	124	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Candida albicans	22.22222222222222	117	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Kluyveromyces lactis	23.076923076923077	130	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Yarrowia lipolytica	17.21311475409836	122	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Komagataella phaffii	15.730337078651685	89	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Schizosaccharomyces pombe	23.91304347826087	46	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	17.56756756756757	148	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Neurospora crassa	16.52173913043478	115	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	17.5	120	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	19.29824561403509	114	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	17.123287671232877	146	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Cryptococcus neoformans	21.73913043478261	184	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Ustilago maydis	11.688311688311689	77	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK1)	Pleurotus ostreatus	16.037735849056602	106	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Candida albicans	12.244897959183673	98	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Kluyveromyces lactis	18.51851851851852	135	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Yarrowia lipolytica	11.03448275862069	145	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Komagataella phaffii	18.27956989247312	93	mismo linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Schizosaccharomyces pombe	12.67605633802817	71	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Aspergillus nidulans	16.923076923076923	130	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Neurospora crassa	13.571428571428571	140	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Magnaporthe oryzae	11.949685534591195	159	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Fusarium graminearum	17.757009345794394	107	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Botrytis cinerea	16.037735849056602	106	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Cryptococcus neoformans	19.333333333333332	150	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Ustilago maydis	10.526315789473685	57	distinto linaje
-nterm_barajado	Saccharomyces cerevisiae (MKK2)	Pleurotus ostreatus	17.391304347826086	92	distinto linaje
-nterm_barajado	Candida albicans	Kluyveromyces lactis	19.148936170212767	94	mismo linaje
-nterm_barajado	Candida albicans	Yarrowia lipolytica	15.09433962264151	106	mismo linaje
-nterm_barajado	Candida albicans	Komagataella phaffii	19.387755102040817	98	mismo linaje
-nterm_barajado	Candida albicans	Schizosaccharomyces pombe	18.75	16	distinto linaje
-nterm_barajado	Candida albicans	Aspergillus nidulans	25.263157894736842	95	distinto linaje
-nterm_barajado	Candida albicans	Neurospora crassa	16.049382716049383	81	distinto linaje
-nterm_barajado	Candida albicans	Magnaporthe oryzae	18.181818181818183	88	distinto linaje
-nterm_barajado	Candida albicans	Fusarium graminearum	18.3206106870229	131	distinto linaje
-nterm_barajado	Candida albicans	Botrytis cinerea	16.822429906542055	107	distinto linaje
-nterm_barajado	Candida albicans	Cryptococcus neoformans	19.23076923076923	130	distinto linaje
-nterm_barajado	Candida albicans	Ustilago maydis	12.76595744680851	94	distinto linaje
-nterm_barajado	Candida albicans	Pleurotus ostreatus	12.222222222222221	90	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Yarrowia lipolytica	18.01801801801802	111	mismo linaje
-nterm_barajado	Kluyveromyces lactis	Komagataella phaffii	18.181818181818183	77	mismo linaje
-nterm_barajado	Kluyveromyces lactis	Schizosaccharomyces pombe	16.923076923076923	65	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Aspergillus nidulans	20.833333333333332	120	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Neurospora crassa	23.30827067669173	133	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Magnaporthe oryzae	23.47826086956522	115	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Fusarium graminearum	7.777777777777778	90	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Botrytis cinerea	20.408163265306122	98	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Cryptococcus neoformans	18.91891891891892	148	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Ustilago maydis	17.741935483870968	62	distinto linaje
-nterm_barajado	Kluyveromyces lactis	Pleurotus ostreatus	15.217391304347826	92	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Komagataella phaffii	15.447154471544716	123	mismo linaje
-nterm_barajado	Yarrowia lipolytica	Schizosaccharomyces pombe	12.280701754385966	57	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Aspergillus nidulans	13.043478260869565	115	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Neurospora crassa	20.88607594936709	158	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Magnaporthe oryzae	13.333333333333334	135	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Fusarium graminearum	13.333333333333334	120	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Botrytis cinerea	16.23931623931624	117	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Cryptococcus neoformans	17.088607594936708	158	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Ustilago maydis	25.806451612903224	62	distinto linaje
-nterm_barajado	Yarrowia lipolytica	Pleurotus ostreatus	18.88888888888889	90	distinto linaje
-nterm_barajado	Komagataella phaffii	Schizosaccharomyces pombe	33.333333333333336	21	distinto linaje
-nterm_barajado	Komagataella phaffii	Aspergillus nidulans	20.77922077922078	77	distinto linaje
-nterm_barajado	Komagataella phaffii	Neurospora crassa	15.555555555555555	90	distinto linaje
-nterm_barajado	Komagataella phaffii	Magnaporthe oryzae	20.0	75	distinto linaje
-nterm_barajado	Komagataella phaffii	Fusarium graminearum	17.24137931034483	116	distinto linaje
-nterm_barajado	Komagataella phaffii	Botrytis cinerea	20.77922077922078	77	distinto linaje
-nterm_barajado	Komagataella phaffii	Cryptococcus neoformans	19.51219512195122	123	distinto linaje
-nterm_barajado	Komagataella phaffii	Ustilago maydis	24.59016393442623	61	distinto linaje
-nterm_barajado	Komagataella phaffii	Pleurotus ostreatus	21.73913043478261	69	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Aspergillus nidulans	10.714285714285714	56	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Neurospora crassa	6.329113924050633	79	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Magnaporthe oryzae	19.17808219178082	73	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Fusarium graminearum	8.333333333333334	24	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Botrytis cinerea	12.5	32	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Cryptococcus neoformans	12.195121951219512	41	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Ustilago maydis	7.142857142857143	14	distinto linaje
-nterm_barajado	Schizosaccharomyces pombe	Pleurotus ostreatus	17.24137931034483	29	distinto linaje
-nterm_barajado	Aspergillus nidulans	Neurospora crassa	24.031007751937985	129	mismo linaje
-nterm_barajado	Aspergillus nidulans	Magnaporthe oryzae	20.17543859649123	114	mismo linaje
-nterm_barajado	Aspergillus nidulans	Fusarium graminearum	21.359223300970875	103	mismo linaje
-nterm_barajado	Aspergillus nidulans	Botrytis cinerea	22.608695652173914	115	mismo linaje
-nterm_barajado	Aspergillus nidulans	Cryptococcus neoformans	23.89937106918239	159	distinto linaje
-nterm_barajado	Aspergillus nidulans	Ustilago maydis	25.0	80	distinto linaje
-nterm_barajado	Aspergillus nidulans	Pleurotus ostreatus	19.047619047619047	84	distinto linaje
-nterm_barajado	Neurospora crassa	Magnaporthe oryzae	23.2	125	mismo linaje
-nterm_barajado	Neurospora crassa	Fusarium graminearum	17.647058823529413	102	mismo linaje
-nterm_barajado	Neurospora crassa	Botrytis cinerea	25.84269662921348	89	mismo linaje
-nterm_barajado	Neurospora crassa	Cryptococcus neoformans	18.045112781954888	133	distinto linaje
-nterm_barajado	Neurospora crassa	Ustilago maydis	30.357142857142858	56	distinto linaje
-nterm_barajado	Neurospora crassa	Pleurotus ostreatus	21.21212121212121	66	distinto linaje
-nterm_barajado	Magnaporthe oryzae	Fusarium graminearum	16.666666666666668	96	mismo linaje
-nterm_barajado	Magnaporthe oryzae	Botrytis cinerea	15.2	125	mismo linaje
-nterm_barajado	Magnaporthe oryzae	Cryptococcus neoformans	23.880597014925375	134	distinto linaje
-nterm_barajado	Magnaporthe oryzae	Ustilago maydis	23.728813559322035	59	distinto linaje
-nterm_barajado	Magnaporthe oryzae	Pleurotus ostreatus	22.105263157894736	95	distinto linaje
-nterm_barajado	Fusarium graminearum	Botrytis cinerea	13.223140495867769	121	mismo linaje
-nterm_barajado	Fusarium graminearum	Cryptococcus neoformans	20.46783625730994	171	distinto linaje
-nterm_barajado	Fusarium graminearum	Ustilago maydis	26.19047619047619	126	distinto linaje
-nterm_barajado	Fusarium graminearum	Pleurotus ostreatus	26.119402985074625	134	distinto linaje
-nterm_barajado	Botrytis cinerea	Cryptococcus neoformans	28.14070351758794	199	distinto linaje
-nterm_barajado	Botrytis cinerea	Ustilago maydis	21.008403361344538	119	distinto linaje
-nterm_barajado	Botrytis cinerea	Pleurotus ostreatus	20.97902097902098	143	distinto linaje
-nterm_barajado	Cryptococcus neoformans	Ustilago maydis	25.28735632183908	174	mismo linaje
-nterm_barajado	Cryptococcus neoformans	Pleurotus ostreatus	19.463087248322147	149	mismo linaje
-nterm_barajado	Ustilago maydis	Pleurotus ostreatus	18.47826086956522	92	mismo linaje
+nterm	Fusarium graminearum	Cryptococcus neoformans	24.615384615384617	195	distinto linaje
+nterm	Fusarium graminearum	Ustilago maydis	17.985611510791365	139	distinto linaje
+nterm	Fusarium graminearum	Pleurotus ostreatus	23.61111111111111	144	distinto linaje
+nterm	Fusarium graminearum	Rhizopus delemar (G6F50_004380)	25.0	48	distinto linaje
+nterm	Fusarium graminearum	Rhizopus delemar (G6F50_004275)	20.192307692307693	104	distinto linaje
+nterm	Fusarium graminearum	Zymoseptoria tritici	53.475935828877006	187	mismo linaje
+nterm	Fusarium graminearum	Puccinia graminis	20.253164556962027	158	distinto linaje
+nterm	Fusarium graminearum	Candida glabrata	21.333333333333332	150	distinto linaje
+nterm	Botrytis cinerea	Cryptococcus neoformans	22.33502538071066	197	distinto linaje
+nterm	Botrytis cinerea	Ustilago maydis	14.864864864864865	148	distinto linaje
+nterm	Botrytis cinerea	Pleurotus ostreatus	23.376623376623378	154	distinto linaje
+nterm	Botrytis cinerea	Rhizopus delemar (G6F50_004380)	20.833333333333332	48	distinto linaje
+nterm	Botrytis cinerea	Rhizopus delemar (G6F50_004275)	24.271844660194176	103	distinto linaje
+nterm	Botrytis cinerea	Zymoseptoria tritici	55.32994923857868	197	mismo linaje
+nterm	Botrytis cinerea	Puccinia graminis	18.51851851851852	162	distinto linaje
+nterm	Botrytis cinerea	Candida glabrata	19.375	160	distinto linaje
+nterm	Cryptococcus neoformans	Ustilago maydis	22.63157894736842	190	mismo linaje
+nterm	Cryptococcus neoformans	Pleurotus ostreatus	21.951219512195124	164	mismo linaje
+nterm	Cryptococcus neoformans	Rhizopus delemar (G6F50_004380)	19.642857142857142	56	distinto linaje
+nterm	Cryptococcus neoformans	Rhizopus delemar (G6F50_004275)	16.037735849056602	106	distinto linaje
+nterm	Cryptococcus neoformans	Zymoseptoria tritici	20.304568527918782	197	distinto linaje
+nterm	Cryptococcus neoformans	Puccinia graminis	14.018691588785046	214	mismo linaje
+nterm	Cryptococcus neoformans	Candida glabrata	17.682926829268293	164	distinto linaje
+nterm	Ustilago maydis	Pleurotus ostreatus	13.432835820895523	134	mismo linaje
+nterm	Ustilago maydis	Rhizopus delemar (G6F50_004380)	35.714285714285715	42	distinto linaje
+nterm	Ustilago maydis	Rhizopus delemar (G6F50_004275)	12.631578947368421	95	distinto linaje
+nterm	Ustilago maydis	Zymoseptoria tritici	18.0	150	distinto linaje
+nterm	Ustilago maydis	Puccinia graminis	20.652173913043477	184	mismo linaje
+nterm	Ustilago maydis	Candida glabrata	27.131782945736433	129	distinto linaje
+nterm	Pleurotus ostreatus	Rhizopus delemar (G6F50_004380)	15.909090909090908	44	distinto linaje
+nterm	Pleurotus ostreatus	Rhizopus delemar (G6F50_004275)	17.77777777777778	90	distinto linaje
+nterm	Pleurotus ostreatus	Zymoseptoria tritici	22.29299363057325	157	distinto linaje
+nterm	Pleurotus ostreatus	Puccinia graminis	16.556291390728475	151	mismo linaje
+nterm	Pleurotus ostreatus	Candida glabrata	15.686274509803921	153	distinto linaje
+nterm	Rhizopus delemar (G6F50_004380)	Rhizopus delemar (G6F50_004275)	21.875	32	mismo linaje
+nterm	Rhizopus delemar (G6F50_004380)	Zymoseptoria tritici	22.916666666666668	48	distinto linaje
+nterm	Rhizopus delemar (G6F50_004380)	Puccinia graminis	19.607843137254903	51	distinto linaje
+nterm	Rhizopus delemar (G6F50_004380)	Candida glabrata	22.5	40	distinto linaje
+nterm	Rhizopus delemar (G6F50_004275)	Zymoseptoria tritici	19.41747572815534	103	distinto linaje
+nterm	Rhizopus delemar (G6F50_004275)	Puccinia graminis	19.587628865979383	97	distinto linaje
+nterm	Rhizopus delemar (G6F50_004275)	Candida glabrata	14.942528735632184	87	distinto linaje
+nterm	Zymoseptoria tritici	Puccinia graminis	17.46987951807229	166	distinto linaje
+nterm	Zymoseptoria tritici	Candida glabrata	18.823529411764707	170	distinto linaje
+nterm	Puccinia graminis	Candida glabrata	19.863013698630137	146	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Saccharomyces cerevisiae (MKK2)	17.985611510791365	139	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Candida albicans	15.74074074074074	108	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Kluyveromyces lactis	20.8	125	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Yarrowia lipolytica	11.875	160	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Komagataella phaffii	18.64406779661017	118	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Schizosaccharomyces pombe	14.285714285714286	63	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Aspergillus nidulans	16.31205673758865	141	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Neurospora crassa	14.880952380952381	168	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Magnaporthe oryzae	20.0	170	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Fusarium graminearum	17.391304347826086	161	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Botrytis cinerea	14.012738853503185	157	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Cryptococcus neoformans	13.5	200	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Ustilago maydis	19.594594594594593	148	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Pleurotus ostreatus	18.6046511627907	129	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004380)	13.20754716981132	53	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Rhizopus delemar (G6F50_004275)	20.28985507246377	69	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Zymoseptoria tritici	13.333333333333334	150	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Puccinia graminis	17.94871794871795	195	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK1)	Candida glabrata	15.88785046728972	107	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Candida albicans	13.445378151260504	119	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Kluyveromyces lactis	15.267175572519085	131	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Yarrowia lipolytica	10.344827586206897	174	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Komagataella phaffii	24.576271186440678	118	mismo linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Schizosaccharomyces pombe	18.055555555555557	72	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Aspergillus nidulans	14.473684210526315	152	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Neurospora crassa	13.66906474820144	139	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Magnaporthe oryzae	14.035087719298245	114	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Fusarium graminearum	15.686274509803921	153	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Botrytis cinerea	14.285714285714286	154	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Cryptococcus neoformans	13.013698630136986	146	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Ustilago maydis	10.416666666666666	144	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Pleurotus ostreatus	16.071428571428573	112	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004380)	24.528301886792452	53	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Rhizopus delemar (G6F50_004275)	16.666666666666668	90	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Zymoseptoria tritici	15.862068965517242	145	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Puccinia graminis	16.233766233766232	154	distinto linaje
+nterm_barajado	Saccharomyces cerevisiae (MKK2)	Candida glabrata	19.642857142857142	112	mismo linaje
+nterm_barajado	Candida albicans	Kluyveromyces lactis	16.27906976744186	129	mismo linaje
+nterm_barajado	Candida albicans	Yarrowia lipolytica	13.043478260869565	115	mismo linaje
+nterm_barajado	Candida albicans	Komagataella phaffii	18.42105263157895	76	mismo linaje
+nterm_barajado	Candida albicans	Schizosaccharomyces pombe	17.02127659574468	47	distinto linaje
+nterm_barajado	Candida albicans	Aspergillus nidulans	18.11023622047244	127	distinto linaje
+nterm_barajado	Candida albicans	Neurospora crassa	12.195121951219512	123	distinto linaje
+nterm_barajado	Candida albicans	Magnaporthe oryzae	18.94736842105263	95	distinto linaje
+nterm_barajado	Candida albicans	Fusarium graminearum	12.598425196850394	127	distinto linaje
+nterm_barajado	Candida albicans	Botrytis cinerea	8.695652173913043	138	distinto linaje
+nterm_barajado	Candida albicans	Cryptococcus neoformans	13.47517730496454	141	distinto linaje
+nterm_barajado	Candida albicans	Ustilago maydis	11.643835616438356	146	distinto linaje
+nterm_barajado	Candida albicans	Pleurotus ostreatus	13.157894736842104	114	distinto linaje
+nterm_barajado	Candida albicans	Rhizopus delemar (G6F50_004380)	14.285714285714286	42	distinto linaje
+nterm_barajado	Candida albicans	Rhizopus delemar (G6F50_004275)	16.0	75	distinto linaje
+nterm_barajado	Candida albicans	Zymoseptoria tritici	14.545454545454545	110	distinto linaje
+nterm_barajado	Candida albicans	Puccinia graminis	15.068493150684931	146	distinto linaje
+nterm_barajado	Candida albicans	Candida glabrata	10.4	125	mismo linaje
+nterm_barajado	Kluyveromyces lactis	Yarrowia lipolytica	15.267175572519085	131	mismo linaje
+nterm_barajado	Kluyveromyces lactis	Komagataella phaffii	24.137931034482758	87	mismo linaje
+nterm_barajado	Kluyveromyces lactis	Schizosaccharomyces pombe	17.647058823529413	51	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Aspergillus nidulans	16.0	125	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Neurospora crassa	13.86861313868613	137	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Magnaporthe oryzae	16.80672268907563	119	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Fusarium graminearum	16.216216216216218	148	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Botrytis cinerea	12.142857142857142	140	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Cryptococcus neoformans	12.903225806451612	155	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Ustilago maydis	12.666666666666666	150	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Pleurotus ostreatus	14.52991452991453	117	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Rhizopus delemar (G6F50_004380)	19.047619047619047	42	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Rhizopus delemar (G6F50_004275)	18.47826086956522	92	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Zymoseptoria tritici	14.516129032258064	124	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Puccinia graminis	18.012422360248447	161	distinto linaje
+nterm_barajado	Kluyveromyces lactis	Candida glabrata	16.19047619047619	105	mismo linaje
+nterm_barajado	Yarrowia lipolytica	Komagataella phaffii	17.355371900826448	121	mismo linaje
+nterm_barajado	Yarrowia lipolytica	Schizosaccharomyces pombe	24.615384615384617	65	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Aspergillus nidulans	14.084507042253522	142	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Neurospora crassa	14.074074074074074	135	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Magnaporthe oryzae	14.492753623188406	138	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Fusarium graminearum	16.666666666666668	150	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Botrytis cinerea	12.269938650306749	163	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Cryptococcus neoformans	16.56050955414013	157	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Ustilago maydis	14.084507042253522	142	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Pleurotus ostreatus	13.793103448275861	116	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Rhizopus delemar (G6F50_004380)	5.660377358490566	53	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Rhizopus delemar (G6F50_004275)	10.714285714285714	84	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Zymoseptoria tritici	14.56953642384106	151	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Puccinia graminis	11.180124223602485	161	distinto linaje
+nterm_barajado	Yarrowia lipolytica	Candida glabrata	18.91891891891892	111	mismo linaje
+nterm_barajado	Komagataella phaffii	Schizosaccharomyces pombe	19.148936170212767	47	distinto linaje
+nterm_barajado	Komagataella phaffii	Aspergillus nidulans	21.21212121212121	99	distinto linaje
+nterm_barajado	Komagataella phaffii	Neurospora crassa	16.3265306122449	98	distinto linaje
+nterm_barajado	Komagataella phaffii	Magnaporthe oryzae	22.471910112359552	89	distinto linaje
+nterm_barajado	Komagataella phaffii	Fusarium graminearum	16.0	100	distinto linaje
+nterm_barajado	Komagataella phaffii	Botrytis cinerea	13.223140495867769	121	distinto linaje
+nterm_barajado	Komagataella phaffii	Cryptococcus neoformans	16.153846153846153	130	distinto linaje
+nterm_barajado	Komagataella phaffii	Ustilago maydis	15.625	96	distinto linaje
+nterm_barajado	Komagataella phaffii	Pleurotus ostreatus	20.0	75	distinto linaje
+nterm_barajado	Komagataella phaffii	Rhizopus delemar (G6F50_004380)	6.521739130434782	46	distinto linaje
+nterm_barajado	Komagataella phaffii	Rhizopus delemar (G6F50_004275)	20.689655172413794	58	distinto linaje
+nterm_barajado	Komagataella phaffii	Zymoseptoria tritici	21.21212121212121	99	distinto linaje
+nterm_barajado	Komagataella phaffii	Puccinia graminis	14.87603305785124	121	distinto linaje
+nterm_barajado	Komagataella phaffii	Candida glabrata	17.5	80	mismo linaje
+nterm_barajado	Schizosaccharomyces pombe	Aspergillus nidulans	8.16326530612245	49	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Neurospora crassa	14.545454545454545	55	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Magnaporthe oryzae	15.384615384615385	39	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Fusarium graminearum	16.666666666666668	54	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Botrytis cinerea	9.375	64	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Cryptococcus neoformans	18.64406779661017	59	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Ustilago maydis	18.867924528301888	53	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Pleurotus ostreatus	20.454545454545453	44	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004380)	14.705882352941176	34	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Rhizopus delemar (G6F50_004275)	28.571428571428573	14	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Zymoseptoria tritici	17.94871794871795	39	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Puccinia graminis	14.516129032258064	62	distinto linaje
+nterm_barajado	Schizosaccharomyces pombe	Candida glabrata	22.413793103448278	58	distinto linaje
+nterm_barajado	Aspergillus nidulans	Neurospora crassa	13.422818791946309	149	mismo linaje
+nterm_barajado	Aspergillus nidulans	Magnaporthe oryzae	17.6	125	mismo linaje
+nterm_barajado	Aspergillus nidulans	Fusarium graminearum	16.455696202531644	158	mismo linaje
+nterm_barajado	Aspergillus nidulans	Botrytis cinerea	16.56050955414013	157	mismo linaje
+nterm_barajado	Aspergillus nidulans	Cryptococcus neoformans	14.814814814814815	162	distinto linaje
+nterm_barajado	Aspergillus nidulans	Ustilago maydis	15.151515151515152	165	distinto linaje
+nterm_barajado	Aspergillus nidulans	Pleurotus ostreatus	15.625	128	distinto linaje
+nterm_barajado	Aspergillus nidulans	Rhizopus delemar (G6F50_004380)	10.204081632653061	49	distinto linaje
+nterm_barajado	Aspergillus nidulans	Rhizopus delemar (G6F50_004275)	15.853658536585366	82	distinto linaje
+nterm_barajado	Aspergillus nidulans	Zymoseptoria tritici	20.52980132450331	151	mismo linaje
+nterm_barajado	Aspergillus nidulans	Puccinia graminis	19.51219512195122	164	distinto linaje
+nterm_barajado	Aspergillus nidulans	Candida glabrata	19.2	125	distinto linaje
+nterm_barajado	Neurospora crassa	Magnaporthe oryzae	15.853658536585366	164	mismo linaje
+nterm_barajado	Neurospora crassa	Fusarium graminearum	18.023255813953487	172	mismo linaje
+nterm_barajado	Neurospora crassa	Botrytis cinerea	15.662650602409638	166	mismo linaje
+nterm_barajado	Neurospora crassa	Cryptococcus neoformans	17.766497461928935	197	distinto linaje
+nterm_barajado	Neurospora crassa	Ustilago maydis	14.201183431952662	169	distinto linaje
+nterm_barajado	Neurospora crassa	Pleurotus ostreatus	15.827338129496402	139	distinto linaje
+nterm_barajado	Neurospora crassa	Rhizopus delemar (G6F50_004380)	18.181818181818183	44	distinto linaje
+nterm_barajado	Neurospora crassa	Rhizopus delemar (G6F50_004275)	18.47826086956522	92	distinto linaje
+nterm_barajado	Neurospora crassa	Zymoseptoria tritici	18.29268292682927	164	mismo linaje
+nterm_barajado	Neurospora crassa	Puccinia graminis	16.417910447761194	201	distinto linaje
+nterm_barajado	Neurospora crassa	Candida glabrata	13.821138211382113	123	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Fusarium graminearum	15.2317880794702	151	mismo linaje
+nterm_barajado	Magnaporthe oryzae	Botrytis cinerea	20.13888888888889	144	mismo linaje
+nterm_barajado	Magnaporthe oryzae	Cryptococcus neoformans	16.42512077294686	207	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Ustilago maydis	14.705882352941176	136	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Pleurotus ostreatus	17.272727272727273	110	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Rhizopus delemar (G6F50_004380)	27.586206896551722	29	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Rhizopus delemar (G6F50_004275)	17.5	80	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Zymoseptoria tritici	20.987654320987655	162	mismo linaje
+nterm_barajado	Magnaporthe oryzae	Puccinia graminis	13.66120218579235	183	distinto linaje
+nterm_barajado	Magnaporthe oryzae	Candida glabrata	22.61904761904762	84	distinto linaje
+nterm_barajado	Fusarium graminearum	Botrytis cinerea	12.941176470588236	170	mismo linaje
+nterm_barajado	Fusarium graminearum	Cryptococcus neoformans	14.673913043478262	184	distinto linaje
+nterm_barajado	Fusarium graminearum	Ustilago maydis	17.714285714285715	175	distinto linaje
+nterm_barajado	Fusarium graminearum	Pleurotus ostreatus	19.444444444444443	144	distinto linaje
+nterm_barajado	Fusarium graminearum	Rhizopus delemar (G6F50_004380)	12.195121951219512	41	distinto linaje
+nterm_barajado	Fusarium graminearum	Rhizopus delemar (G6F50_004275)	25.53191489361702	94	distinto linaje
+nterm_barajado	Fusarium graminearum	Zymoseptoria tritici	18.023255813953487	172	mismo linaje
+nterm_barajado	Fusarium graminearum	Puccinia graminis	12.5	184	distinto linaje
+nterm_barajado	Fusarium graminearum	Candida glabrata	19.834710743801654	121	distinto linaje
+nterm_barajado	Botrytis cinerea	Cryptococcus neoformans	17.5	200	distinto linaje
+nterm_barajado	Botrytis cinerea	Ustilago maydis	16.11111111111111	180	distinto linaje
+nterm_barajado	Botrytis cinerea	Pleurotus ostreatus	18.571428571428573	140	distinto linaje
+nterm_barajado	Botrytis cinerea	Rhizopus delemar (G6F50_004380)	10.714285714285714	56	distinto linaje
+nterm_barajado	Botrytis cinerea	Rhizopus delemar (G6F50_004275)	17.171717171717173	99	distinto linaje
+nterm_barajado	Botrytis cinerea	Zymoseptoria tritici	16.149068322981368	161	mismo linaje
+nterm_barajado	Botrytis cinerea	Puccinia graminis	14.948453608247423	194	distinto linaje
+nterm_barajado	Botrytis cinerea	Candida glabrata	18.796992481203006	133	distinto linaje
+nterm_barajado	Cryptococcus neoformans	Ustilago maydis	14.973262032085561	187	mismo linaje
+nterm_barajado	Cryptococcus neoformans	Pleurotus ostreatus	17.75147928994083	169	mismo linaje
+nterm_barajado	Cryptococcus neoformans	Rhizopus delemar (G6F50_004380)	22.641509433962263	53	distinto linaje
+nterm_barajado	Cryptococcus neoformans	Rhizopus delemar (G6F50_004275)	21.0	100	distinto linaje
+nterm_barajado	Cryptococcus neoformans	Zymoseptoria tritici	17.22222222222222	180	distinto linaje
+nterm_barajado	Cryptococcus neoformans	Puccinia graminis	16.73469387755102	245	mismo linaje
+nterm_barajado	Cryptococcus neoformans	Candida glabrata	15.267175572519085	131	distinto linaje
+nterm_barajado	Ustilago maydis	Pleurotus ostreatus	15.92356687898089	157	mismo linaje
+nterm_barajado	Ustilago maydis	Rhizopus delemar (G6F50_004380)	14.285714285714286	42	distinto linaje
+nterm_barajado	Ustilago maydis	Rhizopus delemar (G6F50_004275)	14.705882352941176	102	distinto linaje
+nterm_barajado	Ustilago maydis	Zymoseptoria tritici	18.954248366013072	153	distinto linaje
+nterm_barajado	Ustilago maydis	Puccinia graminis	16.06217616580311	193	mismo linaje
+nterm_barajado	Ustilago maydis	Candida glabrata	12.76595744680851	141	distinto linaje
+nterm_barajado	Pleurotus ostreatus	Rhizopus delemar (G6F50_004380)	12.903225806451612	31	distinto linaje
+nterm_barajado	Pleurotus ostreatus	Rhizopus delemar (G6F50_004275)	14.285714285714286	84	distinto linaje
+nterm_barajado	Pleurotus ostreatus	Zymoseptoria tritici	22.48062015503876	129	distinto linaje
+nterm_barajado	Pleurotus ostreatus	Puccinia graminis	17.391304347826086	161	mismo linaje
+nterm_barajado	Pleurotus ostreatus	Candida glabrata	17.699115044247787	113	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004380)	Rhizopus delemar (G6F50_004275)	14.285714285714286	21	mismo linaje
+nterm_barajado	Rhizopus delemar (G6F50_004380)	Zymoseptoria tritici	17.647058823529413	34	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004380)	Puccinia graminis	19.607843137254903	51	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004380)	Candida glabrata	6.521739130434782	46	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004275)	Zymoseptoria tritici	13.402061855670103	97	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004275)	Puccinia graminis	17.346938775510203	98	distinto linaje
+nterm_barajado	Rhizopus delemar (G6F50_004275)	Candida glabrata	13.235294117647058	68	distinto linaje
+nterm_barajado	Zymoseptoria tritici	Puccinia graminis	15.568862275449101	167	distinto linaje
+nterm_barajado	Zymoseptoria tritici	Candida glabrata	18.26923076923077	104	distinto linaje
+nterm_barajado	Puccinia graminis	Candida glabrata	17.293233082706767	133	distinto linaje

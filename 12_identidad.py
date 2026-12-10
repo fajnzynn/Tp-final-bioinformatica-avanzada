@@ -36,6 +36,8 @@ def identidad(a, b):
         comparadas += 1
         if x == y:
             iguales += 1
+    if comparadas == 0:              # sin posiciones en común: identidad indefinida
+        return float("nan"), 0
     return 100 * iguales / comparadas, comparadas
 
 filas = []
@@ -47,6 +49,10 @@ for region in ["kinasa", "nterm", "nterm_barajado"]:
                       "identidad": ident, "comparadas": comp,"relacion": "mismo linaje" if linaje_de[r1.id] == linaje_de[r2.id] else "distinto linaje"})
 
 tabla = pd.DataFrame(filas)
+sin_solapamiento = tabla["identidad"].isna().sum()
+if sin_solapamiento:
+    print(f"ATENCIÓN: {sin_solapamiento} pares sin posiciones en común (identidad indefinida)")
+
 tabla.to_csv(f"resultados/identidad_{TAG}.tsv", sep="\t", index=False)
 print(len(tabla), "comparaciones")
 print(tabla.groupby("region")["identidad"].describe())

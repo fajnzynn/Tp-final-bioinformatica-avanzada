@@ -18,17 +18,20 @@ Flujo general:
 
 ## Resultados principales
 
-- Se identificó un ortólogo de Pbs2 en cada una de las 14 especies de hongos,
-  mediante un perfil HMM propio y un árbol de MAPKK con asignación automática
-  de subfamilias. *Y. lipolytica* carece de ortólogo de Ste7 en su proteoma.
-- El dominio kinasa de Pbs2 es conservado en largo (~260 aa), secuencia (>60 %
-  de identidad entre linajes) y estructura (pLDDT ~85).
-- El N-terminal varía en largo (170-417 aa), conserva secuencia solo entre
-  especies cercanas (entre linajes queda cerca del azar) y está predicho como
-  mayoritariamente desordenado.
-- Las Pezizomycotina presentan dos novedades propias del linaje: un loop
-  desordenado de ~35-45 aa insertado en el lóbulo N de la kinasa y un tramo
-  plegado adicional en el C-terminal.
+- Se identificaron las MAPKK de 14 hongos con un perfil HMM propio y se asignaron
+  a sus tres subfamilias (Pbs2, Ste7, Mkk1/2) con un árbol filogenético. El perfil
+  propio separa las 49 MAPKK del resto de las kinasas; el perfil genérico de Pfam
+  no lo logra. *Y. lipolytica* no tiene ortólogo de Ste7 en su proteoma.
+- Las tres subfamilias comparten una arquitectura: un dominio kinasa plegado y
+  conservado, y un N-terminal predicho como desordenado cuya secuencia, entre
+  linajes, queda cerca del nivel del azar.
+- Pbs2 y Mkk1/2 tienen un segmento plegado inmediatamente antes de la kinasa
+  (~20 aa), ausente en Ste7.
+- Pbs2 se distingue por el N-terminal más largo (mediana ~290 aa, contra ~215 en
+  Mkk1/2 y ~110 en Ste7) y por la kinasa más conservada entre linajes.
+- Las novedades propias de cada linaje (inserciones y extensiones) son siempre
+  regiones predichas como desordenadas, agregadas a un núcleo plegado conservado.
+
 
 ## Perspectivas
 
@@ -156,37 +159,22 @@ Los scripts se corren en orden desde la carpeta del proyecto, con el entorno act
    Aplica el corte de score, quita las accesiones de `excluir.txt`, escribe
    `resultados/mapkk.fasta` y genera el gráfico `resultados/scores_hmmsearch.png`.
 
-7. `./05_arbol.sh`
-   Alinea las MAPKK contra el perfil (`hmmalign --trim`), conserva solo las
-   columnas del modelo (`05_columnas_modelo.py`) y construye el árbol con
-   IQ-TREE. Genera `resultados/arbol_mapkk.treefile` y el reporte
-   `resultados/arbol_mapkk.iqtree`.
+**Pipeline completo** (con los proteomas ya descargados y curados, pasos 1-3):
 
-8. `python 06_analisis_arbol.py`
-   Asigna cada MAPKK a una subfamilia a partir del árbol y de `anclas.tsv`.
-   Genera `resultados/subfamilias.tsv`.
+    ./correr_todo.sh
 
-9. `python 07_extraer_pbs2.py`
-   Extrae las secuencias completas de los ortólogos de Pbs2 en
-   `resultados/pbs2.fasta`.
+Regenera todos los resultados desde la semilla. Todos los pasos con azar usan
+semilla fija (barajado: 42; IQ-TREE: 12345), así que dos corridas dan resultados
+idénticos.
 
-10. **Paso manual:** descargar el perfil Pkinase de Pfam (PF00069) desde InterPro
-    y guardarlo como `data/pfam/PF00069.hmm`.
+**Análisis por subfamilia** (pasos 07 a 15):
 
-11. `python 08_regiones_pbs2.py`
-    Ubica el dominio kinasa en cada Pbs2 y genera `resultados/regiones_pbs2.tsv`.
+    ./analizar_subfamilia.sh Pbs2      # también: Ste7, Mkk1/2
 
-12. `python 09_figura_arquitectura.py`
-    Genera `resultados/arquitectura_pbs2.png`.
-
-13. `python 10_cortar_regiones.py`
-    Separa el N-terminal y la kinasa de cada Pbs2 y alinea cada región con MAFFT.
-
-14. `python 11_control_barajado.py`
-    Baraja los N-terminales (`random.seed(42)`) y los alinea con el mismo método.
-
-15. `python 12_identidad.py`
-    Calcula la identidad entre pares por región y genera `resultados/identidad_pbs2.tsv`.
+Cada script del 07 al 15 acepta la subfamilia como argumento (por defecto, Pbs2)
+y escribe sus salidas con el nombre de la subfamilia (`regiones_pbs2.tsv`,
+`regiones_ste7.tsv`, ...). Para analizar otra subfamilia del árbol, alcanza con
+pasarla como argumento.
 
 16. `python 13_figura_identidad.py`
     Genera `resultados/identidad_pbs2.png`.
@@ -416,8 +404,7 @@ idéntica a la usada en el análisis.
   especies, con pocos tramos cortos de confianza baja a media. La excepción es
   *K. lactis*, con un tramo de pLDDT > 90 entre las posiciones −330 y −280
   respecto del inicio de la kinasa.
-- La región plegada comienza ~40 residuos antes del inicio del dominio
-  definido por Pfam, en prácticamente todas las especies.
+- Inmediatamente antes del dominio definido por Pfam hay un segmento plegado (mediana de 24 residuos consecutivos con pLDDT ≥ 70 en Pbs2)
 - Dentro de la kinasa hay una región de menor confianza común a todas las
   especies (alrededor de +150 a +175), compatible con el loop de activación.
 - La inserción de Pezizomycotina está predicha como desordenada, y la zona de
@@ -438,3 +425,33 @@ idéntica a la usada en el análisis.
 
 "La superposición estructural del dominio kinasa de F. graminearum y S. cerevisiae (PyMOL, super) da un RMSD de 0,55 Å sobre 189 carbonos alfa,
 entre modelos predichos".
+
+## Comparación entre subfamilias de MAPKK
+
+El análisis por regiones se repitió para Ste7 (13 especies; *Y. lipolytica* no
+tiene) y Mkk1/2 (15 proteínas; *S. cerevisiae* tiene MKK1 y MKK2, parálogos de la
+duplicación genómica).
+
+| | Pbs2 | Ste7 | Mkk1/2 |
+|---|---|---|---|
+| N-terminal, largo (mediana) | ~290 aa | ~110 aa | ~215 aa |
+| N-terminal, identidad entre linajes | 25 % | 26 % | 21 % |
+| N-terminal, identidad dentro del linaje | 37 % | 44 % | 24 % |
+| Azar (N-terminal barajado) | 17-18 % | 16-19 % | 18 % |
+| N-terminal, pLDDT / % desordenado | 42 / 79 % | 40 / 86 % | 40 / 86 % |
+| Kinasa, identidad entre linajes | 64 % | 54 % | 55 % |
+| Kinasa, pLDDT | 85 | 85 | 87 |
+| Segmento plegado previo a la kinasa | 24 aa | 6 aa | 19 aa |
+
+(medianas; segmento previo = residuos consecutivos con pLDDT ≥ 70 inmediatamente
+antes del dominio kinasa)
+
+**Novedades de linaje:** en Ste7, *C. albicans* y los tres basidiomicetes tienen
+una región desordenada dentro del lóbulo C de la kinasa (dominio de 300-315 aa), y
+las Pezizomycotina una extensión C-terminal desordenada de ~190 aa (excepto
+*M. oryzae*). En Mkk1/2, *U. maydis* tiene una extensión C-terminal desordenada
+de ~190 aa.
+
+**Limitaciones:** pocas especies por linaje (1 a 6) y N-terminales cortos en Ste7,
+que comparan menos posiciones. Diferencias de pocos puntos de identidad entre
+subfamilias no se consideran relevantes.

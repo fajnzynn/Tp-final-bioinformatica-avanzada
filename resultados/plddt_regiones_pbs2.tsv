@@ -46,3 +46,22 @@ Ustilago maydis	Ustilago maydis	A0A0D1CA86	cterm	77.86739130434783	0.23913043478
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	nterm	44.942470588235295	0.6941176470588235
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	kinasa	85.14436293436293	0.06563706563706563
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZY47	cterm	74.31673913043478	0.2826086956521739
+Rhizopus delemar	Rhizopus delemar (G6F50_005907)	A0A9P6Z3F2	nterm	50.50615384615385	0.6346153846153846
+Rhizopus delemar	Rhizopus delemar (G6F50_005907)	A0A9P6Z3F2	kinasa	85.01717131474103	0.05976095617529881
+Rhizopus delemar	Rhizopus delemar (G6F50_005907)	A0A9P6Z3F2	cterm	75.314375	0.16666666666666666
+Rhizopus delemar	Rhizopus delemar (G6F50_012731)	A0A9P7CHU1	nterm	46.5355303030303	0.696969696969697
+Rhizopus delemar	Rhizopus delemar (G6F50_012731)	A0A9P7CHU1	kinasa	86.08035856573704	0.055776892430278883
+Rhizopus delemar	Rhizopus delemar (G6F50_012731)	A0A9P7CHU1	cterm	89.04777777777778	0.037037037037037035
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis	F4NZC6	nterm	78.96	0.0
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis	F4NZC6	kinasa	85.613046875	0.06640625
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis	F4NZC6	cterm	85.71272727272728	0.0
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7S4P5	nterm	41.94129770992367	0.7709923664122137
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7S4P5	kinasa	74.46542586750789	0.1892744479495268
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7S4P5	cterm	54.28138613861386	0.5445544554455446
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7S4P5	insercion	37.739999999999995	0.7948717948717948
+Puccinia graminis	Puccinia graminis	A0A5B0NN04	nterm	39.07673015873016	0.8285714285714286
+Puccinia graminis	Puccinia graminis	A0A5B0NN04	kinasa	86.54895752895753	0.03474903474903475
+Puccinia graminis	Puccinia graminis	A0A5B0NN04	cterm	85.82434782608696	0.0
+Candida glabrata	Candida glabrata	Q6FL74	nterm	39.74361413043478	0.8315217391304348
+Candida glabrata	Candida glabrata	Q6FL74	kinasa	85.82382575757576	0.045454545454545456
+Candida glabrata	Candida glabrata	Q6FL74	cterm	72.324	0.3333333333333333

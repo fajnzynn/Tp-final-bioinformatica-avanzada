@@ -37,3 +37,25 @@ Ustilago maydis	Ustilago maydis	Q99078	kinasa	80.52453074433657	0.18446601941747
 Ustilago maydis	Ustilago maydis	Q99078	cterm	92.7988888888889	0.0
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H7DMD6	nterm	43.54165217391304	0.7739130434782608
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H7DMD6	kinasa	76.59139682539683	0.20634920634920634
+Rhizopus delemar	Rhizopus delemar (G6F50_011621)	A0A9P6YSL5	nterm	42.41027777777778	0.7361111111111112
+Rhizopus delemar	Rhizopus delemar (G6F50_011621)	A0A9P6YSL5	kinasa	86.2267578125	0.0546875
+Rhizopus delemar	Rhizopus delemar (G6F50_011621)	A0A9P6YSL5	cterm	71.7928125	0.15625
+Rhizopus delemar	Rhizopus delemar (G6F50_004598)	A0A9P7CRD2	nterm	57.534574468085104	0.5159574468085106
+Rhizopus delemar	Rhizopus delemar (G6F50_004598)	A0A9P7CRD2	kinasa	70.01045325779036	0.31728045325779036
+Rhizopus delemar	Rhizopus delemar (G6F50_004598)	A0A9P7CRD2	cterm	91.02444444444444	0.0
+Rhizopus delemar	Rhizopus delemar (G6F50_004598)	A0A9P7CRD2	insercion	32.10414634146341	1.0
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_26335)	F4P6X1	nterm	40.322753623188405	0.782608695652174
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_26335)	F4P6X1	kinasa	84.86557251908397	0.04961832061068702
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_26335)	F4P6X1	cterm	87.65916666666668	0.041666666666666664
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_2915)	F4PAL6	nterm	55.73500000000001	0.5909090909090909
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_2915)	F4PAL6	kinasa	86.8105859375	0.0546875
+Batrachochytrium dendrobatidis	Batrachochytrium dendrobatidis (BATDEDRAFT_2915)	F4PAL6	cterm	92.70692307692308	0.0
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RDA9	nterm	44.61184615384615	0.7846153846153846
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RDA9	kinasa	84.44800751879698	0.09398496240601503
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RDA9	cterm	48.92740157480315	0.6692913385826772
+Puccinia graminis	Puccinia graminis	A0A5B0PFK1	nterm	44.98550724637681	0.6521739130434783
+Puccinia graminis	Puccinia graminis	A0A5B0PFK1	kinasa	76.8625671641791	0.20298507462686566
+Puccinia graminis	Puccinia graminis	A0A5B0PFK1	cterm	93.77052631578947	0.0
+Candida glabrata	Candida glabrata	Q6FQU4	nterm	32.08077669902913	0.9223300970873787
+Candida glabrata	Candida glabrata	Q6FQU4	kinasa	85.20288194444444	0.07291666666666667
+Candida glabrata	Candida glabrata	Q6FQU4	cterm	82.61316666666667	0.03333333333333333

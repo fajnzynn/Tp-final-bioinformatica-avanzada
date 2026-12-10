@@ -33,5 +33,9 @@ for hoja in arbol.get_terminals():
     lineas.append(f"{nombre}\trange\t{colores[sf]}\t{sf}")
 
 Phylo.write(arbol, "resultados/itol_arbol.nwk", "newick")
+
+with open("resultados/itol_colores.txt", "w") as f:
+    f.write("\n".join(lineas) + "\n")
+
 with open("resultados/itol_etiquetas.txt", "w") as f:
     f.write("\n".join(etiquetas) + "\n")

@@ -44,3 +44,18 @@ Ustilago maydis	Ustilago maydis	A0A0D1DW86	cterm	43.05927083333333	0.78645833333
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	nterm	37.318894736842104	0.8473684210526315
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	kinasa	87.20864864864865	0.05405405405405406
 Pleurotus ostreatus	Pleurotus ostreatus	A0A8H6ZU70	cterm	63.32714285714286	0.5
+Rhizopus delemar	Rhizopus delemar (G6F50_004380)	A0A9P6Z6I3	nterm	48.53107142857142	0.6428571428571429
+Rhizopus delemar	Rhizopus delemar (G6F50_004380)	A0A9P6Z6I3	kinasa	88.76567567567568	0.05019305019305019
+Rhizopus delemar	Rhizopus delemar (G6F50_004380)	A0A9P6Z6I3	cterm	95.14047619047619	0.0
+Rhizopus delemar	Rhizopus delemar (G6F50_004275)	A0A9P7CR74	nterm	43.745849056603774	0.7075471698113207
+Rhizopus delemar	Rhizopus delemar (G6F50_004275)	A0A9P7CR74	kinasa	87.51694656488549	0.03435114503816794
+Rhizopus delemar	Rhizopus delemar (G6F50_004275)	A0A9P7CR74	cterm	88.80428571428571	0.0
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RRM2	nterm	43.17259615384615	0.8269230769230769
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RRM2	kinasa	84.65889298892989	0.06642066420664207
+Zymoseptoria tritici	Zymoseptoria tritici	A0A1X7RRM2	cterm	92.33363636363636	0.0
+Puccinia graminis	Puccinia graminis	A0A5B0QXA0	nterm	33.03462406015037	0.9172932330827067
+Puccinia graminis	Puccinia graminis	A0A5B0QXA0	kinasa	85.16655677655677	0.05128205128205128
+Puccinia graminis	Puccinia graminis	A0A5B0QXA0	cterm	94.678	0.0
+Candida glabrata	Candida glabrata	Q6FPH3	nterm	39.079888268156424	0.8547486033519553
+Candida glabrata	Candida glabrata	Q6FPH3	kinasa	86.2979104477612	0.014925373134328358
+Candida glabrata	Candida glabrata	Q6FPH3	cterm	92.779	0.0
