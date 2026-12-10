@@ -14,3 +14,4 @@ for sf in Pbs2 Ste7 Mkk1/2; do
 done
 python 16_comparar_perfiles.py
 python 17_itol.py
+python 19_resumen_comparativo.py
