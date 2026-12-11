@@ -45,11 +45,12 @@ Flujo general:
 - En Pbs2 y Mkk1/2, los N-terminales de los linajes tempranos son más cortos que
   los de Dikarya. Con una sola especie por linaje temprano no se puede afirmar,
   pero sugiere que la región de andamio se alargó en Dikarya.
-- Las novedades propias de cada linaje (inserciones y extensiones) son en su
-  mayoría regiones predichas como desordenadas, agregadas a un núcleo plegado
-  conservado. Las dos excepciones están en *R. delemar*: la extensión C-terminal
-  de uno de sus Pbs2 y un tramo del N-terminal de una de sus Ste7, ambos
-  predichos como plegados.
+- Las novedades propias de cada linaje (inserciones y extensiones) son regiones
+  predichas como desordenadas, agregadas a un núcleo plegado conservado. Las dos
+  regiones plegadas agregadas que aparecen están en *R. delemar* y probablemente
+  son fusiones con otros genes: una de sus Ste7 incluye en el N-terminal una
+  proteína ribosomal mitocondrial (bL27m), y uno de sus Pbs2 tiene una extensión
+  C-terminal que parece una GTPasa Rab completa.
 
 ## Perspectivas
 
@@ -285,7 +286,7 @@ sin anotar en los genomas.
 ## Regiones de Pbs2
 
 **Dominio kinasa.** Se ubicó con el perfil Pkinase de Pfam (PF00069, descargado
-de InterPro el [completar fecha]) mediante `hmmsearch --domtblout` sobre los 20
+de InterPro el 05-12-2026) mediante `hmmsearch --domtblout` sobre los 20
 Pbs2. Se conservaron los hits con E-value de dominio < 0,01 (se descartó un hit
 espurio en *K. lactis*, E = 6,7). Cuando el dominio aparece en más de un
 fragmento, se tomó desde el inicio del primero hasta el final del último. Cada
@@ -401,7 +402,11 @@ idéntica a la usada en el análisis.
   (su dominio kinasa es ~12 residuos más largo). No confirmado.
 - La extensión C-terminal de uno de los Pbs2 de *R. delemar* (G6F50_005907)
   está predicha como plegada: ~90 residuos con pLDDT > 70 entre +320 y +410.
-  [completar con lo que diga InterPro]
+  UniProt anota en esa extensión las regiones Switch-I y Switch-II, propias de
+  las GTPasas pequeñas, y la proteína termina en CAC, el motivo CXC de
+  prenilación de las GTPasas Rab. La extensión parece una Rab completa unida a la
+  MAPKK. Que esté entera, incluido su extremo, es más compatible con la unión de
+  dos modelos génicos vecinos que con una fusión funcional, aunque no se evaluó.
 
 **Superposición.** La superposición del dominio kinasa de *F. graminearum* y
 *S. cerevisiae* (PyMOL, `super`) da un RMSD de 0,55 Å sobre 189 carbonos alfa
@@ -453,6 +458,8 @@ corto. Que el patrón aparezca en dos proteomas independientes y en más de una
 subfamilia sugiere una tendencia biológica (N-terminales que se alargaron en
 Dikarya). Con una sola especie por linaje temprano no se puede afirmar, y el
 valor extremo de *B. dendrobatidis* podría deberse a un modelo génico truncado.
+Además, al menos un modelo génico de *R. delemar* es una fusión, lo que indica
+que la anotación de ese proteoma no es del todo confiable.
 
 **Novedades de linaje:**
 - Pbs2: la inserción en la kinasa de las Pezizomycotina, y una extensión
@@ -462,9 +469,12 @@ valor extremo de *B. dendrobatidis* podría deberse a un modelo génico truncado
   dentro del lóbulo C de la kinasa (dominio de 300-315 aa). Las Pezizomycotina
   tienen una extensión C-terminal desordenada: ~190 aa en *A. nidulans*,
   *N. crassa*, *F. graminearum* y *B. cinerea*, 127 en *Z. tritici* y 90 en
-  *M. oryzae*. Una de las Ste7 de *R. delemar* tiene una inserción de 82 aa en la
-  kinasa, predicha como desordenada (pLDDT ~32), y un tramo plegado en el
-  N-terminal (~−150 a −60) que no aparece en ninguna otra Ste7.
+  *M. oryzae*. Una de las Ste7 de *R. delemar* (A0A9P7CRD2) tiene una inserción
+  de 82 aa en la kinasa, predicha como desordenada (pLDDT ~32), y un tramo
+  plegado en el N-terminal (~−150 a −60). UniProt nombra esta entrada como
+  proteína ribosomal mitocondrial bL27m: el tramo plegado corresponde
+  probablemente a ese dominio, y la entrada sería la unión de dos modelos génicos
+  vecinos.
 - Mkk1/2: *U. maydis* tiene una extensión C-terminal desordenada de 192 aa.
 
 **Limitaciones:**
@@ -473,6 +483,10 @@ valor extremo de *B. dendrobatidis* podría deberse a un modelo génico truncado
   pares barajados quedan bajo el mínimo de 30 posiciones.
 - La asignación de F4P6X1 (*B. dendrobatidis*) a Ste7 es la más incierta del
   análisis (ver *Árbol*).
+- El proteoma de *R. delemar* tiene al menos un modelo génico fusionado
+  (A0A9P7CRD2). Eso resta confianza a las observaciones que dependen de sus
+  modelos génicos, incluida la de los N-terminales cortos en los linajes
+  tempranos.
 - Diferencias de pocos puntos de identidad entre subfamilias no se consideran
   relevantes.
 
@@ -540,7 +554,9 @@ argumento.
 
 **Reproducibilidad.** Todos los pasos con azar usan semilla fija (barajado: 42,
 una vez antes de las 10 réplicas; IQ-TREE: 12345; desplazamiento de los puntos
-en las figuras: 42). [completar: resultado del chequeo con `git status`]
+en las figuras: 42). Verificado: después de regenerar todo con
+`correr_analisis.sh`, `git status` no muestra cambios en ningún `.tsv` de
+`resultados/`.
 
 **Chequeos** (carpeta `chequeos/`, se corren desde la carpeta del proyecto):
 - `isoformas_neurospora.py`: compara las dos entradas `mek-2` de *N. crassa*.
